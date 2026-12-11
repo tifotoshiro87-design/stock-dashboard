@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-10 23:27",
+  "fetched_at": "2026-12-11 09:48",
   "failed": {}
  },
  "criteria": {
@@ -30,15 +30,15 @@
    "reason": "Tỷ giá ổn định quanh 25.975 VND/USD; chỉ số giá USD trong nước tháng 9 giảm 0,69% so với tháng trước (Cục Thống kê), chưa có áp lực mất giá đáng kể.",
    "url": "https://doanhnhan.baophapluat.vn/cpi-thang-9-tang-cao-do-gia-xang-dau-va-hoc-phi-tang.html",
    "previous": {
-    "value": 26008.0,
+    "value": 25951.0,
     "unit": "VND/USD",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "Yahoo Finance (USDVND=X)"
    },
    "current": {
     "value": 25977.0,
     "unit": "VND/USD",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "source": "Yahoo Finance (USDVND=X)"
    }
   },
@@ -149,7 +149,7 @@
     "source": "Yahoo Finance (DX-Y.NYB)"
    },
    "current": {
-    "value": 105.44,
+    "value": 105.62,
     "unit": "điểm",
     "date": "2026-12-10",
     "source": "Yahoo Finance (DX-Y.NYB)"
@@ -168,7 +168,7 @@
     "source": "Yahoo Finance (BZ=F)"
    },
    "current": {
-    "value": 89.65,
+    "value": 88.5,
     "unit": "USD/thùng (Brent)",
     "date": "2026-12-10",
     "source": "Yahoo Finance (BZ=F)"
@@ -187,7 +187,7 @@
     "source": "Yahoo Finance (^GSPC)"
    },
    "current": {
-    "value": 7132.45,
+    "value": 7046.57,
     "unit": "điểm (S&P 500)",
     "date": "2026-12-10",
     "source": "Yahoo Finance (^GSPC)"
@@ -234,12 +234,12 @@
  "reference": {
   "^IXIC": {
    "name": "Nasdaq",
-   "value": 23674.9,
+   "value": 23334.34,
    "date": "2026-12-10"
   },
   "CL=F": {
    "name": "Dầu WTI",
-   "value": 81.81,
+   "value": 80.28,
    "date": "2026-12-10"
   }
  },
