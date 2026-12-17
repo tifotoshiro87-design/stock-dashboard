@@ -251,6 +251,10 @@ TAB["quoc_te"] = {
          "tim": ["thế giới tác động đến Việt Nam xuất khẩu", "thuế quan Mỹ hàng Việt Nam"],
          "tu_khoa": r"việt nam|doanh nghiệp việt|xuất khẩu|nhập khẩu|\bfdi\b|chuỗi cung ứng|tỷ giá|cptpp|rcep|evfta|hiệp định thương mại",
          "loai_tru": r""},
+        {"key": "dinh_cu", "ten": "Định cư",
+         "tim": ["định cư nước ngoài visa thẻ xanh", "di trú chương trình đầu tư lấy quốc tịch"],
+         "tu_khoa": r"định cư|di trú|nhập cư|visa|thị thực|thẻ xanh|green card|\beb-?5\b|\bcbi\b|golden visa|quốc tịch|hộ chiếu|lao động nước ngoài",
+         "loai_tru": r""},
     ],
 }
 
