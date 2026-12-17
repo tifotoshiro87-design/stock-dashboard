@@ -1,62 +1,64 @@
 {
  "meta": {
-  "fetched_at": "2026-12-17 06:01",
+  "fetched_at": "2026-12-17 07:46",
   "note": "Tin tự động từ RSS các báo chính thống, Bing News, Google News. Không cần API key.",
   "hien_san": 3,
   "cau_hinh_loi": [],
   "cau_hinh": {
    "muc_moi": [],
-   "bao_moi": [],
+   "bao_moi": [
+    "Người Quan Sát"
+   ],
    "bo_bao": []
   },
   "chat_luong": {
    "nha_trang": {
     "tong": 105,
-    "co_hinh": 89,
-    "co_tom_tat": 80
+    "co_hinh": 88,
+    "co_tom_tat": 84
    },
    "chung_khoan": {
     "tong": 75,
     "co_hinh": 52,
-    "co_tom_tat": 63
+    "co_tom_tat": 59
    },
    "cong_nghe": {
     "tong": 120,
-    "co_hinh": 44,
-    "co_tom_tat": 65
+    "co_hinh": 41,
+    "co_tom_tat": 64
    },
    "quoc_te": {
     "tong": 60,
-    "co_hinh": 40,
-    "co_tom_tat": 41
+    "co_hinh": 44,
+    "co_tom_tat": 47
    },
    "chinh_tri_vn": {
     "tong": 45,
-    "co_hinh": 32,
-    "co_tom_tat": 37
+    "co_hinh": 28,
+    "co_tom_tat": 35
    },
    "mau_xe": {
-    "tong": 75,
-    "co_hinh": 13,
-    "co_tom_tat": 18
+    "tong": 78,
+    "co_hinh": 14,
+    "co_tom_tat": 19
    },
-   "da_mo_trang_bai_goc": 237
+   "da_mo_trang_bai_goc": 239
   },
   "nguon": {
-   "bao_co_kenh": 27,
-   "bao_tong": 35,
+   "bao_co_kenh": 28,
+   "bao_tong": 36,
    "kenh_tot": 292,
-   "kenh_loi": 3,
+   "kenh_loi": 4,
    "bing": [
-    203,
+    204,
     0
    ],
    "google": [
-    199,
-    4
+    204,
+    0
    ],
    "google_giai_ma": [
-    17,
+    11,
     8
    ],
    "bao_khong_co_kenh": {
@@ -70,16 +72,16 @@
     "Thời báo Tài chính VN": "HTTPError: HTTP Error 410: Gone"
    },
    "mien_bi_loai": [
-    "baomoi.com (125)",
-    "ngoisao.vn (89)",
-    "msn.com (63)",
-    "xehay.vn (50)",
-    "twaslnews1.twaslnews.com (39)",
-    "tin.skydoor.net (32)",
-    "congluan.vn (31)",
-    "docnhanh.vn (31)",
-    "thethao247.vn (30)",
+    "baomoi.com (130)",
+    "ngoisao.vn (80)",
+    "msn.com (69)",
+    "xehay.vn (53)",
+    "twaslnews1.twaslnews.com (42)",
+    "thethao247.vn (36)",
+    "congluan.vn (32)",
     "whatcar.vn (30)",
+    "tin.skydoor.net (30)",
+    "docnhanh.vn (29)",
     "daibieunhandan.vn (28)",
     "orcarouter.ai (28)"
    ],
@@ -109,12 +111,21 @@
     "name": "Hạ tầng giao thông",
     "items": [
      {
-      "title": "Bộ trưởng Trần Hồng Minh: Phấn đấu khai thác cao tốc Khánh Hòa - Buôn Ma Thuột dịp 30/4",
-      "summary": "Kiểm tra hiện trường cao tốc Khánh Hòa - Buôn Ma Thuột, Bộ trưởng Bộ Xây dựng Trần Hồng Minh yêu cầu các chủ đầu tư, nhà thầu tập trung đẩy nhanh tiến độ những hạng mục còn lại, phấn đấu đưa toàn tuyến vào khai thác dịp 30/4/2027.",
-      "url": "https://baoxaydung.vn/bo-truong-tran-hong-minh-phan-dau-khai-thac-cao-toc-khanh-hoa-buon-ma-thuot-dip-30-4-192261216112656718.htm",
-      "source": "Báo Xây dựng",
-      "date": "2026-12-17 00:07",
-      "img": "https://baoxaydung.mediacdn.vn/zoom/600_315/603483875699699712/2026/12/16/1000053539-179741453448028568873-2-262-1090-2000-crop-1797414591619705677953.jpg"
+      "title": "Đưa cao tốc Khánh Hòa - Buôn Ma Thuột vào khai thác dịp 30.4",
+      "summary": "(Dân trí) - Bộ trưởng Bộ Xây dựng Trần Hồng Minh yêu cầu các chủ đầu tư, nhà thầu tập trung đẩy nhanh tiến độ những hạng mục còn lại, phấn đấu đưa toàn tuyến vào khai thác dịp 30/4/2027.",
+      "url": "https://baogialai.com.vn/dua-cao-toc-khanh-hoa-buon-ma-thuot-vao-khai-thac-dip-304-post609001.html",
+      "source": "Báo Gia Lai",
+      "date": "2026-12-17 04:58",
+      "g": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVFc4b0V4WkNtVlItb1V4aWRfZzdHc1V3YjNzV2Q4ZU9icTlqQnpEcjNuVG9ST2hwV1lLcU92cXRsb2FRSjZMTFhxSGZKNmVyQmRVOFN6c3NOV0lDeDgwOEVzUVhuSV9ITnhxcDF6VndYd2VvLWhuU0RFWHc1NnlPZHk2azhZSV9UNGI2bWROM2sydXlHUzRud2pxNUFDcEk?oc=5",
+      "img": "https://cdn.baogialai.com.vn/images/qV3Yd1CfhqHph_PxVgM2iWuherHUjggsIXtrr8HRyLWTKH61tvxTtuBIgU0S6tdClcY1Mlb70RHTcBqMAI2EWXRBwndovyisjBgtJ2bavqXZ2SVXR6dMo1NqdAB5qm1rpoPoxYK4XfoxP0UIlJXZcCpaW6Am6_iydmRPf53Zxbmb4pklt--ywalg0bAdGYsY/tnw-djifly202609290901225701790666760483photooptimized-1797416806337762159502-531-29-1856-2560-crop.jpg.webp"
+     },
+     {
+      "title": "Bộ Xây dựng \"thúc\" tiến độ 3 dự án giao thông lớn ở miền Trung - Tây Nguyên",
+      "summary": "VOV.VN - Kiểm tra tiến độ 3 dự án giao thông trọng điểm gồm hầm Cù Mông, hầm Tuy An và cao tốc Khánh Hòa - Buôn Ma Thuột, Bộ trưởng Trần Hồng Minh yêu cầu phải tháo gỡ vướng mắc, đẩy nhanh tiến độ, ph ...",
+      "url": "https://vov.vn/xa-hoi/bo-xay-dung-thuc-tien-do-3-du-an-giao-thong-lon-o-mien-trung-tay-nguyen-post1359084.vov",
+      "source": "BÁO ĐIỆN TỬ ĐÀI TIẾNG NÓI VIỆT",
+      "date": "2026-12-16 22:29",
+      "logo": "vov.vn"
      },
      {
       "title": "Ba tuyến cao tốc lớn đồng loạt lùi thời điểm tăng phí",
@@ -125,14 +136,6 @@
       "img": "https://cdn-images.vtv.vn/zoom/600_315/66349b6076cb4dee98746cf1/2026/12/16/screenshot-2026-12-16-134639-75653499249634658715659-19623742476987395149460.png"
      },
      {
-      "title": "Bộ trưởng Xây dựng kiểm tra tiến độ 3 dự án trọng điểm tại miền trung-Tây Nguyên",
-      "summary": "Ngày 16/12, Bộ trưởng Xây dựng Trần Hồng Minh cùng đoàn công tác đã kiểm tra tình hình thi công các dự án hoàn thiện hầm Cù Mông, hầm Tuy An và đường cao tốc Khánh Hòa-Buôn Ma Thuột, chỉ đạo tháo gỡ khó khăn, đẩy nhanh tiến độ, sớm đưa các công trình vào khai thác. Đầu tư hơn…",
-      "url": "https://nhandan.vn/bo-truong-xay-dung-kiem-tra-tien-do-3-du-an-trong-diem-tai-mien-trung-tay-nguyen-post1010871.html",
-      "source": "Báo Nhân Dân",
-      "date": "2026-12-16 21:02",
-      "img": "https://cdn.nhandan.vn/images/6rzHy-RF7lU3mCxrXMY6NnP2dQBV8LRxd4yu-4GHNOHZtBR-BE5YvHKWTHW2luHghAHHdt4BZ_M4TyBHQ3Tm66T7CvHp3QFj-UF19Ge1Xto9ksWtbIQyImPwxgMufP5uEY6wTVwNm8KV2dS9zYbQwFXTU-GJzrDrucJs6G7RjdHRGe4lGq36LMTpx7u4CfHY/ndo_br-1797420209795-6703719610286136532-6703719610286136532-5b5e81fbc5d218c58c156b953c4fde1d-6546.jpg.avif"
-     },
-     {
       "title": "Cao tốc Khánh Hòa - Buôn Ma Thuột giải ngân chưa đạt kỳ vọng, đề xuất giảm hơn 2.400 tỷ đồng vốn",
       "summary": "(Thanh tra) - Dự án cao tốc Khánh Hòa - Buôn Ma Thuột giai đoạn 1 đang bước vào giai đoạn nước rút, phấn đấu đưa các đoạn tuyến còn lại vào khai thác dịp 30/4/2027. Tuy nhiên, tỷ lệ giải ngân vốn năm 2026 của toàn dự án mới đạt 40%; riêng hai dự án thành phần 1 và 2 kiến nghị…",
       "url": "https://www.vietnam.vn/cao-toc-khanh-hoa-buon-ma-thuot-giai-ngan-chua-dat-ky-vong-de-xuat-giam-hon-2-400-ty-dong-von",
@@ -140,6 +143,15 @@
       "date": "2026-12-16 20:47",
       "g": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc3FISUM2UFpFX2thcjZxOFNDMlZHaGEzRkF3MHNJektCbnlfTDB6NU9CS1pjTXRYTDMwanR4X0FmUWcyb2FBbnEwT3RoT0F1UEExclB3VDQtMjBIMTNldDdtUGFQWDl1VXl4Y21EVDA2ZktZVVNMNVRtcUhWbFlYcTZYN0ZHaDM4NWF0c0pTZndOQm1RYmtORWZGc2NnT0lnQW5Ja19ZaE51X0NhQ1M0dUZCNEZhMEU?oc=5",
       "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/16/1797426533785_6b2269657a76e6b91328d2a5.jpeg"
+     },
+     {
+      "title": "Bộ trưởng Bộ Xây dựng Trần Hồng Minh kiểm tra tiến độ cao tốc Khánh Hòa - Buôn Ma Thuột",
+      "summary": "Đoàn công tác Bộ Xây dựng kiểm tra tình hình triển khai Dự án thành phần 2 thuộc Dự án đầu tư xây dựng đường bộ cao tốc Khánh Hòa - Buôn Ma Thuột giai đoạn 1",
+      "url": "https://www.vietnam.vn/bo-truong-bo-xay-dung-tran-hong-minh-kiem-tra-tien-do-cao-toc-khanh-hoa-buon-ma-thuot",
+      "source": "Vietnam.vn",
+      "date": "2026-12-16 19:57",
+      "g": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcWljRTZ3TVRxVFZGbTZlSHRTZ0hEWU81TTJ1RVpyYjRMZFdiQ3BvSUgxNFFQREt5QXBUNWFpVGFPZ3dLU19nNkhVRnk0bTBHaWdyRnR0T0Z1UzBaQ2IwRndLRVFTR2gyMmcwd1EybF9ydUdqWEJGRDVXOUQ3UUdQU25WM2RVdGtaa1JIdS1kOFY0aHM0bHdxbjBoUXJyT2Y4Vm9Cejg2NHExUVZN?oc=5",
+      "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/16/1797418039476_a2_20261216161710.webp"
      },
      {
       "title": "Khánh Hòa chuẩn bị xây dựng tuyến đường ven biển hơn 13,5km, vốn gần 2.500 tỷ đồng",
@@ -227,15 +239,6 @@
       "date": "2026-12-16 10:27",
       "g": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONEZ3c3E3ZWgtbXFfQ3J5ZVdPTmR0dUo2NGV0R2VqMkxFaWhVZDliTFFsVGZCS01zRDdpR3M5V0hXTHd4YzA2bVlKbEp6aTNqNTV4c3lMZGtpZ0lrOWR2M3Y2MWFzSERnTzBBSGFJa3gxeE1xSFdCTHBqMWZ1M3ZzVW1OODBPRXItaXV5MVBQZ2RBOG5saWZDY2ROYjlQQlV5WEE?oc=5",
       "logo": "laodong.vn"
-     },
-     {
-      "title": "Thông báo mời chào giá cung cấp dịch vụ kiểm soát và diệt côn trùng (véc tơ truyền bệnh: Ruồi, muỗi, kiến, gián …), chuột năm 2027 tại Cảng hàng không quốc tế Cam Ranh",
-      "summary": "--> Chuyên mục Hoạt động lãnh đạo tỉnh Nhân sự mới Media --> English Liên hệ Góc Review Tìm kiếm Toggle main menu visibility Chính trị Giải Búa Liềm Vàng Quốc hội - HĐND Bảo vệ nền tảng tư tưởng của Đảng Xây dựng Đảng Dân vận khéo Hoạt động lãnh đạo Trung ương Nhân sự mới Chính…",
-      "url": "https://baokhanhhoa.vn/rao-vat-tuyen-dung/202612/thong-bao-moi-chao-giacung-cap-dich-vu-kiem-soat-va-diet-con-trung-vec-to-truyen-benh-ruoi-muoi-kien-gian-chuot-nam-2027-tai-cang-hang-khong-quoc-te-cam-ranh-24575b1/",
-      "source": "Báo Khánh Hòa",
-      "date": "2026-12-16 09:52",
-      "g": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQQVpZcVBXTmhZbGVMNUMwU0NKQ2ZIQTZoUzBqUVlYOEs3d3RaR2oyQkFLY01iYlhKSU9QYUY4YmE5VGYyc0hmM1pYUHhiZHQzbVR3RmVyNmhJVVp5c0daajNYU2V5bzRRMzR3ei1lZl9TWXJVWGtBR2Nsc0tEZXQtclRIZWpDWmctOUZPOVd4ajRnMldjaDhnTEx5aXlONTl3R2lUWWs3OC1DSmcyQ2RNU2hXZW12SU50M192akE3WW1zem1mcWRXajc1WEFwTEQ0akpkbmd2bHN3Z2J6SzhpQmxCVDFqbDZCdFlRZEtqa05zUnVwSUtpenRqejZNUFF6allOeVhySjFzbkVMT0x5RzM5dl92cHZpM3JVd2dPUTN0cHF5S1JJcndmaXpwdWRzb1oyNkhiWFVqME0?oc=5",
-      "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/6a_20261216094348.jpg"
      }
     ]
    },
@@ -243,6 +246,15 @@
     "key": "quy_hoach",
     "name": "Quy hoạch đô thị – Bất động sản & dự án",
     "items": [
+     {
+      "title": "Ngành xây dựng tăng trưởng ấn tượng",
+      "summary": "Năm 2026, ngành xây dựng tỉnh ghi dấu ấn với mức tăng trưởng ấn tượng, cùng nhiều kết quả nổi bật trong công tác quy hoạch, phát triển đô thị, nhà ở và hạ tầng giao thông. Những kết quả này không chỉ ...",
+      "url": "https://baokhanhhoa.vn/kinh-te/202612/nganh-xay-dungtang-truong-an-tuong-5705ac3/",
+      "source": "Báo Khánh Hòa",
+      "date": "2026-12-17 05:51",
+      "g": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkhUMnc2U0ZCdHJ4OTA4MFN1WG9zcE5UZVRkeEQ5UWNMZXJSYnFDWG8xcmFWd0VwVjFBMEEtVEhwd3RNVzJuVHRCTGdScDltLVZwRmNTRU9GUXdkb0lqeGpQc2pwYU1peHU5RW9fUVJuT0NVUldaVFpjOWJQdVZaN3VjWHBTSlRL?oc=5",
+      "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/du_an_vega_city_libera_nha_trang_da_hoan_thien_nhieu_hang_muc_quan_trong._copy_20261216225034.jpg"
+     },
      {
       "title": "Phường Nha Trang: Nỗ lực xây dựng đô thị an toàn, văn minh",
       "summary": "Phường Nha Trang đang tập trung xử lý dứt điểm các vi phạm về trật tự xây dựng, đất đai, an toàn giao thông, vệ sinh môi trường và mỹ quan đô thị với tinh thần quyết liệt, thực chất, không né tránh. Qua đó, tạo chuyển biến rõ nét trong ý thức chấp hành pháp luật của người dân,…",
@@ -366,15 +378,6 @@
       "date": "2026-12-15 10:07",
       "g": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWDRMT011ZGhmdkRpOWNRdV9hV0ZFN21FdERkTDNZMTd5Z091S056eEwyQ0o2dWtXWUlKZWlHT3RGc3pDTjFkcmt3cVFpNmlzd2JjSk4yeXhDYUUyUVNtLWF0WXgwVmxrdGY2a24wUUdEU2lCMGFXaHg5NzBXOUk3eWdrUkdkSUhyOE9IMkJod1Z1aU52ZzFNdUFJdkJOVjlpNHRaUlQ0aDhZZnZyS0tjWkJvNzhWWUNjMS1UNDdzSEs2b0tFMUU0Yk1YUGlCbnVKVEJ1Q1JiVWM5RGZJbkRpS0RQZXJnUQ?oc=5",
       "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/5e_20261215092803.jpg"
-     },
-     {
-      "title": "Lập lại trật tự đô thị khu vực Nha Trang",
-      "summary": "Thực hiện Kế hoạch số 12926, ngày 26-10 của Công an tỉnh Khánh Hòa về tiếp tục ra quân lập lại trật tự, an toàn giao thông trên địa bàn các phường Nha Trang, Nam Nha Trang, Bắc Nha Trang và Tây Nha Trang, thời gian qua, Đội Cảnh sát giao thông (CSGT) đường bộ số 1 (Phòng CSGT…",
-      "url": "https://www.vietnam.vn/lap-lai-trat-tu-do-thi-khu-vuc-nha-trang",
-      "source": "Vietnam.vn",
-      "date": "2026-12-15 10:03",
-      "g": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42YlppRHdXZjNDekZqLTVlVHd3cW1pNXNMMjNhZWRIWFQzMEJzdXBrZ2tkcXlTeV9sZkl4NzhHbWRPTDBleFpXa29iNThLbVlxZXVqUWdBQTNWWWRNcDE1SEhmVHJLVENRZ0hhUk55NU4?oc=5",
-      "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/15/1797287963395_8babdf53fcf17caf25e0_20261209094651_copy_20261214201934.webp"
      }
     ]
    },
@@ -383,13 +386,13 @@
     "name": "Môi trường kinh tế – văn hóa",
     "items": [
      {
-      "title": "Ngành xây dựng tăng trưởng ấn tượng",
-      "summary": "Năm 2026, ngành xây dựng tỉnh ghi dấu ấn với mức tăng trưởng ấn tượng, cùng nhiều kết quả nổi bật trong công tác quy hoạch, phát triển đô thị, nhà ở và hạ tầng giao thông. Những kết quả này không chỉ đóng góp tích cực vào tăng trưởng kinh tế của tỉnh, còn tạo nền tảng quan trọng…",
-      "url": "https://baokhanhhoa.vn/kinh-te/202612/nganh-xay-dungtang-truong-an-tuong-5705ac3/",
+      "title": "Xã Anh Dũng ra mắt các câu lạc bộ văn hóa, văn nghệ và nhạc cụ truyền thống",
+      "summary": "Ngày 16-12, UBND xã Anh Dũng tổ chức lễ ra mắt các câu lạc bộ (CLB) văn hóa, văn nghệ, nhạc cụ truyền thống.",
+      "url": "https://baokhanhhoa.vn/thong-tin-xa-anh-dung/202612/xa-anh-dung-ra-mat-cac-cau-lac-bo-van-hoa-van-nghe-va-nhac-cu-truyen-thong-e05502a/",
       "source": "Báo Khánh Hòa",
-      "date": "2026-12-17 05:51",
-      "g": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYkhUMnc2U0ZCdHJ4OTA4MFN1WG9zcE5UZVRkeEQ5UWNMZXJSYnFDWG8xcmFWd0VwVjFBMEEtVEhwd3RNVzJuVHRCTGdScDltLVZwRmNTRU9GUXdkb0lqeGpQc2pwYU1peHU5RW9fUVJuT0NVUldaVFpjOWJQdVZaN3VjWHBTSlRL?oc=5",
-      "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/du_an_vega_city_libera_nha_trang_da_hoan_thien_nhieu_hang_muc_quan_trong._copy_20261216225034.jpg"
+      "date": "2026-12-16 20:05",
+      "g": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2NHbTQxczhZSnlEeklrS0hiWXpvU1ZiZklzdkZmbXkwR01NTVFBczh1S1hMZTFkdXp4UnE1QXY2TzBvd1FZOGg1cWFhLWE0aXRUdHlJRjlUQVdTTnhZcVRCNlNINzdYX3FwQjNoUTRQVU1CcVV2emltbGR6QS15bDRVLXpjLUNKQkNsVDhZMG16TW16MDQ1RTZTdVhJSnljUGVXdDBKNVg1dnBmNllYVzBiWkhvSG9KenoxQk5zRnFwaDNiVGVLZ1N6STZIeUZJ?oc=5",
+      "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/img_0146_20261216174454_20261216191016.jpg"
      },
      {
       "title": "Doanh nghiệp Macau (Trung Quốc) kỳ vọng mở rộng hợp tác với Việt Nam",
@@ -407,14 +410,6 @@
       "date": "2026-12-16 17:38",
       "g": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNW9wZzAwVXROMXVsNEtldjlxV0pqZEJ4TzFTcS10NmpVOE9xeEFfUXFZNUNkaHdrc0RseU40X3hMalRoYkk5Q1BMMU56dkFqRlZfUEItaU9LODVCb1Z2enJSVDVnWmZDc3YxZ0xjTGNUSmlFbzIzbC14WHI5ODNYYXpISnVrcUlPU1JfUF9XZ2ZzUk83ODdOdTZnVDhKZk5qTFkzTXlCeEtJY2Qt?oc=5",
       "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/1612_20261216163938.png"
-     },
-     {
-      "title": "Doanh nghiệp \"săn\" 1.900 lao động, lương cao nhất 40 triệu đồng",
-      "summary": "(Dân trí) - Trung tâm Dịch vụ việc làm Khánh Hòa tiếp nhận thông tin tuyển dụng hơn 1.900 vị trí từ các doanh nghiệp có nhu cầu, trong đó ngành xây dựng có mức lương thuộc nhóm cao nhất.",
-      "url": "https://dantri.com.vn/lao-dong-viec-lam/doanh-nghiep-san-1900-lao-dong-luong-cao-nhat-40-trieu-dong-20261216161814872.htm",
-      "source": "Dân trí",
-      "date": "2026-12-16 16:55",
-      "img": "https://cdnphoto.dantri.com.vn/H0KEO4ERpnENMuwxtUCRShLovnU=/2026/12/16/tho-xay-khanh-hoatrung-thi-1797411814127.jpg?watermark=v1"
      },
      {
       "title": "Khánh Hòa: Củng cố động lực, khơi thông nguồn lực tăng trưởng",
@@ -459,6 +454,15 @@
       "date": "2026-12-16 11:57",
       "g": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXF6ZkRWU3pqT3BvY3Z3RnNLQ09KTGZ2UHMyY0VuWm53Vkp3VENtR0pHVEIxZktKSkRZeUk2R2I2TDktSTdpTHFZcFRLOW4tdlBuS0lsRWNNb1ZDQW1yczdNN2FKN0hfQXIyY3hhQVpNeG4wSURlem5PU0JVRWF3dDMzOTkwNzByVGlqYU16WU1aVkNKUDRwczhpeUFmLWhkeFFnaG9uTVlHMWdCNXVaSUlQbUZjdE4yWEl0RzVBa3hjOUxfRzJhY0hlU0pNejhVMnc?oc=5",
       "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/1797391311773_1786696817232711103_8124747239608512180_46ffdeda1134fc8266e1464dd60814a7_20261216103453.jpg"
+     },
+     {
+      "title": "Năm 2026, ngành Thuế tỉnh Khánh Hòa thu ngân sách nội địa ước đạt 42.855 tỷ đồng",
+      "summary": "Sáng 16-12, Thuế tỉnh Khánh Hòa tổ chức Hội nghị tổng kết công tác xây dựng Đảng, công tác thuế, cải cách hành chính năm 2026; phương hướng, nhiệm vụ năm 2027.",
+      "url": "https://baokhanhhoa.vn/kinh-te/202612/nam-2026-nganh-thue-tinh-khanh-hoa-thu-ngan-sach-noi-dia-uoc-dat-42855-ty-dong-b2a05f4/",
+      "source": "Báo Khánh Hòa",
+      "date": "2026-12-16 11:36",
+      "g": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUJrblhTWUVocHRwdC01S3JrOXF2ZUU0alNqVjJkc2RMLUFNdHU2NUFnakE3dXlDWHRmZWJ4RXhGN2ExZl93WDk5cklaa3hCQzRENGpsbmx2bzFWeF9yMTZRMUVIMkdySXF0RW1POXRSTkZLQUlZQk9HbVdPTHlsbFNUOFFVckpZRWU2dkRvclIwcXByU3lGUVptZl9SX1pqRDFDMUg5RkVkb3Z4bHZmbjZUNVBWRjQyc0FwME1UTjVrMDg?oc=5",
+      "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/2_20261216112109.jpg"
      },
      {
       "title": "Khánh Hòa phấn đấu duy trì tăng trưởng hai con số trong năm 2027",
@@ -520,6 +524,14 @@
     "name": "Thị trường du lịch – dịch vụ",
     "items": [
      {
+      "title": "Lan tỏa phong trào học tiếng Anh trong hội viên phụ nữ",
+      "summary": "Thông qua hoạt động của các câu lạc bộ và cuộc thi ngoại ngữ, phong trào học tiếng Anh ngày càng lan tỏa, thu hút đông đảo hội viên, phụ nữ trên địa bàn tỉnh tham gia. Qua đó, giúp chị em nâng cao kỹ ...",
+      "url": "https://baokhanhhoa.vn/xa-hoi/202612/lan-toa-phong-trao-hoc-tieng-anh-trong-hoi-vien-phu-nu-78b570a/",
+      "source": "Báo Khánh Hòa",
+      "date": "2026-12-16 23:00",
+      "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/img_1482_20261208224046_copy_20261216223345.jpg"
+     },
+     {
       "title": "Cảnh báo tài khoản TikTok giả mạo trang tin lực lượng CSGT",
       "summary": "(Dân trí) - Cơ quan chức năng Khánh Hòa cảnh báo tài khoản TikTok giả mạo, sử dụng hình ảnh lực lượng cảnh sát giao thông (CSGT) để đăng tải thông tin, tiềm ẩn nguy cơ lừa đảo người dân.",
       "url": "https://dantri.com.vn/phap-luat/canh-bao-tai-khoan-tiktok-gia-mao-trang-tin-luc-luong-csgt-20261216135647649.htm",
@@ -563,15 +575,6 @@
       "logo": "cafef.vn"
      },
      {
-      "title": "Khánh Hòa đặt mục tiêu đưa Ninh Chữ trở thành Khu du lịch quốc gia vào năm 2030",
-      "summary": "Từ không gian du lịch biển trọng điểm trải dài trên 12.200 ha đất liền và 2.000 ha mặt biển, tỉnh Khánh Hòa đang khẩn trương hoàn thiện Đề án phát triển Ninh Chữ thành Khu du lịch quốc gia, phấn đấu hoàn thành mục tiêu này vào năm 2030.",
-      "url": "https://doanhnghiephoinhap.vn/khanh-hoa-dat-muc-tieu-dua-ninh-chu-tro-thanh-khu-du-lich-quoc-gia-vao-nam-2030-156794.html",
-      "source": "Tạp chí Doanh nghiệp và Hội nhập",
-      "date": "2026-12-15 21:01",
-      "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNDYtLWlPelZuMkNVY2RoQkhUQTZmemdBMFdNY0tZU21sTHllbXFfVVVwTlplWml6WWFSeWZBSGJzRk5MeHpkcFRqcnQ5TG41RmtlOFNYajFfSXlFTGRWcWxIeVlaV05nbTlzMWg2VnYya3hPaE9pMWYxa1BtNFhZclV6cDRzdFd0NU4wZUJTejQ5MmRXTWIyNVFMaDFzaHZvd29GX0Utd21FU1Q1TkdLc3IzUU9lT0pPR21ESGx3?oc=5",
-      "img": "https://doanhnghiephoinhap.vn/stores/news_dataimages/2026/122026/15/20/in_social/bai-bien-ninh-chu-mua-he-176451986820261215203017.jpg?randTime=1797462106"
-     },
-     {
       "title": "Từ siêu đám cưới Ấn Độ 130 tỷ đồng, đến vị thế mới của Nha Trang trên bản đồ du lịch cưới xa xỉ",
       "summary": "Nha Trang Marriott Resort & Spa, Hon Tre Island vừa trở thành một trong những địa điểm chính của lễ cưới xa hoa đến từ hai gia đình thượng lưu Ấn Độ.",
       "url": "https://baotintuc.vn/tu-sieu-dam-cuoi-an-do-130-ty-dong-den-vi-the-moi-cua-nha-trang-tren-ban-do-du-lich-cuoi-xa-xi-post1411247.html",
@@ -579,6 +582,15 @@
       "date": "2026-12-15 19:29",
       "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQk9GZGhYT1VpMHB3MmNyRVJKbFBWV3g3dFZXajNMUGpRMjV1d3ZMdW1jSzR4VWtJRlc5WWNiOUd3MkVCZ1V4Z2pKRHVMNjhWY1hfMFgzZjZUeTJDOEZUVDBndlVQeGtXLXduUGxkanlWSDZCeVRRTmVoQWFyU3R5RjlNVUxPUURZLUFDN0ZpUF95UjlNaUt6ZzRTR2IxLTlONVU3ZjlEODdfN3g1cVBmT2NrZWtKM3BOYVp3LTc1bldtSnZMdzlGY1J5by0?oc=5",
       "img": "https://media3.baotintuc.vn/images/JQoPFRNPPTA1Y0eS_o1V75spGyTHGr0G8JHuRLLYhoZzsDOrQfWT7N83vTbE-k7RFyHqs3vfNHUWFjX5SuuTWQ/san-khau.jpg.webp"
+     },
+     {
+      "title": "Đổi xe để tăng thu nhập, tài xế dịch vụ nhắm VinFast VF 5 dịp cuối năm",
+      "summary": "Khoản ưu đãi gần 45 triệu đồng và lợi thế tiết kiệm khi sử dụng giúp VinFast VF 5 ghi điểm với tài xế muốn giảm vốn đầu tư lẫn chi phí chạy xe.",
+      "url": "https://baokhanhhoa.vn/kinh-te/thong-tin-doanh-nghiep/202612/doi-xe-de-tang-thu-nhap-tai-xe-dich-vu-nham-vinfast-vf-5-dip-cuoi-nam-e6c0bfd/",
+      "source": "Báo Khánh Hòa",
+      "date": "2026-12-15 17:31",
+      "g": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOTgwRDVPUUVxX0RBZnlRM3ZHdnAxRWhfV1FZYnNzdHdqeENWQ1A1VEFEc2Ixd21uQXBKQlM5Z0RXd2swOGdxdlRtVmtQaDBFQzJvbDJfNVA4OHFoSWZacUE2ZnMtQXliUTFDMTc2RzVfS0d1aVZJZ0J5U1dfdVFuV2ZaVVRvREVyRDNWaDdEbVRDOWVmb3lJSkdmekl4aFFsRWpVWDhSV3dKVEVfLVhDdG00S2g1QmQzY0xsOHltcEZFSk8xUGE4bUZrRkFDR0FjSEMwS3dB?oc=5",
+      "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/a1_4_20261215172941.jpg"
      },
      {
       "title": "Khai trương Vinmec Hòn Tre - bệnh viện cao cấp kết hợp y tế chuyên sâu và nghỉ dưỡng biển đảo",
@@ -640,15 +652,6 @@
       "date": "2026-12-14 11:21",
       "g": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeVNGOU9iT25tS2ljYUxfcVJ5NllCWXhvd01lbkVnVlNBZ2F2eUJ4Z2hibGQwWDV4dFJHOE9GREhTRmdLTjBVeWlsNE02LUxYZHZkckZrVDFuT1l2VTcyYWNibGNidVJoMFBfOUJvNU9RY3JUdE5kbWltd1NPUjVNQTByUzFsbDVwVUpMc2pjbXc1YVRuaEJvVVZwcGlXbENKbUVF?oc=5",
       "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/14/1797220971509_1797214054115_6156200821877747678_6156200821877747678_e9671f75f0f8073209c0c7866062f752_20261214093854.webp"
-     },
-     {
-      "title": "Khánh Hòa đặt mục tiêu đến năm 2030, đón khoảng 33 triệu lượt khách du lịch",
-      "summary": "Khánh Hòa phát triển 4 cực tăng trưởng du lịch trọng điểm gồm Vân Phong, Nha Trang, Cam Ranh, Ninh Chử và phấn đấu công nhận 2 khu du lịch quốc gia là Khu du lịch Bắc bán đảo Cam Ranh và Khu du lịch quốc gia Ninh Chử.",
-      "url": "https://www.tinnhanhchungkhoan.vn/khanh-hoa-dat-muc-tieu-den-nam-2030-don-khoang-33-trieu-luot-khach-du-lich-post403151.html",
-      "source": "Tin nhanh chứng khoán",
-      "date": "2026-12-14 07:34",
-      "g": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRzFNMDJlc0xLUDAxRWhuZV9XcDEybDhNaUwzM3NnWDc2N20zNG1DSXpiSkhFM3FWRDgxT1B3Z2JSVlRCZjhsaE4xRHd5TUZmNUNYMjUtUjhxVUNtZmtWQnduNnVBMWJORzRUbFprcUlleTRlczAyY3YtWGhPNGxnLVVYTERqRXBZWVRMem5ZSzVkeFNENmdVZFlQLVFsa2RXcDM1bWI1dHE0NUpVSEMybU9Hb3J3NDNuSm9FS0FDZDhtQdIBvgFBVV95cUxPZ0tIRm90V3JXbzdBRHZIb2dMTFZuZUVmc2xNbGp2X1kxTGZYaWZrVS1FQzR4SXNaOVM5Ym9QQ2ZxZ2JBYzdFRHd4R0pabUR5LUxhd0F1N2tPVkZvWjYyZE1CdEx2VkNTMU5ReFFkckNQOE9mcGxkQ3Y2QWxRUTlTNjV0d1dFX19hWk1kT1BJZFhVLV9NbUdzMmRrTE83MkYyZTJaQVVFMlZfVnZ1ZE1PVG1QLTRTZEFCbC1vbzlR?oc=5",
-      "img": "https://image.tinnhanhchungkhoan.vn/1200x630/Uploaded/2026/wpxlcdjwi/2026_12_14/1-1235-161.jpg"
      }
     ]
    },
@@ -656,6 +659,24 @@
     "key": "giao_duc",
     "name": "Giáo dục",
     "items": [
+     {
+      "title": "Hội nghị tổng kết ngành Nông nghiệp và Môi trường toàn quốc",
+      "summary": "Chiều 16-12, tại Hà Nội, các đồng chí: Lê Minh Hưng - Ủy viên Bộ Chính trị, Thủ tướng Chính phủ; Hồ Quốc Dũng - Ủy viên Trung ương Đảng, Phó Thủ tướng Chính phủ; Trịnh Việt Hùng - Ủy viên Trung ương Đảng, Bộ trưởng Bộ Nông nghiệp và Môi trường chủ trì Hội nghị tổng kết công tác…",
+      "url": "https://baokhanhhoa.vn/kinh-te/202612/hoi-nghi-tong-ket-nganh-nong-nghiep-va-moi-truong-toan-quoc-a235720/",
+      "source": "Báo Khánh Hòa",
+      "date": "2026-12-16 18:51",
+      "g": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRGNudkxCUHFHMVU2cjhOUE5pN1ZOWEJ0QWRrRmF6eGJIcTd1bmc3ajJmbEpCTXdSYkhtbHhkTnhBcmh5bXpEdUMyOUJnR2c4U1NfaERJNlVnQ0diV3JDUk95TVZ1ZUs3c1l4QVBadDZGcHhSSmhQSU9qQzRHQXJTazdsdjVXVlo2bVY1NF9EUmhpYmtMcFRFWmF3eVhrWjQxTU8tSUxMci1CUQ?oc=5",
+      "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/dai_dien_2_20261216182935.jpg"
+     },
+     {
+      "title": "Đồng chí Hồ Xuân Trường - Ủy viên dự khuyết Trung ương Đảng, Phó Bí thư Thường trực Tỉnh ủy Khánh Hòa chúc mừng Tòa Giám mục Giáo phận Nha Trang nhân dịp Lễ Giáng sinh năm 2026",
+      "summary": "Chiều 16-12, đồng chí Hồ Xuân Trường - Ủy viên dự khuyết Trung ương Đảng, Phó Bí thư Thường trực Tỉnh ủy Khánh Hòa đến thăm, chúc mừng Tòa Giám mục Giáo phận Nha Trang nhân dịp Lễ Giáng sinh năm 2026. Cùng đi có lãnh đạo các ban, sở, ngành của tỉnh.",
+      "url": "https://baokhanhhoa.vn/chinh-tri/202612/dong-chi-ho-xuan-truong-uy-vien-du-khuyet-trung-uong-dang-pho-bi-thu-thuong-truc-tinh-uy-khanh-hoa-chuc-mung-toa-giam-muc-giao-phan-nha-trang-nhan-dip-le-giang-sinh-nam-2026-ef15db9/",
+      "source": "Báo Khánh Hòa",
+      "date": "2026-12-16 18:41",
+      "g": "https://news.google.com/rss/articles/CBMixAJBVV95cUxORXFSWVZiN3p1aVU0NFZjZEgzVXUwbzZ6cWhObGJCTFhaMXBJdFZVSExpbWdsZW4tcnY0QjZXdnZfVHIxSzBwTDVVWGlLa2JKVEpENVlfdXBUR0I1YktpcjdRTHY0VmV3MmFMakY2R2xMOUtZUHJZVS1FZ29EQmNsLVhkOVc3VEQtUVV1U3Q5bGduTG14V2ViTG1qU2x0M3NHdGJUUW1sSW0wNVFLV09tX1lfbll3amt4VkFXdUk2ZmdTOUFkZUxoeFo3RmVaUllQbWlJb1hFVVdkWE1ORmRaS1FQTkFFa3F6X0dmQWJVQzFPRVF0TzVBTlBERkRGTlFuLTk5RVpUNmFFdmo2czVqVWVTam90U0Y1aEZuclJZXzZZSll4cmlESkJ0Q2FfSXN5Rl9BeUJtSmpab0dqWlVBa2JVWnc?oc=5",
+      "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/img_3289_20261216181000.jpg"
+     },
      {
       "title": "Sư đoàn 377 tuyên truyền truyền thống Quân đội tại trường học",
       "summary": "Hướng tới kỷ niệm 82 năm Ngày thành lập Quân đội nhân dân Việt Nam (22-12-1944 – 22-12-2026), ngày 16-12, Sư đoàn 377, Quân chủng Phòng không – Không quân tổ chức hoạt động tuyên truyền, giáo dục truyền thống tại Trường Phổ thông Dân tộc nội trú THCS và THPT Pi Năng Tắc (xã Bác…",
@@ -702,14 +723,6 @@
       "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/kd_20261216122837.jpg"
      },
      {
-      "title": "Khối thi đua các cơ quan tham mưu Tỉnh ủy, trực thuộc Tỉnh ủy và MTTQ tổng kết công tác năm 2026Khối thi đua các cơ quan tham mưu Tỉnh ủy ...",
-      "summary": "Sáng 16-12, Khối thi đua các cơ quan tham mưu Tỉnh ủy, trực thuộc Tỉnh ủy và MTTQ tổ chức Hội nghị tổng kết công tác thi đua, khen thưởng năm 2026.",
-      "url": "https://baokhanhhoa.vn/chinh-tri/202612/khoi-thi-dua-cac-co-quan-tham-muu-tinh-uy-truc-thuoc-tinh-uy-va-mttq-tong-ket-cong-tac-nam-2026-d2603bf/",
-      "source": "Báo Khánh Hòa",
-      "date": "2026-12-16 10:15",
-      "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/img_20261216_095829_20261216100449.jpg"
-     },
-     {
       "title": "Trường THCS Tây Nha Trang: Sinh động tuần lễ hưởng ứng 80 năm Ngày Toàn quốc kháng chiến",
       "summary": "Ngày 14/12, Trường THCS Tây Nha Trang (phường Tây Nha Trang, tỉnh Khánh Hòa) phát động tuần lễ hưởng ứng Kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 - 19/12/2026) cho toàn thể cán bộ, giáo viên, nhân viên và học sinh nhà trường.",
       "url": "https://www.vietnam.vn/truong-thcs-tay-nha-trang-sinh-dong-tuan-le-huong-ung-80-nam-ngay-toan-quoc-khang-chien",
@@ -717,6 +730,15 @@
       "date": "2026-12-15 22:17",
       "g": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUM4Yno4R0loeVlrbjJKZXBFRnQxdGdyQkljcEYtUXdZRFhZZHdFR2N4U1FZRFZLYVBmcUs3Z2RQRnNjdjNmdkZTX1VPYWR1R21oMksya21JWkROZFkwWlRaa1A5dW5GbjFTWUROWWNZeXV5RkstRVNhNll4RTQ0cUQ3cm1hOXNoNThjWFh4M2hDc1lCYkJ6M0o2bW9xX2dsZ0hJZzJTeUNnV1hRUHdr?oc=5",
       "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/15/1797346612148_5-193245.webp"
+     },
+     {
+      "title": "Đội Quản lý thị trường số 1 kiểm tra, giám sát hàng hóa tại các siêu thị",
+      "summary": "Trong 2 ngày 14 và 15-12, Đội Quản lý thị trường số 1 tổ chức kiểm tra, tuyên truyền và nắm tình hình kinh doanh hàng hóa phục vụ nhu cầu tiêu dùng dịp cuối năm và Tết Nguyên đán 2027 tại một số siêu thị trên địa bàn Nha Trang, gồm: Co.opmart, Lotte Mart, GO! và MM Mega Market.",
+      "url": "https://baokhanhhoa.vn/kinh-te/202612/doi-quan-ly-thi-truong-so-1-kiem-tra-giam-sat-hang-hoa-tai-cac-sieu-thi-4826be9/",
+      "source": "Báo Khánh Hòa",
+      "date": "2026-12-15 21:39",
+      "g": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVURMSy12MnQxcGxLODNsaGpRdWpMS3BqLW5QNVhCT1cwVk9rUkVLejZTelZvMFRYRndFOGw4OGdaenJialc1SlNHN0tyN256YTNNT244YTU3dkxYcEtRYTk2VkQ4ODRJQjlTR0x1bjJSdUh2RnM1eVN1bm1NNlJNaWpRTHd3d01qaXpvcnVpUFF5UG1RTUN6SVlFb3U4ZjJBTEZJay1PUFBXcHNiVjdPaUptQ1V6NHBpU0E?oc=5",
+      "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/coopmart_20261215210528.jpg"
      },
      {
       "title": "Nâng cao ý thức chấp hành pháp luật giao thông và kỹ năng lái xe an toàn cho cán bộ, giáo viên, học sinh Trường THCS Tây Khánh Sơn",
@@ -737,29 +759,11 @@
       "img": "https://congan.khanhhoa.gov.vn/FileStorage/Article/Thumbnail/Phongpc08/1797212812397_4739731894772023027_g5237196324975140763_d462b23a53a9c216ec04bc9cf87f16b6.jpg"
      },
      {
-      "title": "Công an xã Ninh Sơn tổ chức tuyên truyền pháp luật cho các em học sinh tại Phân hiệu Trường THPT Nguyễn Du - Ninh Sơn",
-      "summary": "",
-      "url": "https://congan.khanhhoa.gov.vn/vi/cong-an-xa-ninh-son-to-chuc-tuyen-truyen-phap-luat-cho-cac-em-hoc-sinh-tai-phan-hieu-truong-thpt",
-      "source": "Công An Tỉnh Khánh Hòa",
-      "date": "2026-12-15 15:00",
-      "g": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSEl4NE9RTksya1NsTmw1YUlLRkdlZmR0Z19WMzdJN2RxWlRrT29fMTFkZ0tfbkNRdVEydm1YOEMtbmc4MEZqSS1xdEluZnpFR1RkcFZBbWloOVBwZnFnUXhhUEVMek1uWUJpemFXOWJ5UUs3bWhsYWtRaHhVX00tc1l5bHdtbzB2dWFWVlBoajVqa3FtTG14NldLQVlya3BhNW5TSVhfdTN2cXFhUGlGbjJLQmxMeE5oOVR2NGtnMGFjRGRqRHBHNXJn?oc=5",
-      "img": "https://congan.khanhhoa.gov.vn/FileStorage/Article/Thumbnail/Caxninhson/1wupukog3hlwe9sie6qf1ugqnbpgmcjerhw0cetdv1c3jvbqiziywlu8xfgs0jtezej5.jpg"
-     },
-     {
-      "title": "Một ngày trải nghiệm thú vị về phòng cháy, chữa cháy cho giáo viên, phụ huynh và các em học sinh Trường mầm non song ngữ CleverKid",
-      "summary": "",
-      "url": "https://congan.khanhhoa.gov.vn/vi/mot-ngay-trai-nghiem-thu-vi-ve-phong-chay-chua-chay-cho-giao-vien-phu-huynh-va-cac-em-hoc-sinh",
-      "source": "Công An Tỉnh Khánh Hòa",
-      "date": "2026-12-15 15:00",
-      "g": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUVFBN3BkSllMSlVNZTNnRFkwU2NYSlRMVXo0cVNUc0pMSUxKeFZTc1JsQldhUG5QYndFbGlyTXhvdGN0dlpRSnJHUU9DTjZ3b21Fd1NvUi1wckdJQXBTOXN0Q0lXcVpXTmk5ZFZjVVVGSlNUWGt6dUVHbTFvZm5ydXhJV3VCekJ6b1VGa1lNVnBfM3VQbHAtaWFmcXpWY25RSGpFS3VlSVhNSWltNTJBaUJzSkM3UFJ0VVpBTWpBaWpKQVZsT3BR?oc=5",
-      "img": "https://congan.khanhhoa.gov.vn/FileStorage/Article/Thumbnail/admin/Tin-tuc/Thang7/cleverkid5.jpg"
-     },
-     {
       "title": "Các trường hợp chuyển đổi mục đích thị thực Việt Nam",
       "summary": "",
       "url": "https://congan.khanhhoa.gov.vn/vi/cac-truong-hop-chuyen-doi-muc-dich-thi-thuc-viet-nam",
       "source": "Công An Tỉnh Khánh Hòa",
-      "date": "2026-12-15 12:13",
+      "date": "2026-12-15 15:00",
       "g": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS05vREtleUlFMmlONHFsRWktMVJpbFQwOUFJMHBhcEM4djZLcmhXTnRmbE1qRU84LThpU0YtV2VmeDRMRzJ5bllsU3lNYTNzU05HakNDaXU5eW0tcWZoQTQxU05UNzhFT2F5YlBTV2ppb1B4WFBYd2tQajE5N3lpYmlfalJxZmVLLWkyc1k4WQ?oc=5",
       "logo": "congan.khanhhoa.gov.vn"
      },
@@ -797,21 +801,29 @@
     "name": "Pháp luật",
     "items": [
      {
-      "title": "Vụ tài xế tông xe công an ở Nha Trang: Tạm giữ 6 người liên quan đến ma túy",
-      "summary": "Công an tạm giữ 6 người liên quan vụ tài xế lái ô tô tông vào xe máy của lực lượng chức năng rồi bỏ chạy ở Nha Trang, lộ diện đường dây mua bán ma túy.",
-      "url": "https://www.24h.com.vn/an-ninh-xa-hoi/vu-tai-xe-tong-xe-cong-an-o-nha-trang-tam-giu-6-nguoi-lien-quan-den-ma-tuy-c51a1819803.html",
-      "source": "Tin tức 24h",
-      "date": "2026-12-17 00:01",
-      "g": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1RtM01BaktTclNRdG8zRHItZm1EbVR0NTlyYXVXcjNfY3dYQ1Z3T09GT1JBQ2k3Zi1ORjBWVTRxdk9Pd0E0d1FJZ1Z2VmlpVGVkTEJnS2paZFRiMkU5NDNPYW40WXE5Sml0MW1wcFAxakhtZ21wUWNQTlR5dE5LNERUV2xGZURpYVJrTnFfdHJjeS1OUnlDQnVfc0Y1VG1UcURBY3FxdzNoSWx3QWpkaFhoOURSYzJDMU0xeDNsU0pKd0Y5cTI3Zw?oc=5",
-      "img": "https://cdn.24h.com.vn/upload/4-2026/images/2026-12-16/1797432722-454-thumbnail-width740height495_anh_cat_3_2-auto-crop-watermark.png"
-     },
-     {
       "title": "Chạy quá tốc độ, ô tô hết hạn kiểm định, tài xế ở Khánh Hòa bị phạt đến 10 triệu đồng",
       "summary": "Ngày 16/12, trên quốc lộ 1A, lực lượng CSGT Công an tỉnh Khánh Hòa phát hiện và xử lý xe ô tô vừa chạy quá tốc độ quy định, vừa lưu thông khi giấy chứng nhận kiểm định an toàn hết hiệu lực.",
       "url": "https://baoxaydung.vn/chay-qua-toc-do-o-to-het-han-kiem-dinh-tai-xe-o-khanh-hoa-bi-phat-den-10-trieu-dong-192261216151928011.htm",
       "source": "Báo Xây dựng",
       "date": "2026-12-16 23:11",
       "img": "https://baoxaydung.mediacdn.vn/zoom/600_315/603483875699699712/2026/12/16/img4857-17974090273782092470916-30-0-830-1280-crop-17974090526421217691902.jpeg"
+     },
+     {
+      "title": "Vụ tài xế tông xe công an ở Nha Trang: Tạm giữ 6 người liên quan đến ma túy",
+      "summary": "Công an tạm giữ 6 người liên quan vụ tài xế lái ô tô tông vào xe máy của lực lượng chức năng rồi bỏ chạy ở Nha Trang, lộ diện đường dây mua bán ma túy.",
+      "url": "https://www.24h.com.vn/an-ninh-xa-hoi/vu-tai-xe-tong-xe-cong-an-o-nha-trang-tam-giu-6-nguoi-lien-quan-den-ma-tuy-c51a1819803.html",
+      "source": "Tin tức 24h",
+      "date": "2026-12-16 23:02",
+      "img": "https://cdn.24h.com.vn/upload/4-2026/images/2026-12-16/1797432722-454-thumbnail-width740height495_anh_cat_3_2-auto-crop-watermark.png"
+     },
+     {
+      "title": "Phối hợp kiểm soát, ngăn chặn buôn lậu và hàng giả",
+      "summary": "--> Chuyên mục Hoạt động lãnh đạo tỉnh Nhân sự mới Media --> English Liên hệ Góc Review Tìm kiếm Toggle main menu visibility Chính trị Giải Búa Liềm Vàng Quốc hội - HĐND Bảo vệ nền tảng tư tưởng của Đảng Xây dựng Đảng Dân vận khéo Hoạt động lãnh đạo Trung ương Nhân sự mới Chính…",
+      "url": "https://baokhanhhoa.vn/kinh-te/202612/phoi-hop-kiem-soat-ngan-chan-buon-lau-va-hang-gia-b67629e/",
+      "source": "Báo Khánh Hòa",
+      "date": "2026-12-16 20:08",
+      "g": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNckxXdGNHb2N2dVpzaVdPWkJqTU8wUHJQSE9UakFkUVhlVm1Ld0VncVBtQkthMzF2eVhCX3I3VUNRLU4wckRJMnkzSUdxd1kzVFdQeV9NdjdfcUVNajBLdlFxdUpJVnBRYW5YOHRxUnJQRzgwMk82azRwcG5FN0FkbnZJRmRxUGtUUGhHd1M0UXlQdi1WWEhyR3FPMGg?oc=5",
+      "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/anh_20261216195500.jpg"
      },
      {
       "title": "Xử phạt nam thanh niên không chấp hành hiệu lệnh của Cảnh sát giao thông",
@@ -821,15 +833,6 @@
       "date": "2026-12-16 17:50",
       "g": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNUdybUlrN1pYY1hRWE1lanJJN25ncVpubWFyem5CVXBKdjFJUVpTMGZuQmJrSVNia2wyYWdaQUtuYzlSUExvOWlyM2Q4TVhsSlJTXzI3cm1icWlSRGM1Ri1IZk90NWtNLUkyMXR6ZVgyRUNaNEw1QjFPSDhzaTA2QnZiTm9STVJJYXI5YXZrb0txbHFaZkpoaDN1SFdFd2NQTTZQeXQzVkVsQmZ0a0VRYzhWUXpQdkpKRllmZDVRU3dPc0tkanRUa25VdjJ5NDNVNGNJ?oc=5",
       "img": "https://baokhanhhoa.vn/file/e7837c02857c8ca30185a8c39b582c03/122026/a1_20261216162636.jpg"
-     },
-     {
-      "title": "Công an xã Tây Ninh Hòa tuyên truyền về phòng, chống ma túy cho học sinh",
-      "summary": "",
-      "url": "https://congan.khanhhoa.gov.vn/vi/cong-an-xa-tay-ninh-hoa-tuyen-truyen-ve-phong-chong-ma-tuy-cho-hoc-sinh",
-      "source": "Công An Tỉnh Khánh Hòa",
-      "date": "2026-12-16 17:35",
-      "g": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2w0c09Jby1KQl9DMzRYNkhOaGpLdjVkRHdqNmhQVkRRS0J4SnU0VGZsQ0JmMXZuTlB5cXZsRHd2NXdRWFFoT0RqbFZiN2Y0dmtzOFJsdGxNcWFOV3VOZnpsSURyZTdBd2tSMGNoaGIwSWI2WjFOMnlaaGVIV1FoMTR4V0o5ai1vS1VFVzkyd1dKZzVmRFlmblhYTkQwdFZWQ185dlJqSno?oc=5",
-      "img": "https://congan.khanhhoa.gov.vn/FileStorage/Article/Thumbnail/Caxtayninhhoa/hanvahocsinh.jpg"
      },
      {
       "title": "Công an tỉnh Khánh Hòa thông báo đến các tổ chức, chuyên gia có chức năng tư vấn, thẩm định giá tài sản thanh lý",
@@ -903,24 +906,6 @@
       "img": "https://congan.khanhhoa.gov.vn/FileStorage/Article/Thumbnail/Caxdientho/1797308288720_5425962745529118108_5425962745529118108_27834e1caaaabdceed3c0d031bdedc4a.jpg"
      },
      {
-      "title": "Đấu tranh hiệu quả với tội phạm truy nã quốc tế",
-      "summary": "",
-      "url": "https://congan.khanhhoa.gov.vn/vi/dau-tranh-hieu-qua-voi-toi-pham-truy-na-quoc-te",
-      "source": "Công An Tỉnh Khánh Hòa",
-      "date": "2026-12-15 15:00",
-      "g": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTlMzWC1rRjVicndXcFBLU3JDMzAzdEdXYndqSk5uX3RaUDhjOGk4bjBaN05hSFBZdUlqT1VMQk1PSS1IcmN3U0R4YlJSXzZqbjRpYUZ3WmNSenp1d1NjRHV5UmVPNlY5bVdBUmxSU25zVDQyQW1Mbm8wc3g4VjNEMGo0M2dtQjkw?oc=5",
-      "img": "https://congan.khanhhoa.gov.vn/FileStorage/Article/Thumbnail/anninhtv1/Anh-1-2.jpg"
-     },
-     {
-      "title": "Tuổi trẻ Công an Khánh Hòa dâng hương, dâng hoa tri ân các anh hùng liệt sĩ",
-      "summary": "",
-      "url": "https://congan.khanhhoa.gov.vn/vi/tuoi-tre-cong-an-khanh-hoa-dang-huong-dang-hoa-tri-an-cac-anh-hung-liet-si",
-      "source": "Công An Tỉnh Khánh Hòa",
-      "date": "2026-12-15 15:00",
-      "g": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbTltWWRXeUV5ZExDamJEVDVaWEJTQks5dDJJZXBDZHc4cG40QzZXRGNhSWxpWEpZZzd5anQ5SDQ1TG4xZ3RCQl9na2VxQzRmYkNqbkRqNEgyZlUtMHlUWno0UFVVVnc0OE4xcVJjalktT05RN0Nac24yRWdrSnRCcmhXNDV5b25ERWZiY2FvMElfY2hYSGUycUt3VU5ab1ZKaFQyQ1NPOTZjSHk3?oc=5",
-      "img": "https://congan.khanhhoa.gov.vn/FileStorage/Article/Thumbnail/px03/TQUAN/2026/TThang1/2aOboRJrYYqNponsDkhlgTFx4jOUBRk65T3DQor2.jpg"
-     },
-     {
       "title": "Thông báo tìm chủ sở hữu máy nén khí liên quan đến vụ án Tàng trữ trái phép vật liệu nổ",
       "summary": "",
       "url": "https://congan.khanhhoa.gov.vn/vi/thong-bao-tim-chu-so-huu-may-nen-khi-lien-quan-den-vu-an-tang-tru-trai-phep-vat-lieu-no",
@@ -928,6 +913,24 @@
       "date": "2026-12-15 14:49",
       "g": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZjd5REZxdGVMQmJzS0RDNlBZWXlHWDdIV09SSFlxUkdsSUxkamJFTkRwbjE4ZkpfT0lTZmZISjlVdTl3N05hSjJsMlJlMjVKRWk4MDA5YkJRYTNtZTRGZlpqd1F4ZVZoTnpITmpGS2wzM3NyMW5CQzhyMVNyWHJ3ZmV4aWdWSTl2VjNBUUt3RnZ6cHl5MzB1aGtZZVY4Qjd5enpsWURKOEtZOWkwMEoyWXJkQTNWNXNFZFViME93?oc=5",
       "img": "https://congan.khanhhoa.gov.vn/FileStorage/Article/Thumbnail/bbtxuatban/cakh_TB.png"
+     },
+     {
+      "title": "Khánh Hòa: Tài xế ô tô nghi chở ma túy tông vào xe công an để bỏ chạy | 60 Giây Sáng ngày 15/12/2026",
+      "summary": "Chương trình 60 Giây Sáng - Ngày 15/12/2026 đem đến cho quý vị những thông tin đáng chú ý sau.",
+      "url": "https://voh.com.vn/thoi-su/khanh-hoa-tai-xe-o-to-nghi-cho-ma-tuy-tong-vao-xe-cong-an-de-bo-chay-60-giay-sang-ngay-15-12-2026-686438.html",
+      "source": "VOH",
+      "date": "2026-12-15 12:02",
+      "g": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWndWSGRXU29XeThobzNIQVVBUmZsN2xjVWJYSDZrQ3hnNkZpN0RwQzltMTF5dGlPejFIVmx2emotb3VjMlgwUVBZVFV1eldwbkkxZUhqVHQ1WFU4QjNwbUJTNjduWHd2SUJVWndQS3RXMm5Ia0daNzk0bjBPdHVwYjB2RTVqV215dkxwbzBxcTREWDRtbDB6ck5WWmhIazl2VjRVdEI0S2lKQkpnMmdCMnZJV1N1WGszYU95RUdzVHpBMktramlXbm1RUzhmUjZiNUE?oc=5",
+      "img": "https://image.voh.com.vn/voh/image/2026/12/15/60s-sang-1-17973073268231923962007-43-0-1048-1920-crop-1797307356086297094409-114811.png?w=600"
+     },
+     {
+      "title": "Sáng 04/11, Quốc hội thảo luận tại Hội trường về dự án Luật An ninh dữ liệu và Luật Định danh và xác thực điện tử",
+      "summary": "",
+      "url": "https://congan.khanhhoa.gov.vn/vi/sang-0411-quoc-hoi-thao-luan-tai-hoi-truong-ve-du-an-luat-an-ninh-du-lieu-va-luat-dinh-danh-va-xac",
+      "source": "Công An Tỉnh Khánh Hòa",
+      "date": "2026-12-15 12:01",
+      "g": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSzNGMVU4Q284VmhhWlhpS2J3YkhQYW5fd25qQ2hteEMxTG5kYWpzZkk3ektNM1h6MGNDdDMxT05Ic1NhSDRGNVdmTC1JOW9hTDcyWjNsczlyczE1RkY4ZDRZZXRiR2RsSTJqLWdubFZ5NUxVNk5wN2ktVEFUMWdWYW5WNGJpazUwSnFHaDc0bTFvVkhKNFdHZXY4Z2VNV05MWjBmUWtCdXBmVGlMbVprb3E2NVltSnZ2TmdsTjBIM0VncUJHU1ZzaWhlamg?oc=5",
+      "img": "https://congan.khanhhoa.gov.vn/FileStorage/Article/Thumbnail/admin/Tin-tuc/2026/T10/quochoi411.jpg"
      }
     ]
    },
@@ -1013,7 +1016,7 @@
      },
      {
       "title": "Áp thấp nhiệt đới gây gió mạnh, sóng lớn trên Biển Đông, Nghệ An - Khánh Hòa chủ động ứng phó",
-      "summary": "Podcast YouTube Cần biết Quảng cáo Xin chào, Cài đặt tài khoản Tin đã lưu Bình luận của bạn Lịch sử giao dịch Dành cho bạn Vào Tuổi Trẻ Sao Thoát Tuổi Trẻ Sao Đăng xuất Đăng ký Tuổi Trẻ Sao Vào trang Tuổi Trẻ Sao Mới nhất Zoom Xem nhiều Video Thời sự Thế giới Pháp luật Kinh…",
+      "summary": "Dự báo trong đêm nay và ngày mai (7-12), áp thấp nhiệt đới đi theo hướng tây bắc với tốc độ khoảng 10km/h và có khả năng suy yếu thành một vùng áp thấp trên vùng biển phía tây đặc khu Hoàng Sa.",
       "url": "https://tuoitre.vn/ap-thap-nhiet-doi-gay-gio-manh-song-lon-tren-bien-dong-nghe-an-khanh-hoa-chu-dong-ung-pho-100261206165739508.htm",
       "source": "Báo Tuổi Trẻ",
       "date": "2026-12-06 17:29",
@@ -1067,11 +1070,10 @@
    }
   ],
   "failed": {
-   "https://vnexpress.net/rss/bat-dong-san.rss": "TimeoutError: The read operation timed out",
-   "https://baoxaydung.vn/index.rss": "ParseError: not well-formed (invalid token): line 47, column 72",
-   "https://plo.vn/rss": "ParseError: not well-formed (invalid token): line 1, column 1"
+   "https://plo.vn/rss": "ParseError: not well-formed (invalid token): line 1, column 1",
+   "https://baoxaydung.vn/index.rss": "ParseError: not well-formed (invalid token): line 47, column 72"
   },
-  "n_failed": 3
+  "n_failed": 2
  },
  "chung_khoan": {
   "name": "Chứng khoán – Tin tức",
@@ -1081,12 +1083,44 @@
     "name": "Xây dựng – Đầu tư công",
     "items": [
      {
+      "title": "Hà Nội: Hàng nghìn tỷ đồng chậm giải ngân; đề nghị thanh tra toàn diện đối tượng hưởng chế độ 178",
+      "summary": "Kiểm toán Nhà nước (KTNN) chỉ ra nhiều tồn tại trong quản lý ngân sách tại Hà Nội: nợ thuế vượt mức tối đa được giao, hàng nghìn tỷ đồng vốn đầu tư công không giải ngân hết, tạm ứng quá hạn chưa thu hồi tăng mạnh và 162 dự án chậm tiến độ kéo dài.",
+      "url": "https://cafef.vn/ha-noi-hang-nghin-ty-dong-cham-giai-ngan-de-nghi-thanh-tra-toan-dien-doi-tuong-huong-che-do-178-188261217072832019.chn",
+      "source": "CafeF",
+      "date": "2026-12-17 07:36",
+      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/17/avatar1797467292706-1797467293607805216362.jpg"
+     },
+     {
+      "title": "Hoà Bình (HBC) ký hợp đồng xây dựng gói thầu nhà máy Pomina giá trị 2.500 tỷ đồng",
+      "summary": "(ĐTCK) Sáng ngày 15/12/2026, Tập đoàn Xây dựng Hòa Bình và Công ty Cổ phần Tôn Pomina ký kết hợp đồng thi công xây dựng Dự án Nhà máy Tôn Pomina giai đoạn 2, tổng giá trị gói thầu gần 2.500 tỷ đồng. Hòa Bình (HBC): Doanh thu nửa đầu năm tăng gần 100%, hoàn thành gần 33% kế hoạch…",
+      "url": "https://www.tinnhanhchungkhoan.vn/hoa-binh-hbc-ky-hop-dong-xay-dung-goi-thau-nha-may-pomina-gia-tri-2500-ty-dong-post403341.html",
+      "source": "Tin nhanh chứng khoán",
+      "date": "2026-12-17 07:11",
+      "img": "https://image.tinnhanhchungkhoan.vn/w800/Uploaded/2026/djshp/2026_12_16/hoa-binh-ky-ket-tong-thau-xay-dung-nha-may-ton-pomina-giai-doan-2-7921-7929.jpg"
+     },
+     {
       "title": "Nhật Bản mất 6 năm, Pháp mất 3 năm, Việt Nam chỉ cần 33 tháng để hoàn thành công trình dài 1.500 mét, vốn đầu tư 2.000 tỷ đồng",
       "summary": "Cầu Mỹ Thuận dài 1.535 m, hoàn thành chỉ sau 33 tháng thi công, sớm hơn kế hoạch 3 tháng. Trong khi nhiều công trình có nhịp chính tương đương tại Nhật Bản và châu Âu mất nhiều thời gian hơn.",
-      "url": "https://cafebiz.vn/nhat-ban-mat-6-nam-phap-mat-3-nam-viet-nam-chi-can-33-thang-de-hoan-thanh-cong-trinh-dai-1500-met-von-dau-tu-2000-ty-dong-176261216224155858.chn",
-      "source": "CafeBiz",
-      "date": "2026-12-17 05:34",
-      "img": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/16/avatar1797435573543-17974355738741599028512-0-83-748-1280-crop-1797435676352801096475.jpg"
+      "url": "https://cafef.vn/nhat-ban-mat-6-nam-phap-mat-3-nam-viet-nam-chi-can-33-thang-de-hoan-thanh-cong-trinh-dai-1500-met-von-dau-tu-2000-ty-dong-188261216232747379.chn",
+      "source": "CafeF",
+      "date": "2026-12-17 06:58",
+      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797438255201-17974382559332059056085.jpg"
+     },
+     {
+      "title": "TP Hồ Chí Minh dự kiến giải ngân vốn đầu tư công vượt kế hoạch",
+      "summary": "VTV.vn - Sau nhiều năm gặp khó khăn trong giải ngân vốn đầu tư công, năm nay, TP Hồ Chí Minh dự kiến giải ngân vượt kế hoạch được giao, ước đạt 100,9%.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaFBMcWM4a2hJY2I0N1NwYUF0VmFIUllsbEM5TkVlYUg0aUVyMjhxZ2Zva3BjQzViRU81MGRPRnJtR1JMX2JzNk1CTkxqa2Y1M0hKeXFhUnZLa2ZpWnpBU3R3c0hFTktqVWlEMFFjOW9ZVlVDR1dmQWIwTE9Ec29KeDN5b0E2UUZZalBtM2tuNW9RWTVvMlpJQlRXZ0I3MXZLdVE?oc=5",
+      "source": "VTV",
+      "date": "2026-12-17 06:43",
+      "logo": "vtv.vn"
+     },
+     {
+      "title": "Ngày 17/12: Giá cao su trên các sàn giao dịch tại châu Á đồng loạt khởi sắc",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONVBmN1Nmckc0ajB2VnlVUkQ3MXJPMU5QeU9aaVd2T1hBTUV6Q25DblM3cENOWV9CLXdaLWRmMFBaLTBfR1EwbVd5eEdBbjFTaWp1TTVmekN2V3dXQm9SRGoyNjloSm5reFg3U1EwLUVFUXBmSjdUaGtmMU00eWthcnRYam54OVgteEQ2TjN4N2hpdmZHR1h4SFhjSlVvaldxS2F5Ul9zcVA4Z3dHamJ0RVM1QVhQQ21zbWlSNg?oc=5",
+      "source": "Thời báo Tài chính Việt Nam",
+      "date": "2026-12-17 06:09",
+      "logo": "thoibaotaichinhvietnam.vn"
      },
      {
       "title": "Dự án 220 tỷ vừa khởi công đã bị hủy, dân &apos;nín thở&apos; qua đường độc đạo",
@@ -1145,60 +1179,28 @@
       "img": "https://cdn-images.vtv.vn/zoom/600_315/66349b6076cb4dee98746cf1/2026/12/15/thong-bao-53243683268255759122936-55722135428070305788302.png"
      },
      {
+      "title": "Becamex Group (BCM) chi hơn 400 tỷ đồng góp vốn vào doanh nghiệp hạ tầng khu công nghiệp",
+      "summary": "Khoản đầu tư gắn với kế hoạch triển khai dự án VSIP IV tại TP. HCM.",
+      "url": "https://nguoiquansat.vn/becamex-group-bcm-chi-hon-400-ty-dong-gop-von-vao-doanh-nghiep-ha-tang-khu-cong-nghiep-333811.html",
+      "source": "Người Quan Sát",
+      "date": "2026-12-16 23:51",
+      "img": "https://nqs.1cdn.vn/2026/12/16/73BC_screenshot-2026-12-16-225006.jpg"
+     },
+     {
+      "title": "Ba gói thầu xây lắp cao tốc gần 24.000 tỷ kết nối nước láng giềng chậm tiến độ, lãnh đạo tỉnh yêu cầu lập đường dây nóng",
+      "summary": "Tại cuộc họp đánh giá tiến độ dự án, Chủ tịch UBND tỉnh Nghệ An yêu cầu thiết lập đường dây nóng để các nhà thầu trực tiếp phản ánh những vướng mắc chưa được các đơn vị, địa phương giải quyết kịp thời.",
+      "url": "https://nguoiquansat.vn/ba-goi-thau-xay-lap-cao-toc-gan-24-000-ty-ket-noi-nuoc-lang-gieng-cham-tien-do-lanh-dao-tinh-yeu-cau-lap-duong-day-nong-333798.html",
+      "source": "Người Quan Sát",
+      "date": "2026-12-16 23:30",
+      "img": "https://nqs.1cdn.vn/2026/12/16/4E05_cao-toc-nghe-an-1.jpg"
+     },
+     {
       "title": "Bí thư Sơn La: Kiên quyết thay thế cán bộ yếu kém trong triển khai dự án cao tốc",
       "summary": "Sơn La yêu cầu chính quyền cấp xã, phường nêu cao trách nhiệm trong triển khai các dự án cao tốc; kiên quyết xem xét điều chuyển, thay thế cán bộ yếu kém, thiếu tinh thần trách nhiệm, không để ảnh hưởng tiến độ. Tăng trưởng thấp nhất cả nước năm 2026, Sơn La đặt mục tiêu bứt tốc…",
       "url": "https://tienphong.vn/bi-thu-son-la-kien-quyet-thay-the-can-bo-yeu-kem-trong-trien-khai-du-an-cao-toc-post1903669.tpo",
       "source": "Tiền Phong",
       "date": "2026-12-16 23:26",
       "img": "https://cdn.tienphong.vn/images/NhKddU-MAhrkNNAZf3qGEg91kZ7wdELIcCNvDP-yGM3TKJ4iwMXly3CbMYqgNiTE6yI2SRsJ8DQPuDY1Z7QHDg/cao-toc-hoa-binh-moc-chau.jpg.avif"
-     },
-     {
-      "title": "Gia Lai: Hoàn thành mẻ cấp phối đá dăm đầu tiên trên toàn dự án Cao tốc Quy Nhơn - Pleiku",
-      "summary": "Tính đến ngày 16/12, dự án cao tốc Quy Nhơn - Pleiku (Gia Lai) đã đặt dấu mốc quan trọng đầu tiên khi hoàn thiện thảm 400m đầu tiên đối với lớp móng cấp phối đá dăm trên toàn dự án.",
-      "url": "https://baoxaydung.vn/gia-lai-hoan-thanh-me-cap-phoi-da-dam-dau-tien-tren-toan-du-an-cao-toc-quy-nhon-pleiku-192261216142403353.htm",
-      "source": "Báo Xây dựng",
-      "date": "2026-12-16 22:30",
-      "img": "https://baoxaydung.mediacdn.vn/zoom/600_315/603483875699699712/2026/12/16/dji0127-17973916483471337643092-0-0-1600-2560-crop-17974057028152034657322.jpg"
-     },
-     {
-      "title": "Ninh Bình: Khởi công Dự án tuyến đường trục động lực phát triển kinh tế-xã hội",
-      "summary": "Ngày 16/12, Ủy ban nhân dân tỉnh Ninh Bình tổ chức Lễ khởi công Dự án xây dựng tuyến đường trục động lực phát triển kinh tế-xã hội tỉnh Ninh Bình (Hoa Lư-Nam Định). Khởi công, khánh thành các công trình mang tính biểu tượng quốc gia Nỗ lực tìm giải pháp để Vùng đồng bằng sông…",
-      "url": "https://nhandan.vn/ninh-binh-khoi-cong-du-an-tuyen-duong-truc-dong-luc-phat-trien-kinh-te-xa-hoi-post1010824.html",
-      "source": "Báo Nhân Dân",
-      "date": "2026-12-16 21:37",
-      "img": "https://cdn.nhandan.vn/images/AGUInXPcPTM7fWJmRIq_Lcf0E4nvzFtOMb0-MGx8nWMiQOiud7oBw-Ueaw3PA-ao/9.jpg.avif"
-     },
-     {
-      "title": "Phá dỡ chung cư 5 tầng gần 50 năm tuổi, nhường chỗ xây tòa nhà 15 tầng, vốn đầu tư hơn 500 tỷ đồng",
-      "summary": "Hai khu chung cư 5 tầng tại tỉnh Ninh Bình đang được tháo dỡ để tạo mặt bằng triển khai dự án xây dựng tòa nhà chung cư cho thuê cao 15 tầng.",
-      "url": "https://cafebiz.vn/pha-do-chung-cu-5-tang-gan-50-nam-tuoi-nhuong-cho-xay-toa-nha-15-tang-von-dau-tu-hon-500-ty-dong-176261216135250587.chn",
-      "source": "CafeBiz",
-      "date": "2026-12-16 21:13",
-      "img": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/16/avatar1797403957782-1797403957979419498501.png"
-     },
-     {
-      "title": "Thiết bị duy trì sự sống cho người bệnh bị đẩy giá tại bệnh viện công, ai là tác giả của các gói thầu?",
-      "summary": "Cùng một model thiết bị y tế, giá trúng thầu tại bệnh viện công lập cao hơn giá bán cho cơ sở y tế tư nhân, theo kết luận thanh tra vừa được Thanh tra Chính phủ công khai. Tại 8 gói thầu thiết bị xạ trị, chẩn đoán hình ảnh chỉ có một công ty tham dự thầu.",
-      "url": "https://cafebiz.vn/thiet-bi-duy-tri-su-song-cho-nguoi-benh-bi-day-gia-tai-benh-vien-cong-ai-la-tac-gia-cua-cac-goi-thau-17626121613582491.chn",
-      "source": "CafeBiz",
-      "date": "2026-12-16 20:51",
-      "img": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/16/avatar1797404212363-1797404212999976363433-203-0-1072-1390-crop-1797404272312481305350.jpg"
-     },
-     {
-      "title": "Ban hành quy chuẩn mới, siết quản lý chất lượng vật liệu xây dựng",
-      "summary": "Bộ Xây dựng vừa ban hành Quy chuẩn kỹ thuật quốc gia QCVN 16:2026/BXD, thay thế quy chuẩn năm 2023, với nhiều quy định mới về chứng nhận hợp quy, ghi nhãn và truy xuất nguồn gốc sản phẩm, hàng hóa vật liệu xây dựng . Quy chuẩn có hiệu lực từ ngày 1/7/2027. Bộ Xây dựng hợp nhất…",
-      "url": "https://nhandan.vn/ban-hanh-quy-chuan-moi-siet-quan-ly-chat-luong-vat-lieu-xay-dung-post1010800.html",
-      "source": "Báo Nhân Dân",
-      "date": "2026-12-16 19:14",
-      "img": "https://cdn.nhandan.vn/images/pPCrp5GVtuG3SG30IiOjUTHwDUt_AQ8kpZA0ewrbwJGAgwGIONvpEnseODsPTwYUntR4Z1-mutgr2o57bUuDureuE82jM7GmWKSqCdvYVHc/ndo_br-ximang-quychuan-1920x1080.jpg.avif"
-     },
-     {
-      "title": "Sau gần 1 năm khởi công, sân vận động 135.000 chỗ ngồi lớn nhất hành tinh do Vingroup của tỷ phú Phạm Nhật Vượng xây dựng, có mái che đóng mở tự động hiện ra sao?",
-      "summary": "Theo tiến độ dự kiến, toàn bộ sân vận động VinFast sẽ chính thức hoàn thành vào tháng 7/2027.",
-      "url": "https://cafebiz.vn/sau-gan-1-nam-khoi-cong-san-van-dong-135000-cho-ngoi-lon-nhat-hanh-tinh-do-vingroup-cua-ty-phu-pham-nhat-vuong-xay-dung-co-mai-che-dong-mo-tu-dong-hien-ra-sao-176261216113025191.chn",
-      "source": "CafeBiz",
-      "date": "2026-12-16 18:39",
-      "img": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/16/avatar1797410585199-1797410585920756206912.png"
      }
     ]
    },
@@ -1207,20 +1209,36 @@
     "name": "Ngân hàng",
     "items": [
      {
+      "title": "Một cổ phiếu ngân hàng bất ngờ tăng dựng đứng, sắp đón thương vụ tăng vốn kỷ lục",
+      "summary": "Cổ phiếu này đã tăng hơn 60% trong vòng 7 tháng, đưa vốn hóa ngân hàng tiến sát mốc 50.000 tỷ đồng.",
+      "url": "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-tang-dung-dung-sap-don-thuong-vu-tang-von-ky-luc-188261217003021197.chn",
+      "source": "CafeF",
+      "date": "2026-12-17 07:54",
+      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797442138871-17974421397771757585342.png"
+     },
+     {
+      "title": "EU bổ nhiệm tân Chủ tịch Ngân hàng Trung ương châu Âu",
+      "summary": "Theo phóng viên TTXVN tại Pháp, Liên minh châu Âu (EU) ngày 16/12 đã chính thức bổ nhiệm nhà kinh tế Tây Ban Nha Pablo Hernández de Cos làm Chủ tịch tiếp theo của Ngân hàng Trung ương châu Âu (ECB), thay bà Christine Lagarde, dự kiến rời nhiệm sở ngày 7/2/2027. EU phê chuẩn đề…",
+      "url": "https://baotintuc.vn/eu-bo-nhiem-tan-chu-tich-ngan-hang-trung-uong-chau-au-post1411629.html",
+      "source": "Báo Tin tức (TTXVN)",
+      "date": "2026-12-17 07:07",
+      "img": "https://media3.baotintuc.vn/images/vjKLemGTQ4O9j8oRJqNpoim0OW45DkwQCeCdDxXfq0spaGdaqkV3GOIyXFAUNP87/ttxvn_br_eu.jpg.avif"
+     },
+     {
+      "title": "4 Ngân hàng Trung ương cùng công bố quyết định lãi suất ngày 17/12, hé mở hướng đi năm 2027",
+      "summary": "Trong khi Anh và khu vực đồng euro được dự báo nối bước Fed tăng lãi suất, Na Uy và Mexico nhiều khả năng sẽ giữ nguyên lãi suất, cho thấy sự phân hóa trong chính sách tiền tệ.",
+      "url": "https://nguoiquansat.vn/4-ngan-hang-trung-uong-cung-cong-bo-quyet-dinh-lai-suat-ngay-17-12-he-mo-huong-di-nam-2027-333761.html",
+      "source": "Người Quan Sát",
+      "date": "2026-12-17 06:00",
+      "img": "https://nqs.1cdn.vn/2026/12/16/2B83_banks-promote-the-interest-rate-support-program-for-enterprises0411180723-167885215933260300536.jpg"
+     },
+     {
       "title": "Việt Nam và Ngân hàng Thế giới trao Hiệp định vay 511,22 triệu USD phát triển hạ tầng thích ứng biến đổi khí hậu",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNmFNRjYzVXNrbzVJSGE2ZmVrZ1pSb2ZaV3hINk41Y0pGcjVfSkF4SkVjYmM2ZDBuek9kLUJMOW5GMEFjbmQxVldiY1lWMk5kY3ZFazRhNU9pMjgyWkNfRENyS19fTllheFgyZ3I1Zm9uODdBZWt5eGZ5OXMwV1o2cHdtZ1FEYWtDMGJKS3A2cHdlX0ZBaEtvNzB4ckVNZENNcnNXeW1aRmpfMHlnaW5aS0owbm80OHJ3ZDhCUUFPNkUzMnpQdU5wMDExQnlDZjE5cVBHeG9kQ1dvWFE0S2o0NEd2YXBpazZrbHdmNGJMTQ?oc=5",
       "source": "Thời báo Tài chính Việt Nam",
       "date": "2026-12-17 05:36",
       "logo": "thoibaotaichinhvietnam.vn"
-     },
-     {
-      "title": "Đinh Thị Khánh Huyền SN 2003 chuyển khoản 25.950.000 đồng vào tài khoản MB Bank của Nguyễn Thị Lan Hương SN 1994: Công an rà soát, xác minh giao dịch",
-      "summary": "Ngày 16/12, Công an xã Phong Dụ Hạ, tỉnh Lào Cai đã hỗ trợ một người phụ nữ nhận lại đầy đủ 25.950.000 đồng do chuyển khoản nhầm vào tài khoản người khác.",
-      "url": "https://cafef.vn/dinh-thi-khanh-huyen-sn-2003-chuyen-khoan-25950000-dong-vao-tai-khoan-mb-bank-cua-nguyen-thi-lan-huong-sn-1994-cong-an-ra-soat-xac-minh-giao-dich-188261216220319129.chn",
-      "source": "CafeF",
-      "date": "2026-12-17 05:25",
-      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797433339937-17974333408792142440745.jpg"
      },
      {
       "title": "Cổ phiếu ngân hàng được sang tay hàng nghìn tỷ đồng, dòng tiền nào đứng sau?",
@@ -1231,14 +1249,6 @@
       "logo": "vietnamnet.vn"
      },
      {
-      "title": "Chuyển khoản 3,7 tỷ đồng, giao dịch thành công mới phát hiện chuyển nhầm: Người đàn ông cầu cứu công an",
-      "summary": "Giao dịch tiền tỷ nhưng người đàn ông này lại quá bất cẩn.",
-      "url": "https://cafef.vn/chuyen-khoan-37-ty-dong-giao-dich-thanh-cong-moi-phat-hien-chuyen-nham-nguoi-dan-ong-cau-cuu-cong-an-188261216135515566.chn",
-      "source": "CafeF",
-      "date": "2026-12-17 04:52",
-      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797404101826-1797404102674895896314.jpg"
-     },
-     {
       "title": "Việt Nam xem xét khả năng phát hành trái phiếu quốc tế",
       "summary": "VTV.vn - Bộ Tài chính đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế cho Việt Nam, dự kiến khoảng 1.480 tỷ USD.",
       "url": "https://vtv.vn/viet-nam-xem-xet-kha-nang-phat-hanh-trai-phieu-quoc-te-100261216104242833.htm",
@@ -1247,20 +1257,12 @@
       "img": "https://cdn-images.vtv.vn/zoom/600_315/66349b6076cb4dee98746cf1/2026/12/16/130627-bt-lam-viec-voi-eximbank-1-76850110810045252093438-06888443159423360988325.jpg"
      },
      {
-      "title": "Một cổ phiếu ngân hàng bất ngờ tăng dựng đứng, sắp đón thương vụ tăng vốn kỷ lục",
-      "summary": "Cổ phiếu này đã tăng hơn 60% trong vòng 7 tháng, đưa vốn hóa ngân hàng tiến sát mốc 50.000 tỷ đồng.",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGtDVGNVQ0dzSE1pLU9rYU84NW1ZZ1RVUkR5X1BvVmlvMFlkMFlzWFhFLVVXQzJVVlVxdlVXZHdrWjJUaXlYUHZBRXFmR2F3elhiTjNnUmlLQ2FXc1dXNzVpYTRaUW1zWEgtVHRSNzNRWDEzeFExSXFDaHlSUWs4YjJOOUNEVkQ5Mk1TeVJ1azlNUHVSN1AyZ2htazM2UFJ4WXRycTQxQ0dRQlF2SU81TGlhQXA3VEpnamdz?oc=5",
-      "source": "CafeF",
-      "date": "2026-12-17 01:01",
-      "logo": "cafef.vn"
-     },
-     {
       "title": "Nhân viên ngân hàng 25 tuổi bỏ việc về làm trưởng thôn",
       "summary": "Trần Anh Lan Như, 25 tuổi, bỏ việc ở ngân hàng, về quê làm trưởng thôn quản lý hơn 1.000 hộ dân, cùng em gái song sinh gánh vác việc làng.",
       "url": "https://vnexpress.net/nhan-vien-ngan-hang-25-tuoi-bo-viec-ve-lam-truong-thon-5156959.html",
       "source": "VnExpress",
       "date": "2026-12-17 00:23",
-      "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/9-1797435179-5798-1797435207.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2p4fy6VPgVhqNVtKikwOcw"
+      "img": "https://i1-vnexpress.vnecdn.net/2026/12/16/9-1797435179-5798-1797435207.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2p4fy6VPgVhqNVtKikwOcw"
      },
      {
       "title": "Ngân hàng Big4 đầu tiên có vốn điều lệ trên 90.000 tỷ đồng",
@@ -1277,6 +1279,14 @@
       "source": "CafeBiz",
       "date": "2026-12-16 23:04",
       "img": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/16/avatar1797409237901-1797409238291800165405.jpg"
+     },
+     {
+      "title": "Chuyển khoản 3,7 tỷ đồng, giao dịch thành công mới phát hiện chuyển nhầm: Người đàn ông cầu cứu công an",
+      "summary": "Giao dịch tiền tỷ nhưng người đàn ông này lại quá bất cẩn.",
+      "url": "https://cafef.vn/chuyen-khoan-37-ty-dong-giao-dich-thanh-cong-moi-phat-hien-chuyen-nham-nguoi-dan-ong-cau-cuu-cong-an-188261216135515566.chn",
+      "source": "CafeF",
+      "date": "2026-12-16 21:59",
+      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797404101826-1797404102674895896314.jpg"
      },
      {
       "title": "Ngân hàng cần chuyển trọng tâm cạnh tranh từ quy mô tín dụng sang hiệu quả phân bổ vốn",
@@ -1317,14 +1327,6 @@
       "source": "Báo Nhân Dân",
       "date": "2026-12-16 20:57",
       "img": "https://cdn.nhandan.vn/images/ICeFSnugQ3V55Ec8XgsXr-8a6moKqXVE7lguC2-fM3wziDhR-nKh8BbQ3doPD0HJ5mfTdr-GmXC4O9Kp6hLg6g/ndo_br-img-1443.jpg.avif"
-     },
-     {
-      "title": "Ngân hàng muốn cấp tài chính xanh, nhưng ai thẩm định dự án là xanh?",
-      "summary": "Từ thực tế hoạt động ngân hàng, TS. Cấn Văn Lực - Kinh tế trưởng BIDV - nêu vướng mắc trong thẩm định dự án xanh: “Chúng tôi muốn cung cấp tài chính xanh nhưng ai là người thẩm định dự án đó là xanh? Năng lực cán bộ chưa đáp ứng được. Việc đo lường, ai là người xác nhận xanh,…",
-      "url": "https://cafef.vn/ngan-hang-muon-cap-tai-chinh-xanh-nhung-ai-tham-dinh-du-an-la-xanh-188261216182344637.chn",
-      "source": "CafeF",
-      "date": "2026-12-16 19:30",
-      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797420146556-1797420146808975066891.webp"
      }
     ]
    },
@@ -1332,6 +1334,38 @@
     "key": "cntt",
     "name": "Công nghệ thông tin",
     "items": [
+     {
+      "title": "FPT vừa đón tin vui tại nền kinh tế lớn thứ tư châu Á",
+      "summary": "Kể từ khi ra mắt vào tháng 8/2025, FleziPT đã giúp rút ngắn tới 60% chu kỳ phát triển phần mềm và nâng cao 30% năng suất của lập trình viên.",
+      "url": "https://cafef.vn/fpt-vua-don-tin-vui-tai-nen-kinh-te-lon-thu-tu-chau-a-188261217003157274.chn",
+      "source": "CafeF",
+      "date": "2026-12-17 07:54",
+      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797442240946-1797442241324673220077-78-0-1157-1726-crop-17974422934501482178761.png"
+     },
+     {
+      "title": "CDH Investments rót vốn vào chuỗi điện máy EraBlue tại Indonesia của Điện Máy Xanh",
+      "summary": "(ĐTCK) CDH Investments dự kiến mua tối đa 10% cổ phần phát hành mới của EraBlue, chuỗi bán lẻ điện máy tại Indonesia do Erajaya Digital và Điện máy Xanh sáng lập. Thương vụ dự kiến hoàn tất trong quý I/2027, bổ sung nguồn lực cho kế hoạch mở rộng mạng lưới. DMX vượt kế hoạch…",
+      "url": "https://www.tinnhanhchungkhoan.vn/cdh-investments-rot-von-vao-chuoi-dien-may-erablue-tai-indonesia-cua-dien-may-xanh-post403351.html",
+      "source": "Tin nhanh chứng khoán",
+      "date": "2026-12-17 07:38",
+      "img": "https://image.tinnhanhchungkhoan.vn/w800/Uploaded/2026/wpxlcdjwi/2026_12_17/erablue-4-4888-4201.jpg"
+     },
+     {
+      "title": "Cuộc đua mở rộng chuỗi bán lẻ năm 2027: MWG, FRT có gì đáng chú ý?",
+      "summary": "Sau một năm tăng trưởng phân hóa, ngành bán lẻ được kỳ vọng bước vào chu kỳ mới trong năm 2027. Hàng tiêu dùng thiết yếu, dược phẩm và cuộc đua mở rộng chuỗi bán lẻ hiện đại được dự báo trở thành những động lực tăng trưởng chính, mở ra cơ hội cho MWG và FRT.",
+      "url": "https://cafef.vn/cuoc-dua-mo-rong-chuoi-ban-le-nam-2027-mwg-frt-co-gi-dang-chu-y-188261216213622438.chn",
+      "source": "CafeF",
+      "date": "2026-12-17 06:54",
+      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797431740683-1797431740922859812274.jpg"
+     },
+     {
+      "title": "Australia kêu gọi tăng cường an ninh mạng",
+      "summary": "VTV.vn - Australia hôm qua đã kêu gọi ngân hàng và các tổ chức tài chính ưu tiên bảo vệ hệ thống, sau khi các cuộc tấn công mạng gia tăng đáng kể trong những tuần gần đây.",
+      "url": "https://vtv.vn/australia-keu-goi-tang-cuong-an-ninh-mang-100261216102842308.htm",
+      "source": "VTV",
+      "date": "2026-12-17 06:13",
+      "img": "https://cdn-images.vtv.vn/zoom/600_315/66349b6076cb4dee98746cf1/2026/12/16/an-ninh-mang-36869997238459030372302-99568099345152219803497.png"
+     },
      {
       "title": "Vì sao xe thiết giáp chống UAV của Viettel sơn màu vàng cát khác lạ?",
       "summary": "Giữa hàng loạt khí tài mang màu xanh rằn ri tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, mẫu tổ hợp phòng không tự hành chống UAV của Viettel nổi bật với lớp sơn vàng cát lạ mắt. Thuyết minh viên tại khu trưng bày đã lý giải ý nghĩa đằng sau màu sơn này.",
@@ -1341,20 +1375,12 @@
       "img": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/16/tnw-trien-lam-quoc-phong-2026-09122026-68-17973989426731063398227-228-0-3648-5472-crop-1797398964572963622641.jpg"
      },
      {
-      "title": "FPT vừa đón tin vui tại nền kinh tế lớn thứ tư châu Á",
-      "summary": "Kể từ khi ra mắt vào tháng 8/2025, FleziPT đã giúp rút ngắn tới 60% chu kỳ phát triển phần mềm và nâng cao 30% năng suất của lập trình viên.",
-      "url": "https://cafef.vn/fpt-vua-don-tin-vui-tai-nen-kinh-te-lon-thu-tu-chau-a-188261217003157274.chn",
-      "source": "CafeF",
-      "date": "2026-12-17 01:01",
-      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797442240946-1797442241324673220077-78-0-1157-1726-crop-17974422934501482178761.png"
-     },
-     {
-      "title": "Cuộc đua mở rộng chuỗi bán lẻ năm 2027: MWG, FRT có gì đáng chú ý?",
-      "summary": "Sau một năm tăng trưởng phân hóa, ngành bán lẻ được kỳ vọng bước vào chu kỳ mới trong năm 2027. Hàng tiêu dùng thiết yếu, dược phẩm và cuộc đua mở rộng chuỗi bán lẻ hiện đại được dự báo trở thành những động lực tăng trưởng chính, mở ra cơ hội cho MWG và FRT.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHhZWEh3aktTMnRKMUJUem42SWh2RU9kRlQyQktrbWJRbkMtMENqOFRTSDZlQkh6VVMzWFFsMkJwemMydUVUcWlTT0JOZWstUFdPVEZiVmtFVEt5N05tVUcwSU1wNXhObXc4N1BPWHYxSVI5YVJVeFlBYXVqWEtQelFTcWxvWHBLMzYzTml0ZzZXR3IzMS1fTWppVjViUE1NVERlbmZ3?oc=5",
-      "source": "CafeF",
-      "date": "2026-12-17 00:01",
-      "logo": "cafef.vn"
+      "title": "Viettel triển khai xây dựng trụ sở làm việc cho khoảng 1.400 người tại thành phố đáng sống nhất Việt Nam",
+      "summary": "Tòa nhà dự kiến có quy mô 23 tầng nổi và 3 tầng hầm, với diện tích khu đất khoảng 2.681m².",
+      "url": "https://nguoiquansat.vn/viettel-trien-khai-xay-dung-tru-so-lam-viec-cho-khoang-1-400-nguoi-tai-thanh-pho-dang-song-nhat-viet-nam-333792.html",
+      "source": "Người Quan Sát",
+      "date": "2026-12-17 00:09",
+      "img": "https://nqs.1cdn.vn/2026/12/16/57B4_anh-man-hinh-2026-12-16-luc-21.05.21.png"
      },
      {
       "title": "VNPT đưa Wi-Fi 7 đến nhiều phân khúc khách hàng",
@@ -1365,20 +1391,20 @@
       "img": "https://baoxaydung.mediacdn.vn/zoom/600_315/603483875699699712/2026/12/16/wi-fi-7-nang-cap-hieu-nang-ket-noi-1797399701107247384543-75-0-1530-2328-crop-1797399766356947675743.jpg"
      },
      {
+      "title": "Viettel tung mô hình AI chuyên biệt cho Việt Nam, được huấn luyện bằng hơn 80 tỷ token tiếng Việt",
+      "summary": "Viettel vừa công bố mô hình ngôn ngữ lớn, được phát triển dựa trên một mô hình mở của NVIDIA.",
+      "url": "https://nguoiquansat.vn/viettel-tung-mo-hinh-ai-chuyen-biet-cho-viet-nam-duoc-huan-luyen-bang-hon-80-ty-token-tieng-viet-333790.html",
+      "source": "Người Quan Sát",
+      "date": "2026-12-16 21:53",
+      "img": "https://nqs.1cdn.vn/2026/12/16/D601_screenshot-2026-12-16-180846.png"
+     },
+     {
       "title": "Niềm vui kép của FPT",
       "summary": "Giữa lúc khối ngoại chi hơn 1.000 tỷ đồng mua ròng cổ phiếu trong 10 phiên liên tiếp, FPT đón thêm tin vui từ Mỹ.",
       "url": "https://cafebiz.vn/niem-vui-kep-cua-fpt-176261216134150113.chn",
       "source": "CafeBiz",
       "date": "2026-12-16 20:42",
       "img": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/16/avatar1797403296378-17974032968771835909631.jpg"
-     },
-     {
-      "title": "Khám phá robot cứu hoả, chip bán dẫn và loạt sản phẩm công nghệ ‘Made by VNUHCM’",
-      "summary": "Chó robot cứu hỏa, chip bán dẫn, công nghệ tế bào gốc, hệ thống phân tích y sinh bằng trí tuệ nhân tạo... là những sản phẩm, giải pháp công nghệ nổi bật được giới thiệu tại Triển lãm thành tựu khoa học, công nghệ và đổi mới sáng tạo \"Made by VNUHCM\".",
-      "url": "https://thanhnien.vn/kham-pha-robot-cuu-hoa-chip-ban-dan-va-loat-san-pham-cong-nghe-made-by-vnuhcm-18526121617414821.htm",
-      "source": "Thanh Niên",
-      "date": "2026-12-16 20:03",
-      "img": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/16/avatar1797426156612-17974261576611578760086.png"
      },
      {
       "title": "Rakuten Symphony cùng VNPT thúc đẩy chuyển đổi toàn diện doanh nghiệp viễn thông",
@@ -1428,31 +1454,6 @@
       "source": "VnEconomy",
       "date": "2026-12-16 16:16",
       "img": "https://premedia.vneconomy.vn/files/uploads/2025/11/25/681ec57c2e7347828e04ce5c1b570dc6-52041.jpg?w=1200&h=630&mode=crop"
-     },
-     {
-      "title": "FPT hợp tác với ExperienceFlow thúc đẩy chuyển đổi AI cho doanh nghiệp toàn cầu",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQckYyWTNGZFhPbXduc1FSZFV2VkhFOXRvQUZ2d0lBcTVkbHRlVFp6RDhjTjNvd0lMc0Yxak9LSnpia0lGeWItNXFTdURMWXIzTmJjU1ZsSkZvWDc3RnJlcGtYZXh5dVd2WmYwWWw4ckZyUHFaN2VwekpSdVBZQkFydUx1UFZTX2FUdlNrTkVsS01ROGRNelBxSi04b29MR29kVWJhSFlfVWNHQ2lNYmR2NGNR?oc=5",
-      "source": "Báo Đầu tư",
-      "date": "2026-12-16 15:30",
-      "logo": "baodautu.vn"
-     },
-     {
-      "title": "Cổ phiếu FPT hồi phục gần 12% từ đáy nhờ chuỗi 10 phiên mua ròng hơn 1.000 tỷ đồng của khối ngoại",
-      "summary": "Chốt phiên giao dịch ngày 15/12/2026, cổ phiếu Công ty cổ phần FPT (mã chứng khoán: FPT, sàn HoSE) đảo chiều tăng hơn 2% lên mức 48.700 đồng mỗi cổ phiếu, thiết lập vùng giá cao nhất trong vòng một th ...",
-      "url": "https://doanhnhan.baophapluat.vn/co-phieu-fpt-hoi-phuc-gan-12-tu-day-nho-chuoi-10-phien-mua-rong-hon-1-000-ty-dong-cua-khoi-ngoai.html",
-      "source": "Báo Pháp Luật Việt Nam",
-      "date": "2026-12-16 11:30",
-      "g": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORVRZRDJtc2NJb3NRS3kyTEg5N3Yyc1RzRW8wRF9RMWw5VU9XLTBkZS01QzIwRVBZcGVWQTZvYnRneVlrRGJEV3Y0Qmtjb1djYWg4aktEZlJ3UXVwNFpCazFxVVFxQTM2WmlBeFZkQm1yejVYYVlBQk9US1lSUG5LWDU5UFhHckVtLS1nbjNsTGVobjQtZlNsN21La3J5Z0RoU1o2QS1jVEJpc3cyS1lhTURCaEVqU0tJY0QxOFBoNnk4SEIyUl95ZlJyVHZQU1E?oc=5",
-      "img": "https://cdn.baophapluat.vn/600x315/uploaded/images/2026/11/06/ed9d2f34-1cdb-4bc0-a104-dd5402ab2301.jpg"
-     },
-     {
-      "title": "Singapore thúc đẩy trung tâm dữ liệu xanh nhưng điện sạch chưa đủ để bảo đảm bền vững",
-      "summary": "Singapore yêu cầu các trung tâm dữ liệu mới sử dụng ít nhất 50% năng lượng carbon thấp trong công suất được phân bổ. Tuy nhiên, các chuyên gia cảnh báo, để thực sự phát triển bền vững, lĩnh vực này còn phải giải quyết bài toán tiêu thụ điện, nước, làm mát, chất thải và phát thải…",
-      "url": "https://vneconomy.vn/singapore-thuc-day-trung-tam-du-lieu-xanh-nhung-dien-sach-chua-du-de-bao-dam-ben-vung.htm",
-      "source": "VnEconomy",
-      "date": "2026-12-16 11:21",
-      "img": "https://premedia.vneconomy.vn/files/uploads/2026/12/16/0bea4e3b18c04202aa6178f5cda66a0a-144101.jpg?w=1200&h=630&mode=crop"
      }
     ]
    },
@@ -1460,14 +1461,6 @@
     "key": "thep",
     "name": "Thép",
     "items": [
-     {
-      "title": "Phát hiện láng giềng Việt Nam huy động 86.000 tấn cáp thép lên độ cao bằng tòa nhà 110 tầng, đại công trình 190.000 tỷ đồng hướng tới 5 kỷ lục thế giới",
-      "summary": "Với 16 làn xe bố trí trên hai tầng, trụ tháp cao tương đương tòa nhà 110 tầng và nhịp chính vượt 2.000 m, siêu công trình của Trung Quốc dự kiến xác lập 5 kỷ lục thế giới trong lĩnh vực xây dựng cầu treo hai tầng.",
-      "url": "https://cafef.vn/phat-hien-lang-gieng-viet-nam-huy-dong-86000-tan-cap-thep-len-do-cao-bang-toa-nha-110-tang-dai-cong-trinh-190000-ty-dong-huong-toi-5-ky-luc-the-gioi-188261216200727162.chn",
-      "source": "CafeF",
-      "date": "2026-12-17 04:21",
-      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797426390642-1797426391708854946219.png"
-     },
      {
       "title": "TPHCM thu hồi gần 8,000 m2 đất do Tổng công ty Thép Việt Nam quản lý tại phường Tân Sơn Nhì",
       "summary": "UBND TPHCM ban hành Quyết định thu hồi khu đất diện tích 7,978.1 m2 tại số 19/20 đường Tự Quyết, phường Tân Sơn Nhì (quận Tân Phú trước đây) do Tổng công ty Thép Việt Nam - Công ty Cổ phần (VNSteel, UPCoM: TVN) quản lý, vì để xảy ra tình trạng lấn, chiếm đất.",
@@ -1485,12 +1478,12 @@
       "img": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/16/avatar1797410036718-1797410038833859046904.jpg"
      },
      {
-      "title": "Nhiều doanh nghiệp thép tăng giá bán, cao nhất thêm 300.000 đồng/tấn",
-      "summary": "Bước sang tháng 12, thị trường thép xây dựng ghi nhận làn sóng điều chỉnh tăng giá từ nhiều nhà sản xuất, tập trung vào mặt hàng thép cuộn và thép thanh vằn. Đa số các lần điều chỉnh có biên độ phổ biến từ 100.000 - 200.000 đồng/tấn.",
-      "url": "https://baoxaydung.vn/nhieu-doanh-nghiep-thep-tang-gia-ban-cao-nhat-them-300000-dong-tan-192261216140350447.htm",
-      "source": "Báo Xây dựng",
-      "date": "2026-12-16 22:46",
-      "img": "https://baoxaydung.mediacdn.vn/zoom/600_315/603483875699699712/2026/12/16/photo-1797404513502-1797404514167536115105-60-0-958-1437-crop-179740452409795948713.jpeg"
+      "title": "Phát hiện láng giềng Việt Nam huy động 86.000 tấn cáp thép lên độ cao bằng tòa nhà 110 tầng, đại công trình 190.000 tỷ đồng hướng tới 5 kỷ lục thế giới",
+      "summary": "Với 16 làn xe bố trí trên hai tầng, trụ tháp cao tương đương tòa nhà 110 tầng và nhịp chính vượt 2.000 m, siêu công trình của Trung Quốc dự kiến xác lập 5 kỷ lục thế giới trong lĩnh vực xây dựng cầu treo hai tầng.",
+      "url": "https://cafef.vn/phat-hien-lang-gieng-viet-nam-huy-dong-86000-tan-cap-thep-len-do-cao-bang-toa-nha-110-tang-dai-cong-trinh-190000-ty-dong-huong-toi-5-ky-luc-the-gioi-188261216200727162.chn",
+      "source": "CafeF",
+      "date": "2026-12-16 21:28",
+      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797426390642-1797426391708854946219.png"
      },
      {
       "title": "Thép Nam Kim (NKG) miễn nhiệm Phó Chủ tịch thường trực HĐQT, triển khai kế hoạch tăng vốn công ty con",
@@ -1508,6 +1501,14 @@
       "source": "CafeBiz",
       "date": "2026-12-16 16:14",
       "img": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/16/avatar1797386399535-17973864000091192962812.jpg"
+     },
+     {
+      "title": "Nhiều doanh nghiệp thép tăng giá bán, cao nhất thêm 300.000 đồng/tấn",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRzlza2NBZzVRWF9fXzl0S3ZpZS1uYUFkbmJNVjBZUkZjdzJ2WU1mZFh0cXdDSjd3YkVsX1VTT05ZWGZFbE5RWkFOUFF6ZXNrOGNUck1IZ1B1SzgwYWkwYzdzbFQ5ZmpjOTl2MnpqN1UwdjI2TVpMMlJVYVg5a3NRT0lLcTF0RnhjRm1hYzN1WHhHa185ODA0RU9QaURsb3JBWHQzNGdGY1ZwTnRzUjlHOA?oc=5",
+      "source": "Báo Xây dựng",
+      "date": "2026-12-16 15:53",
+      "logo": "baoxaydung.vn"
      },
      {
       "title": "Ngành thép tăng trưởng phân hóa giữa rào cản thương mại và chuẩn phát thải",
@@ -1535,6 +1536,30 @@
       "logo": "thuonghieucongluan.com.vn"
      },
      {
+      "title": "Hơn 1.500 lượt đăng ký mua nhà ở xã hội của Hòa Phát tại Hưng Yên",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOW9WZUdMbWhuNVhWRmE0SElKMXFMdU9yeG91c2JOb0hSSEdfSkdpY09CdWhBSGF6TGR2VHBVX3kxcHB3ZjhYbVNUQnhQeTR1S2YzZmx1d3NmaFo0LVZCcXcwRTJHMkpJWjVIQnhWUWZEa0FLMlNiZGI2cVRSZFphd0dVWXo5Y0FTV0lFUXN3UmI5akw5X0ZLYkR4aEtpZ3JkYjRr?oc=5",
+      "source": "Người Quan Sát",
+      "date": "2026-12-15 18:25",
+      "logo": "nguoiquansat.vn"
+     },
+     {
+      "title": "Vietcap: Hòa Phát không sở hữu cổ phần mỏ Quý Xa, sẽ bao tiêu 3,5-4 triệu tấn quặng sắt mỗi năm",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVk54NzhCdG4tM1JBN2hOalc1MHJ0b3ByX1M4aFNzeklEdGNkTkZGdzNidDJKeTZKcGRGdDRsYy1vSFJCaGExR181V2cyRGhIdjVmRzVKQmpwek4yUUhVNGI2Y1FCZnZkcXEwY2FHVHVpYXBSQi1XaF9jRFpNdXdZQnU3S0l5NHVidzlJYmJKVnRMazBLdU1aX1h3MTMwTGN2dF8xYmRPQkNvUXlKd3RzZ0JkSk9HalR6aEx5RjY0U29lYUdjclMzQw?oc=5",
+      "source": "Người Quan Sát",
+      "date": "2026-12-15 18:01",
+      "logo": "nguoiquansat.vn"
+     },
+     {
+      "title": "Công ty cổ phần Tập đoàn Hòa Phát (HOSE)",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoVUhqMkV1elJlM1VwdVNaRTQzLXBQcmNVX0s2OW1fNVpVYkp1VUdRcFF1NU9jMUdsUnRPenZGTXdIOUJxYjNjXzJDbjlranZzSzVjSEhHVko2MGVqY0ZVbWMxRWZtbUJGZ1RZ?oc=5",
+      "source": "CafeF",
+      "date": "2026-12-15 15:00",
+      "logo": "cafef.vn"
+     },
+     {
       "title": "Giá thép hôm nay 15/12/2026: Quặng sắt lập đáy mới vì nhu cầu yếu",
       "summary": "Giá thép hôm nay 15/12, trong nước ghi nhận giá thép duy trì ổn định, dao động từ 13.840 - 15.150 đồng/kg . Tại thị trường quốc tế, ghi nhận giảm đồng loạt trên các sàn quốc tế. Quặng sắt Đại Liên tiếp tục dò đáy do sức mua ảm đạm và các nhà máy Trung Quốc bảo trì lò cao.",
       "url": "https://doanhnghiephoinhap.vn/gia-thep-hom-nay-15122026-quang-sat-lap-day-moi-vi-nhu-cau-yeu-156639.html",
@@ -1553,37 +1578,12 @@
       "logo": "cafef.vn"
      },
      {
-      "title": "Thép Nam Kim hoàn tất chuyển giao vị trí phụ trách quản trị công ty",
-      "summary": "Sau khi miễn nhiệm Phó Chủ tịch thường trực HĐQT Võ Hoàng Vũ, Thép Nam Kim bổ nhiệm nhân sự mới phụ trách quản trị công ty kiêm Thư ký công ty.",
-      "url": "https://www.nguoiduatin.vn/thep-nam-kim-hoan-tat-chuyen-giao-vi-tri-phu-trach-quan-tri-cong-ty-204261214165834398.htm",
-      "source": "Người Đưa Tin",
-      "date": "2026-12-14 17:55",
-      "g": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcUcyejlqRDVlYmF5MjUyUjJ1MXdTMjJ4eDhMdGRwcDdaMDlGNTBreFpDN2FjQjFKTG81V1hyTFJpWlFlV1JhX1I1V0kyR0RjWjloUDd5WUFXR1A1emVPbGIwRzczRmctYkFYWEFxZmFkb2dxcjR1TklpS0hXdGFSeU45WVlHTzkxTzNBakN1OXB3RV9fanNEVWlnNWs5ZkFpU2ZBSXBnMkxnYmljaHA3QTdHNURoLWtp?oc=5",
-      "img": "https://nguoiduatin.mediacdn.vn/thumb_w/1200/84137818385850368/2026/12/14/thep-nam-kim-1797241408612856932323-35-0-303-511-crop-1797242181966811716873.jpg"
-     },
-     {
-      "title": "Thép Nam Kim (NKG) quyết định rót thêm tối đa 1.500 tỷ đồng vào công ty con, tính sáp nhập từ năm sau",
+      "title": "Nhà ở xã hội Hòa Phát Yên Mỹ: thêm cơ hội an cư cho người lao động",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUjdyWi1mQVhQSlRkRkY3SDlVNXRRU2x3Z2s1X3B2d2tSNWtjalJWd1NBN3dVU0pUalJNUF8tSnNXYUFtTGVYQlZNdHQtak54YkhMOFQySlF0Q0djRjB2ZnI0XzF3b2YzeU1TNXl3M1IzclpqeG0wNU1wenFhZzV6SGpxLTZobHB2SmxoaHRCNXR2T08teEhDTFVpVlJjeE52WlVNUUcxYVpKX2x6MmE5Tm9pbzZiX1BnNEZLM3ZCb2FqSk93Zkl6WEs3cVM2bkE?oc=5",
-      "source": "Người Quan Sát",
-      "date": "2026-12-14 15:26",
-      "logo": "nguoiquansat.vn"
-     },
-     {
-      "title": "NKG: Biên bản họp, Nghị quyết ĐHĐCĐ bất thường năm 2026",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS1NtTXFtTXo0cDgwZTI4RE1hM3pNZkZRZEtFR1NCUHRqNF80ZU5wMUNtUHhaSWxYaVZyRFhkV2ZQaV9OQ2lObUxnbFpERDIxRUNRV29nMTU3d3JZLXFsMVAwQUpBdGloOWtFMDVSM2VEdkpKWkpJaGEwNGJDRWNvT0MtZEFvRmpjVjdaOW5PYlVUcDJZUi01ZWZBTDh5WTg?oc=5",
-      "source": "Vietstock",
-      "date": "2026-12-14 13:34",
-      "logo": "vietstock.vn"
-     },
-     {
-      "title": "Giá thép hôm nay 14/12: Mở cửa trong sắc đỏ",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVW1UMjZFMDhKbWRXSkhZRjVrS0YxX0xaRWJ6NlNORmEtZEE5R0ZLTVdYTmwtU2tsVEpMSmlFTWwwNnlNTEVxbEl5ck52Mi1qVTZsczlNOGxCTkNLRDk4dDNrSWdHNHRyWkRBTURwZHhoMHlZYnNpWGdiVkNNM0VJSXVXQjAwRVNXX1RlV0lENHpHNXFkZlNMSlRROUxTTUk?oc=5",
-      "source": "Hangthat.vn",
-      "date": "2026-12-14 11:40",
-      "logo": "hangthat.thuonghieucongluan.com.vn"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2hHeWxQdkNNRnJJMmFRbWtfb2Q2cm9QdzFIM1U4b3M4Zkk1Y3FFNGQtLU9KUjBNWXJ0U1Etb3oteTMxdnRuMEZpM3BMUGlGeTlNWmpKRTVIeWV4dTNVOGdESENJcG1ubWNhM3FQaW5OQl9uSUpIYUlmdVZTTzNfUmtpNTVuNmVCVEZ6Y2t6Y2kyLUZ5cVREM0J3ZHZrdDZsMDBKYkt6RFVXdw?oc=5",
+      "source": "CafeF",
+      "date": "2026-12-15 00:00",
+      "logo": "cafef.vn"
      }
     ]
    },
@@ -1592,12 +1592,100 @@
     "name": "Vàng bạc trang sức",
     "items": [
      {
-      "title": "Giá vàng hôm nay (17-12): Vàng nhẫn giảm tới 1 triệu đồng lượng",
-      "summary": "Giá vàng miếng SJC và vàng nhẫn chiều nay đồng loạt giảm sâu, trong đó vàng nhẫn của nhiều thương hiệu hạ tới 1 triệu đồng/lượng.",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHdaczBPOEJ2OGZEaHFUNDhwb2haZzZSU1plclYybmJkNXJRLVhOYXNnWmtvN0NEY21JZGIxU0Z1TGlmNWd2X1pFMjJybjMwVVY1SUNUdGlQLThDSDhyZ2VwUjhiZGN5Z1BEWmNaZjRMRWdBQXRGRE52UXhtcnRQVnBuaUhBR3ZVVmxDanRmcWcwTlUwbDU5bm53dDd1Ny0xejZXTFRMUQ?oc=5",
-      "source": "Báo Quân đội nhân dân",
-      "date": "2026-12-17 05:29",
-      "logo": "qdnd.vn"
+      "title": "Giá vàng nhẫn trơn, vàng miếng chiều tối 17/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+      "summary": "Giá vàng trong nước mở đầu phiên sáng 17/12 đi ngang, với giá bán vàng miếng SJC duy trì ở mức 135,5 triệu đồng/lượng, trong khi vàng nhẫn được bán ra thấp nhất ở mức 130 triệu đồng/lượng. Trên thị trường quốc tế, giá vàng giảm do đồng USD lên mức cao nhất trong 21 tháng và kỳ…",
+      "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-toi-17-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261216214448671.chn",
+      "source": "CafeF",
+      "date": "2026-12-17 07:53",
+      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/gia-vang-the-gioi-4-1797432175229502892127-0-0-629-1006-crop-17974321802871963800574.jpg"
+     },
+     {
+      "title": "Giá vàng giảm xuống mức thấp nhất hai tuần dưới áp lực từ đồng USD tăng mạnh",
+      "summary": "Giá vàng thế giới giảm trong phiên giao dịch ngày thứ Tư (16/12), có lúc chạm mức thấp nhất nửa tháng, khi đà tăng mạnh của đồng USD gây sức ép lớn lên thị trường kim loại quý...",
+      "url": "https://vneconomy.vn/gia-vang-giam-xuong-muc-thap-nhat-hai-tuan-duoi-ap-luc-tu-dong-usd-tang-manh.htm",
+      "source": "VnEconomy",
+      "date": "2026-12-17 07:37",
+      "img": "https://premedia.vneconomy.vn/files/uploads/2026/12/17/8798cddc2401466f9005a312d6b2daea-144400.png?w=1200&h=630&mode=crop"
+     },
+     {
+      "title": "Giá vàng hôm nay 17-12: Vàng thế giới chạm đáy 2 tuần, SJC giữ mốc 135,5 triệu đồng/lượng",
+      "summary": "Rạng sáng 17-12, giá vàng thế giới có lúc giảm về 3.612,8 USD/ounce, mức thấp nhất trong hai tuần, trước khi phục hồi về vùng 3.660 USD/ounce. Trong nước, vàng miếng SJC vẫn đứng giá ở mức 135,5 triệu ...",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZmtoYTBXU1pJd1d2TkNYSDk3aHYwVTVHRFE4dWVCbW5fNkhsb0J0NVJCSnhNd09RY3hTV3pzR0JlNkFNVi1qckhmNkFXa2NrOHJZZ3doSmxuWklXbDA1RW1seDJPMVVnV3k0Z2ZvdHJzNkdVZk1POWxBUWFoend2R1pFMVZhaGcxV1EyaEItcEM2ZHVmeUpTT2t2dC1sTW9tc2dqOUxWdWhXZThpR2lrUEtZUm9mU09mdlVaUFdNVktWYUlreVE?oc=5",
+      "source": "Báo Tuổi Trẻ",
+      "date": "2026-12-17 07:23",
+      "logo": "tuoitre.vn"
+     },
+     {
+      "title": "Chênh lệch giữa giá vàng thế giới và trong nước lên gần 20 triệu đồng/lượng",
+      "summary": "(Dân trí) - Giá vàng thế giới giảm 1,5% về quanh 3.662 USD/ounce trước sức ép lãi suất và lạm phát Mỹ, khiến khoảng cách với vàng miếng SJC nới rộng lên mức 19,6 triệu đồng/lượng.",
+      "url": "https://dantri.com.vn/kinh-doanh/chenh-lech-giua-gia-vang-the-gioi-va-trong-nuoc-len-gan-20-trieu-dongluong-20261216215531358.htm",
+      "source": "Dân trí",
+      "date": "2026-12-17 07:04",
+      "img": "https://cdnphoto.dantri.com.vn/gmv6BB8HznltRJsvBXb852MAs60=/2026/04/12/sjc-1776003098395.jpg?watermark=v1,v2"
+     },
+     {
+      "title": "Bản tin thị trường hàng hóa ngày 17/12/2026: Giá vàng, nông sản biến động phân hóa",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNckxwMTFpdWphX1gybEM0NU1femJ2a0ZxWmpFUlhSbWdvWmJEQWpJdTA1RzVWd210anM0aTc0TXhRMVZvVnRmcnlmUllkcDhjWDMtc1FTVHNqQ3R1LU5RZEhyLXE3UzRnN1ZHWEp6TEdyZ081VTYyNFczQndhYmw0eWpOcThyQkNJbjEzUnhEYmxkYVFvaG1zYUxwcFVuVC1tQVlvQ0tQSlV3aElSUzVkU19vcjdxc0hZNHNGY2ZuSWtJdzA?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "date": "2026-12-17 07:00",
+      "logo": "thuonghieucongluan.com.vn"
+     },
+     {
+      "title": "Giá vàng hôm nay 17/12: Vàng bật tăng gần 50 USD/ounce từ đáy",
+      "summary": "Giá vàng thế giới sáng 17/12 phục hồi sau cú lao dốc mạnh, tăng gần 50 USD/ounce từ mức thấp nhất, lấy lại mốc 3.660 USD/ounce.",
+      "url": "https://vietnamnet.vn/gia-vang-hom-nay-17-12-vang-bat-tang-gan-50-usd-ounce-tu-day-2585950.html",
+      "source": "VietNamNet",
+      "date": "2026-12-17 06:58",
+      "img": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/17/ounce-tu-day-129.gif?width=0&s=pPqzUtbZjqONWHuKz8fFUw"
+     },
+     {
+      "title": "Giá vàng còn dư địa tăng vượt kỳ vọng, HSBC chỉ ra một chất xúc tác quan trọng",
+      "summary": "HSBC Private Bank kỳ vọng Fed sẽ có ít đợt tăng lãi suất hơn so với dự báo hiện nay của thị trường, qua đó mở ra dư địa tăng giá cho vàng và trái phiếu trong nửa đầu năm 2027.",
+      "url": "https://cafef.vn/gia-vang-con-du-dia-tang-vuot-ky-vong-hsbc-chi-ra-mot-chat-xuc-tac-quan-trong-188261216221354451.chn",
+      "source": "CafeF",
+      "date": "2026-12-17 06:57",
+      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797434021900-17974340220931895116853.jpg"
+     },
+     {
+      "title": "Giá vàng hôm nay ngày 17/12: Vàng thế giới lùi về 3.658 USD/ounce, vàng trong nước diễn biến trái chiều",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdnF3UlczNjdaYk1hakM0VV9TdXk4Vlp5ZWVLZFFzRno5dGdpaHgyUjhNMEpvMFh6ZXJjaWhzU01IUy1sajZablVMN3lhazdadmI1TUIzTWlPX1Y0ZEZHbmR6Yks1dlhVUHJNdTlkRjdzYURQbVVLNFA1RFVlUndNdW5uNDE0eS1rSXpjaENUZW9MM1J6bFBMa0lLenlSb1NyZTlINWU3cTB1OXdoYzZYN1pHcUVVRUp5RXp4dVRTNVFIZWNkSVhqN0ZCeXhFSVBDdFIzY2p4Vmx4S1ZJR2Y3bQ?oc=5",
+      "source": "Thời báo Tài chính Việt Nam",
+      "date": "2026-12-17 06:31",
+      "logo": "thoibaotaichinhvietnam.vn"
+     },
+     {
+      "title": "Giá vàng hôm nay 17/12/2026: SJC đứng giá, vàng thế giới chịu sức ép từ USD",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVJBTmJyUzhDbl9SNHdYYUFWYTVsZURtem9rR2hJcFdKMXpjaFhWWFNWQzBCT1RTb3U3aTlpcm1EU1F5M19xc3Z6MEdsbEpBR05FcTJOS3FrVlpEYkw4aFk1WDdyc2lvRHV6dk94S2dMaUNZWlhjZ1NNZUJBUFNuWGxnbEI0eXpIUm5BS2gzRkNrZmZxV2NaaWZjZ3IyWkZNY1NTbXZ0dzZrU1Fl?oc=5",
+      "source": "Báo Lào Cai điện tử",
+      "date": "2026-12-17 06:30",
+      "logo": "baolaocai.vn"
+     },
+     {
+      "title": "Giá vàng hôm nay 17/12/2026: Vàng miếng đi ngang, vàng nhẫn đồng loạt giảm",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZlk3OUdjYlpua0g3aXdCeUVaTnZaU0RBRjR5VHpWNDZkNWRldnRSLWpHelBsa2dldkhGUWpEcDg1MjZPVWFCLVF0OFZmbDJheHNNY2tqNzJ5ZUlQbWFIN2M3eG90a01jLWdKc3Y4N3ZXb285cExVdUFtMDd0Vld2LTVJbGd6T2RoekE2Y09GZjU5U0JaWVB0ak52MWRmdHd2bWVsZzlZcl9UUQ?oc=5",
+      "source": "PetroTimes",
+      "date": "2026-12-17 06:30",
+      "logo": "petrotimes.vn"
+     },
+     {
+      "title": "Món trang sức kim cương mang lịch sử gần một thế kỷ của Charlotte",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcGJsbE1VVllDdGlEcm16eFBUa0cyQWFPQnNUX0lXeGFWZHhSeFJwSFg3a3p5ZTZoaVZnbDlockZWcHZoeEpxV05HUDJHSG1GVTg2SF9OZURzbHBNT2Mtb0V3bkoxQmhjeVZkenpfNGkxNVBRSVBPV1k1bE1Gd2lhQ3VadHpqYXdMS1Y4eU03VnlDRFgzRGlDTWNYeUZZY2phZnJqRkpjQXNOMkk?oc=5",
+      "source": "aFamily",
+      "date": "2026-12-17 06:30",
+      "logo": "afamily.vn"
+     },
+     {
+      "title": "Nữ giúp việc 51 tuổi trộm số trang sức trị giá 3,7 tỷ đồng của chủ nhà, lý do bất ngờ",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcUMyMFVKSkJOYlh3Vy0xcUkyNzRvMmF6ZEdTbmVVMGQ2YjY3QmM1aHM2RHVHdWpGaHFHOXhOR3VEQURvU2hpcXJ2MThFeW1YTU9QdWp4TDNRSHl5bG4xTURSXzZmMjhJT01iT3JuTC01emJubHZDR0U2dGpmWU5SSUg3UmJqSGR1T1FnRlpiNE4wN01UdW5GU1Q2ejUybHRrVDZrWHJtcHJ2WWkwNFJHemozR0dYZjBkNUxpN1U1YUk1cGRMU1JFVkFPX1VpUdIBywFBVV95cUxONFM4SE13aUEyX1F1RUNwY2JlT0tUWTA4MExWdGZiYlJwNkNNNVJtWWd3SnBnV0g1dGx3TV9SV1VnQVRoTVBNd2N3a1lSdm8zNDc5RDNtNkdfVUxzRWd3NkhtMzZ5SWtjQzE2TV9RX0JBU3ZNU1BYLTBFc2RCZXcyQmN1M3ZKano3RDhOY01HVGFOU282b1NxSlo2blBDMkFGbnNKdHRsUW5QLWFnazJ3ajRrQ0xBZ0xnQ1BveFdLYWlzNVVqVHJnREdQRQ?oc=5",
+      "source": "Người Đưa Tin",
+      "date": "2026-12-17 05:00",
+      "logo": "nguoiduatin.vn"
      },
      {
       "title": "Giá bạc hôm nay 17/12/2026: Đà tăng còn nhiều thách thức",
@@ -1606,30 +1694,6 @@
       "source": "Báo Công Thương",
       "date": "2026-12-17 05:00",
       "img": "https://cdn-i2.congthuong.vn/resize/gn/upload/2026/12/17/img-7749-00185532.JPG"
-     },
-     {
-      "title": "Giá vàng hôm nay (17/12): Vàng thế giới lao dốc, SJC neo giá cao",
-      "summary": "Giá vàng hôm nay (17/12) ghi nhận vàng thế giới lao dốc xuống 3.645 USD/ounce, trong khi vàng miếng SJC neo cao, đắt hơn thế giới gần 20 triệu đồng/lượng.",
-      "url": "https://congthuong.vn/gia-vang-hom-nay-17-12-vang-the-gioi-lao-doc-sjc-neo-gia-cao-484791.html",
-      "source": "Báo Công Thương",
-      "date": "2026-12-17 04:30",
-      "img": "https://cdn-i2.congthuong.vn/resize/gn/upload/2026/12/16/1787288165234-422167784126875042-4546093187480121967-4db4e7adaae85287fc164735ed3c1abe-21543310.jpg"
-     },
-     {
-      "title": "Giá vàng nhẫn trơn, vàng miếng chiều tối 16/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-      "summary": "Chốt phiên 16/12, giá vàng nhẫn tại nhiều thương hiệu giảm từ 300.000 đồng đến 1 triệu đồng/lượng so với hôm qua, trong khi giá bán vàng miếng SJC đồng loạt ở mức 135,5 triệu đồng/lượng. Trên thị trường quốc tế, giá vàng quay đầu giảm mạnh 1,6%, xuống còn 3.643 USD/ounce.",
-      "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-toi-16-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261215222738424.chn",
-      "source": "CafeF",
-      "date": "2026-12-17 03:49",
-      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797429410715-17974294110552125270129.jpg"
-     },
-     {
-      "title": "Giá vàng còn dư địa tăng vượt kỳ vọng, HSBC chỉ ra một chất xúc tác quan trọng",
-      "summary": "HSBC Private Bank kỳ vọng Fed sẽ có ít đợt tăng lãi suất hơn so với dự báo hiện nay của thị trường, qua đó mở ra dư địa tăng giá cho vàng và trái phiếu trong nửa đầu năm 2027.",
-      "url": "https://cafef.vn/gia-vang-con-du-dia-tang-vuot-ky-vong-hsbc-chi-ra-mot-chat-xuc-tac-quan-trong-188261216221354451.chn",
-      "source": "CafeF",
-      "date": "2026-12-17 00:04",
-      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/avatar1797434021900-17974340220931895116853.jpg"
      },
      {
       "title": "Giá vàng PNJ tiếp tục gây \"sốc\"",
@@ -1646,84 +1710,16 @@
       "source": "Dân trí",
       "date": "2026-12-16 22:24",
       "img": "https://cdnphoto.dantri.com.vn/egPCiubsL0LLo0k1XasvO8DZmB4=/2026/12/16/gold-cropped-1797432650652.jpg"
-     },
-     {
-      "title": "2 triển lãm quốc tế về Kim cương, Đá quý, Ngọc trai và Đồ trang sức sẽ được tổ chức tại Hồng Kông vào đầu tháng 3/2027",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbE90V24wbEtwMnAyY3drSFJDQlhyTnJjWTNINnJKbGM2cm4wZUFmUEdmb1BFLUxGeU8zOGdIcXFMdHlkTmt1R2psN2JOSzkxTlZhYVRxOUVyWHNMeGlhNXBPWlA2SDhqRDBzaE5rM25YOTFEbGhLWG5pUF9XY1JNYkF4OG4xbmpMai1PTkVjV2x5SFNlX1pzWXhuekJVOFZfeWtaSlRBYWZCcVVfNldjQkw0ckVsRkwxZ1NodUJpSnhXY01HWFBSUk5KMTBZOW9nRk1ibEhadklJOTN3Tjk1ZzhTMDE2RTNsVzRYTUtNMA?oc=5",
-      "source": "Vietnam+ (VietnamPlus)",
-      "date": "2026-12-16 17:54",
-      "logo": "vietnamplus.vn"
-     },
-     {
-      "title": "Cổ phiếu PNJ giữ sắc tím 4 phiên liên tiếp",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRkNiejk3clJScHkybjVZcVQ0SnA0WlVCQ3NiTzNtczVfRGx1NVNuZUF3ZzByQWV5UzBZZjl2ekpOaVdsaktwQlJUMHE5OEpJOWgwVG40M3VPaTlWNE52VXNEcUtWVFktQXFjR1MtSkE1ei1VdXAya1ZvTVREYXAxQnA5d3Q4aUtSemd4Qw?oc=5",
-      "source": "Lao Động",
-      "date": "2026-12-16 17:31",
-      "logo": "laodong.vn"
-     },
-     {
-      "title": "Giá vàng thế giới hôm nay 16.12: Cú trượt sâu, thị trường đồng loạt đỏ lửa",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdW11V1VmS1Y0Z3BOMFFON21UbUljWm9rMDJlWUgzMk5SRnRISHhEN3hIY2dzOENiUkZtSlhBUHFqbklDNXMzelR5THF5N3o4YW1zb3BaLXpHamRWR21sb0xiR1I0UW5vaTY0Rk9UMS12VzVmWGJPVmdVOTF3bWVCRWpuOWF0Q3NLVktRZUJGdFZjRXV5NmR0cEcwX0JjX3V4UjlTZ3dPT1FxTmdjQU9N?oc=5",
-      "source": "Lao Động",
-      "date": "2026-12-16 16:18",
-      "logo": "laodong.vn"
-     },
-     {
-      "title": "Cổ phiếu PNJ nối dài chuỗi tăng trần, nhóm hóa chất và 'họ' GELEX hút tiền",
-      "summary": "Cổ phiếu PNJ tăng trần phiên thứ tư liên tiếp, trong khi nhóm hóa chất và các mã thuộc hệ sinh thái Gelex đồng loạt khởi sắc. VN-Index vẫn giảm điểm dù sắc xanh chiếm ưu thế.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSEFaaXFTMXlqNmpLNy12TExEUkxKcEZpQXNFWnNKMTFlSXNPYnplbDZlZzdIcnYtNXR2NmRoV1lvWEFsVzlVWUZkaDBrR09iTk5VY3dsdDdhdVRtNWh1eUt5czJ1aTFnNUhQXzdTMk9KSnNrSXJTYi1uLWc5ZlZnLUNiSmRCQTkzWVhyc3BTeVBfbXlQMFF1X2Y1eGppZ284Mk1NenlmYndUcFd2UFdlajZUdw?oc=5",
-      "source": "Báo Tuổi Trẻ",
-      "date": "2026-12-16 16:04",
-      "logo": "tuoitre.vn"
-     },
-     {
-      "title": "VN-Index tiếp tục giảm, cổ phiếu PNJ tăng trần phiên thứ 4",
-      "summary": "VN-Index ghi nhận phiên giảm điểm thứ 2 liên tiếp dù sắc xanh lan tỏa trên diện rộng. Giá cổ phiếu của KienlongBank vượt đỉnh lịch sử, lên 21.700 đồng/cổ phiếu KLB và PNJ tiếp tục tăng trần phiên đầu tuần Từ ngày 28-12, cổ phiếu HNX chính thức giao dịch trên sàn HOSE với loạt…",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM093VXdzQjRvMGJBd1JwVlBWdWVjQml4N1VQbW1TcG9JY0VxN2RSa3FfbkFUQ2xST2NrNFlwY2dTUzVvU2JBS2doczJUU2ZqS25qRXdsVWd4X2xoRjB4TVl3TzRaSVpsNDlud3pBTURlbVFidnFjSllvTW16TDBja1NPWVJqTVpKZzFoWnBQdlpSMWpqNHpzY0lfcEZNZw?oc=5",
-      "source": "BÁO SÀI GÒN GIẢI PHÓNG",
-      "date": "2026-12-16 16:01",
-      "logo": "sggp.org.vn"
-     },
-     {
-      "title": "Giá vàng 9999 DOJI hôm nay 16/12/2026 bao nhiêu 1 chỉ?",
-      "summary": "Lúc 12h ngày 16/12/2026, DOJI niêm yết vàng miếng SJC ở mức 13,15 - 13,55 triệu đồng/chỉ (mua vào - bán ra), tăng 50.000 đồng/chỉ so với sáng qua.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORFVMQnJWclNwdVhZTVEwekUzRGtWaTV3MjJSOEZvNXhOalgxSFpseGZ4X1E1eENiZWQwbndMVm9XSXFGUklmWXpQVlZXMTdYeWZFZGhhZ0VjLTE2MWFLdFNkMVlFSkdhOGg1M2JXY21LY2lTRjI2UmQtOWVYS3Q4MmFhTzBORWFuSlRZU1gxcUZEeWFnQjhPNQ?oc=5",
-      "source": "CafeF",
-      "date": "2026-12-16 16:00",
-      "logo": "cafef.vn"
-     },
-     {
-      "title": "Bài toán \"trẻ hóa\" di sản 34 năm của Bảo Tín Mạnh Hải: Khi ngành vàng tích lũy bước vào kỷ nguyên trải nghiệm",
-      "summary": "Từ tiên phong chia nhỏ bản vị vàng đến việc phủ sóng không gian văn hóa đại chúng và dựng mô hình trang trí lễ hội tại TP.HCM, Bảo Tín Mạnh Hải cho thấy cách một thương hiệu kim hoàn 34 năm tuổi thích ứng với xu hướng thị trường bằng tư duy bán lẻ hiện đại.",
-      "url": "https://cafebiz.vn/bai-toan-tre-hoa-di-san-34-nam-cua-bao-tin-manh-hai-khi-nganh-vang-tich-luy-buoc-vao-ky-nguyen-trai-nghiem-176261215202543573.chn",
-      "source": "CafeBiz",
-      "date": "2026-12-16 14:53",
-      "img": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/15/photo1797334339842-1797334342030280866144-17973411465301573141075.jpg"
-     },
-     {
-      "title": "Giá vàng năm 2027 khó đoán định khi Fed phát tín hiệu tăng lãi suất",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUgtcnIydEJnbFJubVN2eUZWT05GR2hDRlBUYS1aaWJ5T1BuX1kxbzhWVTR3S0FxRVRCMm12YURkVTVnbEllWWQ2dGVTSnE2UkpiN3YzY3JZYWlERzBMY0JtMVJUeV9TMDhPTHRWZmk2NUUzNzBxT2UwODc2X1BIdkliSm1kS2ljVTQ5VnFPWE5DdVhLdzJFQWR2MWh1elN2aTJjSnAzd2FaNVBpSU5SNGFDdw?oc=5",
-      "source": "Lao Động",
-      "date": "2026-12-16 14:45",
-      "logo": "laodong.vn"
      }
     ]
    }
   ],
   "failed": {
-   "google:HDBank HDB": "HTTPError: HTTP Error 429: Too Many Requests",
-   "google:CMC CMG": "HTTPError: HTTP Error 429: Too Many Requests",
-   "google:Hòa Phát HPG": "HTTPError: HTTP Error 429: Too Many Requests",
-   "google:giá bạc": "HTTPError: HTTP Error 429: Too Many Requests",
-   "https://vnexpress.net/rss/khoa-hoc-cong-nghe.rss": "TimeoutError: The read operation timed out",
+   "https://plo.vn/rss": "ParseError: not well-formed (invalid token): line 1, column 1",
    "https://baoxaydung.vn/index.rss": "ParseError: not well-formed (invalid token): line 47, column 72",
    "https://ictnews.vietnamnet.vn/cong-nghe.rss": "ParseError: mismatched tag: line 193, column 6"
   },
-  "n_failed": 7
+  "n_failed": 3
  },
  "cong_nghe": {
   "name": "Công nghệ",
@@ -1743,10 +1739,10 @@
      {
       "title": "Đón Outlander và CX-5 mới, CR-V e:HEV được giảm 80 triệu đồng tại đại lý",
       "summary": "(Dân trí) - Giá bán thực tế của Honda CR-V e:HEV ở phiên bản RS cao cấp nhất được hạ xuống dưới 1,2 tỷ đồng, tạo khoảng cách đáng chú ý so với hai mẫu xe Outlander và CX-5 thế hệ mới vừa được giới thiệu.",
-      "url": "https://dantri.com.vn/o-to-xe-may/don-outlander-va-cx-5-moi-cr-v-ehev-duoc-giam-80-trieu-dong-tai-dai-ly-20261215135305055.htm",
-      "source": "Dân trí",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYjNsa3FpQU1YRjBNenJGS3FRa09VbFhKQVQzWGM5TGRVaHd4azVJaHhaQ1l0NnM0Mk5rTFU5TkZrX1ZJOWpyazRZV1JzckpaenV3Vl9PYTczdndhOTdfTXZvZVFUdjVEb2ZPMU1GMGFKa192bDN3bFdpdFVsejRTTXp1WXVHY3F5YVBaMUVDNUswTFdXM0xZS3F4MzF1RDJVLU1ERk1IR2tBemhQRlpkQm9yVktZaUVGU2dmSWhtM0FSVHh5?oc=5",
+      "source": "Báo Dân trí",
       "date": "2026-12-16 18:04",
-      "img": "https://cdnphoto.dantri.com.vn/9TRaRc36M6VY6_vPbp3xQzoP9jM=/2026/12/15/don-mitsubishi-outlander-va-mazda-cx-5-moi-honda-cr-v-ehev-duoc-giam-80-trieu-dong-tai-dai-ly-anh1-1797317338922.jpg"
+      "logo": "dantri.com.vn"
      },
      {
       "title": "Honda Dream màu đỏ nho hàng hiếm nhập Campuchia, giá 105 triệu vẫn có khách chơi",
@@ -1778,7 +1774,7 @@
       "url": "https://vnexpress.net/honda-cb500-super-four-2027-ve-viet-nam-gia-285-trieu-dong-5156579.html",
       "source": "VnExpress",
       "date": "2026-12-16 10:01",
-      "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/honda-super-four-vnexpress-1797389885.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qqILs6iEka2vDGZauSMecg"
+      "img": "https://i1-vnexpress.vnecdn.net/2026/12/16/honda-super-four-vnexpress-1797389885.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qqILs6iEka2vDGZauSMecg"
      },
      {
       "title": "Honda triệu hồi hơn 1.300 xe Civic và Accord tại thị trường Việt Nam",
@@ -1791,10 +1787,10 @@
      {
       "title": "Honda CR-V HRC TrailSport vừa ra mắt tại Thái Lan có gì đặc biệt?",
       "summary": "(Dân trí) - Bộ phận Honda Racing Corporation (HRC) vốn được biết đến với việc nâng cấp khả năng vận hành của mẫu Civic Type R.",
-      "url": "https://dantri.com.vn/o-to-xe-may/honda-cr-v-hrc-trailsport-vua-ra-mat-tai-thai-lan-co-gi-dac-biet-20261216004933040.htm",
-      "source": "Dân trí",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1BvUVl1dl9fRm84UjliRVoycl82elBGSllRSDZxUEg4NWk3dFNhUWZTMExJXzkwS3ZLQXNNSlI0d0paOHprVkhfLVk4ZGpfWDFfM1FCM2p0OFhHNmZtWGJJZEJ2YklwRnBQQ0I5aWdhay1kWThuTG5VVDg5VVhrWmh3ck5NVWRrdld4UnlueUZYdlNwb0pxcm9mcXhyTy0wYXpsWThZUDZodVlQQXNBRDBtRmw0OGxKMzdkOA?oc=5",
+      "source": "Báo Dân trí",
       "date": "2026-12-16 07:18",
-      "img": "https://cdnphoto.dantri.com.vn/BRlkbAADrzngi6narx_vukwZpuw=/2026/12/15/honda-cr-v-hrc-trailsport-cropped-1797353749439.jpg"
+      "logo": "dantri.com.vn"
      },
      {
       "title": "3 ô tô Honda biến mất sau một đêm, camera ghi cảnh nghi phạm vừa đột nhập vừa nói chuyện điện thoại, đôi giày đỏ gây chú ý",
@@ -1810,7 +1806,7 @@
       "url": "https://vnexpress.net/honda-transalp-2027-bo-sung-ly-hop-dien-tu-gia-gan-323-trieu-dong-5156028.html",
       "source": "VnExpress",
       "date": "2026-12-16 05:30",
-      "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/hondatransalp20273-1797319264-8826-1797319587.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VfuEmZadSGinW7ytwX0XPQ"
+      "img": "https://i1-vnexpress.vnecdn.net/2026/12/15/hondatransalp20273-1797319264-8826-1797319587.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VfuEmZadSGinW7ytwX0XPQ"
      },
      {
       "title": "Honda CR-V giảm giá sâu tại đại lý: Bản cao nhất còn khoảng 1,17 tỷ đồng, thêm cạnh tranh CX-5, Outlander vừa ra mắt",
@@ -1985,6 +1981,22 @@
     "name": "Toyota",
     "items": [
      {
+      "title": "Toyota Việt Nam khánh thành Trung tâm Đào tạo & Phát triển Nguồn nhân lực, tăng cường đầu tư cho con người",
+      "summary": "Toyota Việt Nam chính thức khánh thành Trung tâm Đào tạo & Phát triển Nguồn nhân lực tại trụ sở chính ở tỉnh Phú Thọ. Đây là một trong những hạng mục quan trọng thuộc chương trình đầu tư tổng thể hơn ...",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWFRxNGVDWDNrRV9tYUlQZzVnenFfTEdYSTBMT24xSkM5MUU4cVRTLWg2UFQ1ODVpYWRub21kOEdGVHIzc1hqRFBaaHN5a25CTjE1QVJoWUNXa0xZRWZuSnhoUktRTllhaHZaR3pfLWZNbWlmSThjdERwNW4tdnYwZjZqYnM1RVVwc2pVQ0s1bTh5SFMyQVNseG5HekxtWnB0X0FjMFFBSGxiTF94VEptZjJGQlFTb3RIS3dwY18zMVhNaWYwbU81dmdzX0RJcGVqM1hRU3huQ3RRTDFma09Pbmc4YTM4Nmps?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "date": "2026-12-17 06:53",
+      "logo": "thuonghieucongluan.com.vn"
+     },
+     {
+      "title": "Toyota Hilux sẽ thêm bản hybrid, có cả cấu hình HEV, PHEV tương tự Ranger?",
+      "summary": "Toyota đang nghiên cứu động cơ hybrid hoặc hybrid sạc ngoài cho Hilux. Đây được xem là hướng phát triển tự nhiên của dòng bán tải này khi ngày càng nhiều đối thủ chuyển sang điện hóa.",
+      "url": "https://autopro.com.vn/toyota-hilux-se-them-ban-hybrid-co-ca-cau-hinh-hev-phev-tuong-tu-ranger-177261217065709404.chn",
+      "source": "Autopro",
+      "date": "2026-12-17 06:50",
+      "img": "https://autopro8.mediacdn.vn/zoom/600_315/134505113543774208/2026/12/16/av-hilux-179746508233084023096-0-0-991-1586-crop-1797465087227558324932.png"
+     },
+     {
       "title": "Toyota Hilux có thể sắp có phiên bản hybrid hoặc hybrid sạc điện",
       "summary": "(Dân trí) - Đây là một trong những lĩnh vực mà mẫu bán tải Nhật Bản Toyota Hilux đang chậm chân hơn so với các đối thủ.",
       "url": "https://dantri.com.vn/o-to-xe-may/toyota-hilux-co-the-sap-co-phien-ban-hybrid-hoac-hybrid-sac-dien-20261216130002266.htm",
@@ -1999,14 +2011,6 @@
       "source": "Autopro",
       "date": "2026-12-16 22:29",
       "img": "https://autopro8.mediacdn.vn/zoom/600_315/134505113543774208/2026/12/16/avatar1797409839106-1797409840368460677125.jpg"
-     },
-     {
-      "title": "Toyota đẩy mạnh phát triển nguồn nhân lực tại Việt Nam",
-      "summary": "Là một trong những công trình trọng điểm thuộc chương trình đầu tư tổng thể hơn 360 triệu USD, Trung tâm Đào tạo & Phát triển Nguồn nhân lực thể hiện định hướng đầu tư đồng bộ của Toyota Việt Nam vào năng lực sản xuất, công nghệ, cơ sở hạ tầng và con người.",
-      "url": "https://tienphong.vn/toyota-day-manh-phat-trien-nguon-nhan-luc-tai-viet-nam-post1903579.tpo",
-      "source": "Tiền Phong",
-      "date": "2026-12-16 21:08",
-      "img": "https://cdn.tienphong.vn/images/oDB9_WldWM8M2pXkWW_brOdbaozyWDEJ0IPFe3r5BzfJdMd3HsoUK9OB-PgJbcwO/45078.jpg.avif"
      },
      {
       "title": "Toyota Việt Nam khánh thành hạng mục đầu tiên trong gói đầu tư 360 triệu USD",
@@ -2038,7 +2042,7 @@
       "url": "https://vnexpress.net/thi-phan-xe-ban-tai-thang-11-toyota-hilux-vung-ngoi-vuong-5156644.html",
       "source": "VnExpress",
       "date": "2026-12-16 13:41",
-      "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/BantaiT11-1797394284-9436-1797394431.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3wnQOe9TtOX6l4PKGR9kJw"
+      "img": "https://i1-vnexpress.vnecdn.net/2026/12/16/BantaiT11-1797394284-9436-1797394431.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3wnQOe9TtOX6l4PKGR9kJw"
      },
      {
       "title": "Xe bán tải VinFast VF Wild mở bán, doanh số Ford Ranger, Toyota Hilux tiếp tục giảm",
@@ -2065,6 +2069,14 @@
       "logo": "xe.baoxaydung.vn"
      },
      {
+      "title": "Vì sao Yaris Cross HEV 2026 đáng cân nhắc trong tầm giá hơn 700 triệu đồng?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTzVqOXFDellOazdwS0xFQzFfQ1V3QTkwYlhWRV9CYVh2ejF6U294b1BrdmhZOE1tLUZWNngxS0YyUVN6ZWxZZ3I2UW1mZ2NkX2ZvRHRNTUZoeVc3aVJvZ09MUVplQ1dOaE9qQ0g4RC1zb2hONUVjVk4tNTBRd1M3VHMxa1ZZaXhKNEY2b2RESUVXRmpJbjlwYlo0Q0x0NUw3cWlWazd3OVdGZ00xa1VNZVdfYVYwODFzSEplRA?oc=5",
+      "source": "Tin tức 24h",
+      "date": "2026-12-16 06:00",
+      "logo": "24h.com.vn"
+     },
+     {
       "title": "Toyota hỗ trợ VEAM cải tiến sản xuất, năng suất lao động ước tính tăng 28%",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUc4bk5FOGQ4VjJ2ckJxVmZZWlhxMS1hS3JHdmQtTDZGMG9sb0hDcXlGdWNkalhMUUZ2WUhNM3NKTWRaZHBIbXlyLWsxLXBaeUhiT1UxU0V0SDNRNlZNMkhFM1BacDJrM09mYUVoeVFaa3RTOFdMNm84S0FMTzM2YWtwMUc5bzhIWVItclNmNlc4Yy0tWl83dEZOSnRUT2dCT09KNUdwYm4?oc=5",
@@ -2087,22 +2099,6 @@
       "source": "Tạp chí Công Thương",
       "date": "2026-12-15 18:56",
       "logo": "tapchicongthuong.vn"
-     },
-     {
-      "title": "VEAM và Toyota hợp tác cải tiến sản xuất, nâng cao năng lực cạnh tranh",
-      "summary": "Sau 6 tháng hợp tác với Toyota Việt Nam, Nhà máy Ô tô VEAM từng bước chuẩn hóa quy trình sản xuất, giảm lãng phí, nâng cao năng suất và xây dựng văn hóa cải tiến liên tục.",
-      "url": "https://congthuong.vn/veam-va-toyota-hop-tac-cai-tien-san-xuat-nang-cao-nang-luc-canh-tranh-485274.html",
-      "source": "Báo Công Thương",
-      "date": "2026-12-15 15:12",
-      "img": "https://cdn-i2.congthuong.vn/resize/1IJCJ0lMm0LjcDfGJpV7mQ2/upload/2026/12/15/toan-canh-15172164.jpg"
-     },
-     {
-      "title": "Rapper T-Pain “khoe” Toyota Century Crown cực hiếm, có thể là duy nhất ở Mỹ",
-      "summary": "(Dân trí) - Chiếc Toyota Century Crown thế hệ thứ 3 đang được rapper T-Pain sử dụng làm xe di chuyển hàng ngày, dù sở hữu bộ sưu tập bốn bánh “khủng” với nhiều thương hiệu như Rolls-Royce hay Koenigsegg.",
-      "url": "https://dantri.com.vn/o-to-xe-may/rapper-t-pain-khoe-toyota-century-crown-cuc-hiem-co-the-la-duy-nhat-o-my-20261215121343373.htm",
-      "source": "Dân trí",
-      "date": "2026-12-15 13:29",
-      "img": "https://cdnphoto.dantri.com.vn/502QYW0bMMM5PZjoz4KGpknRl7k=/2026/12/15/t-pain-khoe-toyota-century-crown-cuc-hiem-co-the-la-duy-nhat-o-my-anh1-1797311353811.jpg"
      }
     ]
    },
@@ -2110,6 +2106,14 @@
     "key": "xe_hyundai",
     "name": "Hyundai",
     "items": [
+     {
+      "title": "Cận cảnh Hyundai Santa Fe bản mới lần đầu ra mắt",
+      "summary": "Theo truyền thông Hàn Quốc, Hyundai vừa nâng cấp mẫu SUV chủ lực Santa Fe, lên mức gần như một mẫu xe hoàn toàn mới sau hơn 3 năm.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdXRZMGZUWnQyaXRRRklBUDJnY3g0X0pKY0R0SG1zUHVfY21aTHpDak5LSFFLb2VQVV96RnZxQVVaaTZ4dFo1b2s5cktSbllETzQwS0ZqVVdOd0U0Y2E4TGkzbC1EVkJENTkyOENldVR6MEpHQ2xrMjJ0b0VhcUhiWG02WkFBZUloN2dvZEd3?oc=5",
+      "source": "Báo Tiền Phong",
+      "date": "2026-12-17 06:08",
+      "logo": "tienphong.vn"
+     },
      {
       "title": "Hyundai Santa Fe 2027 chính thức ra mắt: Đổi thiết kế gây tranh cãi, máy hybrid mạnh hơn, có công nghệ lần đầu xuất hiện trên thế giới",
       "summary": "Hyundai Santa Fe 2027 không chỉ thay đổi diện mạo mà còn được nâng cấp đáng kể về hệ truyền động, công nghệ giải trí và các tính năng hỗ trợ người lái.",
@@ -2188,7 +2192,7 @@
       "url": "https://vnexpress.net/hyundai-palisade-hybrid-trai-nghiem-duong-dua-rally-tai-quang-tri-5151989.html",
       "source": "VnExpress",
       "date": "2026-12-16 11:00",
-      "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/1-1797392802-5637-1797392858.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=X-oZ8gt_UGwAzOIyh-G27Q"
+      "img": "https://i1-vnexpress.vnecdn.net/2026/12/16/1-1797392802-5637-1797392858.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=X-oZ8gt_UGwAzOIyh-G27Q"
      },
      {
       "title": "Dấu ấn của chương trình Palisade Hybrid Adventure Trường Sơn Rally 2026",
@@ -2221,14 +2225,6 @@
       "source": "Báo Đấu thầu",
       "date": "2026-12-15 14:07",
       "logo": "baodauthau.vn"
-     },
-     {
-      "title": "Xem thực tế Hyundai Santa Fe 2027 trên đường: Thiết kế thanh thoát hẳn, dải LED gần gương đồng Tucson, mâm 21 inch kiểu mới",
-      "summary": "Hyundai Santa Fe 2027 được ghi lại khi đang di chuyển trên đường phố Hàn Quốc. Đây là lần đầu tiên phiên bản nâng cấp giữa vòng đời này xuất hiện trong trạng thái vận hành thực tế, với hệ thống đèn H-Edge Lighting mới được bật sáng cả phía trước và phía sau.",
-      "url": "https://autopro.com.vn/xem-thuc-te-hyundai-santa-fe-2027-tren-duong-thiet-ke-thanh-thoat-han-dai-led-gan-guong-dong-tucson-mam-21-inch-kieu-moi-177261215061204164.chn",
-      "source": "Autopro",
-      "date": "2026-12-15 13:38",
-      "img": "https://autopro8.mediacdn.vn/zoom/600_315/134505113543774208/2026/12/14/plate-free-white-suv-on-overcast-road-1797289515183937717724-0-0-991-1586-crop-17972895239571722337.png"
      }
     ]
    },
@@ -2236,6 +2232,14 @@
     "key": "xe_kia",
     "name": "Kia",
     "items": [
+     {
+      "title": "Giá KIA Sonet tháng 12/2026 xuống mức thấp ngỡ ngàng, rẻ như Hyundai Grand i10 bản cao",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVBsVlZoTGNzRlAwX3dBZ29vX1pOMmlTdFQ2TGJaWHZsdDBjeGNlSkRESERZZ0QwSHU0WXBlb0dLSThXRTRhNk9SZVhOV09QdzJtdm5GeHoyUzUtSE55YldxODVkZ3NHQ25MSGNrS2VmZUVBOUxkVmZ0UXk5dmt1MGwxaVFhakowbVJ4ZldhZWJ3dS13OThVR0FGNUZuWjBZQnczYW54aDNNX1FrNUJBLWI1bjVMSU40RVE?oc=5",
+      "source": "Báo Dân Việt",
+      "date": "2026-12-17 06:07",
+      "logo": "danviet.vn"
+     },
      {
       "title": "Rò rỉ ảnh Kia Carnival phiên bản chạy bằng hydro",
       "summary": "",
@@ -2245,20 +2249,20 @@
       "logo": "baohatinh.vn"
      },
      {
-      "title": "Bảng giá xe Kia mới nhất tháng 12/2026",
-      "summary": "Mẫu Kia rẻ nhất hiện là Kia Morning với giá niêm yết từ 349 triệu. Ở đầu còn lại, Kia Carnival lên tới 1,719 tỷ. Kia hiện có 10 mẫu đang bán tại Việt Nam, trải trên 23 đời xe theo năm sản xuất và 6 ...",
-      "url": "https://baohatinh.vn/tv/o-to/kia",
-      "source": "Bao Ha Tinh",
-      "date": "2026-12-16 18:53",
-      "logo": "baohatinh.vn"
-     },
-     {
       "title": "Mitsubishi, Toyota, Mazda, Kia đua top 5 xe xăng dầu bán chạy nhất Việt Nam tháng 11: Hãng thắng số lượng, kẻ leo top 1",
       "summary": "Xforce đứng thứ 2, Xpander đứng thứ 5 trong top xe xăng, dầu bán chạy tháng 11, đưa Mitsubishi thành hãng duy nhất có 2 mẫu trong danh sách. Cả 2 đều tăng mạnh so với tháng 10, trong khi CX-5, Yaris Cross và Seltos giảm hoặc đi ngang.",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV1N0a3dMc21FaHhsRW1yZDRWWmZmU085VFI3Y2E5LVFzNDlrOWtCbFZ5VkRBX19OR19qZU1hdWFaczFDMGtNS2Q1aUo3d2NKQzB2clRMaVdNeUtKM2E3NkdLbzdVN3VNaUhJZjhhaXVVLV9DS3ZDa1ZYY0lnREs3YlBtWmRVUWFOMWphTHZ5QlhVbmZxN2dmc1hCanAtLUs3d2tPWk52cjVPelN3ZEd0UVRfM1EzUVVGTmR0UVY4blBpc2I2M1RSQ1NDaFJkdlpIZGlNa0M2TzI4b2J4WDZ4TzZjM2FTYU16Z0E?oc=5",
       "source": "CafeF",
       "date": "2026-12-16 16:39",
       "logo": "cafef.vn"
+     },
+     {
+      "title": "Bảng giá xe Kia mới nhất tháng 12/2026",
+      "summary": "Mẫu Kia rẻ nhất hiện là Kia Morning với giá niêm yết từ 349 triệu. Ở đầu còn lại, Kia Carnival lên tới 1,719 tỷ. Kia hiện có 10 mẫu đang bán tại Việt Nam, trải trên 23 đời xe theo năm sản xuất và 6 ...",
+      "url": "https://baohatinh.vn/tv/o-to/kia",
+      "source": "Bao Ha Tinh",
+      "date": "2026-12-16 15:52",
+      "logo": "baohatinh.vn"
      },
      {
       "title": "Vì sao ANCAP khuyến nghị Kia bổ sung gấp tính năng phanh khẩn cấp khi lùi cho Seltos thế hệ mới?",
@@ -2347,14 +2351,6 @@
       "source": "Báo Dân trí",
       "date": "2026-12-11 17:05",
       "logo": "dantri.com.vn"
-     },
-     {
-      "title": "Kia ra mắt ô tô điện giá 566 triệu đồng thiết kế thể thao có choán chỗ được Kia Sonet, Kia Morning GT-Line?",
-      "summary": "GĐXH - Kia EV1 được định vị là mẫu ô tô điện đô thị cỡ nhỏ thay thế Morning, sở hữu thiết kế hiện đại, tích hợp công nghệ mới và dự kiến trình làng cuối năm 2027.",
-      "url": "https://giadinh.suckhoedoisong.vn/kia-ra-mat-o-to-dien-gia-566-trieu-dong-thiet-ke-the-thao-co-choan-cho-duoc-kia-sonet-kia-morning-gt-line-172261203084655466.htm",
-      "source": "Gia đình & Xã hội",
-      "date": "2026-12-10 06:41",
-      "img": "https://giadinh.mediacdn.vn/zoom/1200_630/296230595582509056/2026/12/3/kia21796114943-1796262154220-17962621544931830672346-0-42-731-1212-crop-1796262300444868323845.jpg"
      }
     ]
    },
@@ -2489,20 +2485,28 @@
     "name": "Xe khác (trừ xe Trung Quốc)",
     "items": [
      {
+      "title": "Một thời là vua phân khúc, nay chỉ còn trong ký ức: Loạt xe và phiên bản ô tô dừng bán năm 2026",
+      "summary": "Năm cái tên từng quen thuộc trên đường phố Việt Nam lần lượt dừng bán trong năm 2026: Honda Accord, Toyota Corolla Altis, Toyota Camry bản xăng, Toyota Fortuner máy dầu và 4 phiên bản Kia K3.",
+      "url": "https://autopro.com.vn/mot-thoi-la-vua-phan-khuc-nay-chi-con-trong-ky-uc-loat-xe-va-phien-ban-o-to-dung-ban-nam-2026-177261216185949591.chn",
+      "source": "Autopro",
+      "date": "2026-12-17 06:53",
+      "img": "https://autopro8.mediacdn.vn/zoom/600_315/134505113543774208/2026/12/16/thumb-xe-dung-ban-2026-17974218650741000985651-0-82-756-1291-crop-17974218929761356574634.jpg"
+     },
+     {
+      "title": "Clip: Tạt đầu xe tải, ô tô con bị tông xoay ngang",
+      "summary": "Camera hành trình ghi lại tình huống ô tô màu đỏ vượt lên từ bên phải, tạt qua đầu xe tải đang đi làn sát dải phân cách. Xe con sau đó rơi vào điểm mù của xe tải và bị đâm xoay ngang. Vụ việc xảy ra tại Thái Nguyên.",
+      "url": "https://tienphong.vn/clip-tat-dau-xe-tai-o-to-con-bi-tong-xoay-ngang-post1903526.tpo",
+      "source": "Tiền Phong",
+      "date": "2026-12-17 06:08",
+      "img": "https://cdn.tienphong.vn/images/H80B12Tf2EmCCeAHIfedbxpZ-amqjKtTrRxdksya_Hf7d8WBSnPIeYFAc4Beztmi2oXGoc3dKxKNzIKUrVnAcg/xe-con-tat-dau-ezgifcom-optimize.gif"
+     },
+     {
       "title": "Bentley Torcal ra mắt bản First Edition: Lưới tản nhiệt chế tác bằng laser, cabin 28 loa như phòng hòa nhạc, khách Việt có ngay đặc quyền này",
       "summary": "Bentley Torcal First Edition được giới thiệu với công suất 876 mã lực, mô-men xoắn 1.350 Nm cùng nhiều chi tiết thiết kế và trang bị riêng.",
       "url": "https://autopro.com.vn/bentley-torcal-ra-mat-ban-first-edition-luoi-tan-nhiet-che-tac-bang-laser-cabin-28-loa-nhu-phong-hoa-nhac-khach-viet-co-ngay-dac-quyen-nay-177261216171005871.chn",
       "source": "Autopro",
       "date": "2026-12-17 00:02",
       "img": "https://autopro8.mediacdn.vn/zoom/600_315/134505113543774208/2026/12/16/avatar1797415457059-17974154575461977116002-376-222-927-1103-crop-1797415519902467507838.jpeg"
-     },
-     {
-      "title": "Porsche 911 GT3 thế hệ mới đầu tiên về Việt Nam, giá hơn 17 tỷ đồng",
-      "summary": "(Dân trí) - Chiếc Porsche 911 GT3 992.2 được chủ nhân tùy chọn nhiều \"option\" đắt đỏ như đèn pha HD-Matrix giá 220,2 triệu đồng hay ghế thể thao trọng lượng nhẹ giá 475,6 triệu đồng.",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNjlGSzVITlpyOVlTdklrbmlaVFd0bXNIWS05NkFHM095QzZNYU5QNkxKYmVMNHZ3R0NKemVsU1dnc0NZV1hDODYycGk3Q1dwQUVIMnNnWG5CLVc0ZE9vT2xoQnR5M25rZW56bm9JbnluNHBIV2dhN0xQc240OTAtZHlLZWNOaUZaZ3dRcDlSandudjViVURVMWtpYUlKWTJqZlJ0bFVmb0lOMHB6bXYza2Iwc0RyS0lvSGZ0RXM0Yw?oc=5",
-      "source": "Báo Dân trí",
-      "date": "2026-12-16 19:23",
-      "logo": "dantri.com.vn"
      },
      {
       "title": "Mitsubishi có thêm động lực tăng trưởng với Outlander thế hệ mới",
@@ -2518,7 +2522,7 @@
       "url": "https://vnexpress.net/oto-khach-vuot-au-dau-dau-xe-dau-keo-trong-duong-ham-5156673.html",
       "source": "VnExpress",
       "date": "2026-12-16 11:45",
-      "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/75d539a9de594fdda78924c3b59f73-7569-7061-1797396103.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=uQ8AW5AM1geUZNL2LQmOGw&t=image"
+      "img": "https://i1-vnexpress.vnecdn.net/2026/12/16/75d539a9de594fdda78924c3b59f73-7569-7061-1797396103.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=uQ8AW5AM1geUZNL2LQmOGw&t=image"
      },
      {
       "title": "Cầm lái xe ga thiết kế thời trang, động cơ phun xăng điện tử FI giá 29,36 triệu đồng có xứng tầm?",
@@ -2535,22 +2539,6 @@
       "source": "Báo Dân Việt",
       "date": "2026-12-16 09:02",
       "logo": "danviet.vn"
-     },
-     {
-      "title": "Xe con tạt đầu xe tải bị đâm xoay ngang",
-      "summary": "Vượt lên từ bên phải, tạt qua đầu xe tải, chiếc xe con bị đâm xoay ngang hôm 11/12 tại Phùng Chí Kiên, Bắc Kạn.",
-      "url": "https://vnexpress.net/xe-con-tat-dau-xe-tai-bi-dam-xoay-ngang-5156365.html",
-      "source": "VnExpress",
-      "date": "2026-12-16 08:34",
-      "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/5a0ffdc85cb24d9686653639c829dd-2518-6292-1797320411.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=xsy8DQUMcbel3DsBoev-sg&t=image"
-     },
-     {
-      "title": "Bỏ tiền mua Triumph Tiger 900 thế hệ mới, khách hàng có xe chỉ kém Tiger 1200 cũ dung tích động cơ và sự đồ sộ",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMU1vaWtTU0ZETnR3TXk3aEF2RXUtcVdQM2d5ZmM0bGhIcHJoclFUcDdhZ3I0R04tTGRBYzhoSFEzaExqQVhXeldsRDhRYmJsOGZQMENobjV4TUF2OS1LcUZxOXA5VkpHSlZrZmtKRm9NYXEwekhlZkpjcXBKcUpvLXEybFpBQV9nS2U1NDB0UlVETExCcUVWSnk0U29lZjZaNV9rUHpQWHVIU0Q4SjBuZEhFallCbnJQSEJoSzJDb2dUb0Vkb1o4T0l3?oc=5",
-      "source": "Xedoisong.vn",
-      "date": "2026-12-16 08:00",
-      "logo": "xedoisong.vn"
      },
      {
       "title": "Giá Mazda CX-5 và Mitsubishi Outlander chạm mốc tiền tỷ: 'Số đông người Việt chỉ thích xe rẻ, đẹp, logo Nhật, nhiều trang bị'",
@@ -2601,12 +2589,20 @@
       "logo": "vietnam.vn"
      },
      {
-      "title": "Ford công bố danh tính xe bán tải giá rẻ mới, sắp ra mắt toàn cầu",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVEx1eE1mbWJLOTg5Vmo1U2ZwRkF1cVRZc2ttSlVYcGV1eTVXSXhfbmRiWkRXdUZPM1c4WDRFMndNUUZtU3ZHMUlSUV9Ec3NBTkJ2U1RHQ3NRbmZrYTdydG1nUU82Zm9oNnhudHdYdllnbVROVGs0ODZqMVBUc21FMjFvQ0VHSTFaTHdTQ3JQTlI?oc=5",
-      "source": "Vietnam.vn",
-      "date": "2026-12-14 21:09",
-      "logo": "vietnam.vn"
+      "title": "Hàn Quốc tìm ra hướng kéo dài tuổi thọ pin lithium kim loại thế hệ mới",
+      "summary": "Pin lithium kim loại không có cực âm chế tạo sẵn được xem là một trong những công nghệ có triển vọng nâng cao mật độ năng lượng, giảm khối lượng và kích thước bộ pin sử dụng trong xe điện. Maroc chuẩn bị vận hành siêu nhà máy pin lithium đầu tiên ở châu Phi Trung Quốc áp thuế…",
+      "url": "https://www.vietnamplus.vn/han-quoc-tim-ra-huong-keo-dai-tuoi-tho-pin-lithium-kim-loai-the-he-moi-post1154585.vnp",
+      "source": "Vietnam+",
+      "date": "2026-12-14 19:36",
+      "img": "https://media.vietnamplus.vn/images/dZT0STogUg1N0wbnIQQTYDodZQUePBNmsKkQDG8Mxo6dp7hiVYRNpjcBkxB1wD27/pin-lithium.jpg.avif"
+     },
+     {
+      "title": "Range Rover SV Aura độc bản lấy cảm hứng từ viên hồng ngọc Mozambique",
+      "summary": "Range Rover SV Aura được chế tác độc bản với cảm hứng từ viên hồng ngọc Pigeon Blood Ruby quý hiếm có nguồn gốc từ Mozambique. Xe nổi bật với ngoại thất đỏ ánh ruby, các chi tiết mạ vàng hồng và khoang nội thất được hoàn thiện thủ công tinh xảo.",
+      "url": "https://autopro.com.vn/range-rover-sv-aura-doc-ban-lay-cam-hung-tu-vien-hong-ngoc-mozambique-177261214091750948.chn",
+      "source": "Autopro",
+      "date": "2026-12-14 16:10",
+      "img": "https://autopro8.mediacdn.vn/zoom/600_315/134505113543774208/2026/12/14/94858903917027817218595015556287663388982438n-1797214510225-1797214511574943658472-0-32-438-733-crop-17972145853051620077340.jpg"
      }
     ]
    },
@@ -2614,6 +2610,54 @@
     "key": "ai",
     "name": "Công nghệ AI",
     "items": [
+     {
+      "title": "Lộ ảnh tai nghe Motorola gắn 2 camera cho trợ lý AI Qira, có thể ra mắt ở CES 2027",
+      "summary": "Ngày 11/12, trang Android Headlines đăng độc quyền ảnh rò rỉ một mẫu tai nghe Motorola đang phát triển, với mỗi bên tai nghe có một camera nhỏ ở mặt ngoài. Tai nghe vẫn theo kiểu mở (open-ear),...",
+      "url": "https://tinhte.vn/thread/lo-anh-tai-nghe-motorola-gan-2-camera-cho-tro-ly-ai-qira-co-the-ra-mat-o-ces-2027.4200512/",
+      "source": "Tinh tế",
+      "date": "2026-12-17 07:38",
+      "img": "https://photo2.tinhte.vn/data/attachment-files/2026/12/9157473_cover-motorola-tai-nghe-camera-16x9.jpg"
+     },
+     {
+      "title": "Google chi 1 tỷ USD, trao quyền kiểm soát AI cho phụ huynh và trường học",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa2k2eFBoWHZGU3lwajJZeThfZTQtdFk3RjQtODBxVXBZaXZud2JhNnNNdHllRFhreXhaVU9YYk9Gc0toMHBTa0FIWVplREF2eHFYXzBRNmJ0UVExZVFvMUE4dXdhcDM1UktxSEVWTTdsWVYtbnFFNURNNnhqZ0xueTAwZExmY29GUGpDVmxDNWpvWEc1WGFBU25RUlRHaF9ISi1kTzFXNEY2UEwxbHRabg?oc=5",
+      "source": "BÁO SÀI GÒN GIẢI PHÓNG",
+      "date": "2026-12-17 07:38",
+      "logo": "sggp.org.vn"
+     },
+     {
+      "title": "ChatGPT Skydive điều khiển được cả iPhone nếu bạn mở iPhone Mirroring trên Mac",
+      "summary": "9to5Mac ngày 15/12/2026 (giờ Mỹ) đưa tin ChatGPT Skydive, công cụ để ChatGPT tự điều khiển máy tính mà OpenAI vừa ra mắt, chỉ chạy trên máy Mac nhưng vẫn thao tác được ứng dụng iPhone nếu người...",
+      "url": "https://tinhte.vn/thread/chatgpt-skydive-dieu-khien-duoc-ca-iphone-neu-ban-mo-iphone-mirroring-tren-mac.4201665/",
+      "source": "Tinh tế",
+      "date": "2026-12-17 07:15",
+      "img": "https://photo2.tinhte.vn/data/attachment-files/2026/12/9160705_cover-chatgpt-skydive-iphone-mirroring.jpg"
+     },
+     {
+      "title": "EVNHCMC đẩy mạnh ứng dụng AI, dữ liệu GIS vào quản trị vận hành",
+      "summary": "Ông Phạm Quốc Bảo, Bí thư Đảng ủy, Chủ tịch HĐTV Tổng công ty Điện lực TP.HCM (EVNHCMC) cho biết đơn vị sẽ đẩy mạnh ứng dụng AI, dữ liệu GIS vào quản trị vận hành.",
+      "url": "https://thanhnien.vn/evnhcmc-day-manh-ung-dung-ai-du-lieu-gis-vao-quan-tri-van-hanh-1852612161716525.htm",
+      "source": "Thanh Niên",
+      "date": "2026-12-17 07:00",
+      "img": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/16/dien-luc-9-17974184518361359581795-320-0-1920-2560-crop-17974184628931006402450.jpg"
+     },
+     {
+      "title": "AI đoán chính xác mã PIN đăng nhập smartphone từ thao tác tay người dùng",
+      "summary": "(Dân trí) - Chỉ bằng một đoạn video quay khoảnh khắc người dùng nhập mã PIN đăng nhập vào smartphone, với góc quay khuất tầm nhìn, công cụ AI GPT-6.3 Astra vẫn có thể dự đoán chính xác mã PIN đó.",
+      "url": "https://dantri.com.vn/cong-nghe/ai-doan-chinh-xac-ma-pin-dang-nhap-smartphone-tu-thao-tac-tay-nguoi-dung-20261217022433227.htm",
+      "source": "Dân trí",
+      "date": "2026-12-17 06:55",
+      "img": "https://cdnphoto.dantri.com.vn/ooPy7gPbw1WMeE6ANfrS-of-xX0=/2026/12/17/gpt-astra-1797448943274.gif"
+     },
+     {
+      "title": "Nvidia hướng dẫn cách đọc tên thương hiệu sau nhiều lần bị phát âm sai",
+      "summary": "(Dân trí) - Nvidia vừa đăng hướng dẫn phát âm tên công ty trên mạng xã hội, sau khi nhiều người, trong đó có cả các thượng nghị sĩ Mỹ, liên tục đọc sai tên hãng chip hàng đầu thế giới.",
+      "url": "https://dantri.com.vn/cong-nghe/nvidia-huong-dan-cach-doc-ten-thuong-hieu-sau-nhieu-lan-bi-phat-am-sai-20261217020549639.htm",
+      "source": "Dân trí",
+      "date": "2026-12-17 06:53",
+      "img": "https://cdnphoto.dantri.com.vn/s76tNyFcXbCGcqKGVzz0sFLonPk=/2026/11/30/jensen-huang-nvidia-bloomberg-1796055896074.png"
+     },
      {
       "title": "Tiêu điểm quốc tế ngày 17.12: Giáo hoàng cảnh báo về AI | Huyền thoại rừng Amazon qua đời",
       "summary": "Kính mời quý vị theo dõi bản tin 'Tiêu điểm quốc tế' ngày 17.12.2026 của Báo Thanh Niên với nhiều thông tin đáng chú ý.",
@@ -2685,54 +2729,6 @@
       "source": "Báo Tin tức (TTXVN)",
       "date": "2026-12-16 23:06",
       "img": "https://media3.baotintuc.vn/images/TRUYNfbQjREuh7U7WHBHPRjHMKrcp3yNFplCmXOZ5tZCXHqxVyEfwwA08zxInaZAm2hlUVcnVfvweN14vMqURd9eUq8QwQkgffqkKoRiCeyt1QogcpuCL9bAf4mp3QmqMe6aijlvuQ8-hCiaLksuBvNVDWwHBHvZyY3ORw0jDto/potal-viet-nam-gan-thuc-thi-cong-uoc-cam-vu-khi-sinh-hoc-voi-hop-tac-phat-trien-stand.jpg.avif"
-     },
-     {
-      "title": "Thúc đẩy ứng dụng trí tuệ nhân tạo trong nghiên cứu khoa học và giáo dục, đào tạo",
-      "summary": "Việc chủ động ứng dụng trí tuệ nhân tạo (AI) để dịch chính sách sang tiếng Mông, tiếng Thái… và phát huy các kênh số đã tạo ra bước ngoặt đột phá trong công tác tuyên truyền pháp luật ở xã Tân Uyên ...",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYnJYdklmYURCcnJWNFNtb2JFdXZTZjVIdnRlRmFEeWRnTkFqalVRanlXbTVENl9DY09hVTRyY0ZINm80bFdGSTBoSi1MWlZWMGswUTFpZDd5bGVGaFdEdGE4NzVqbjd5ZnRka0ZFUUVEblJzZnNIbGVaUnJucXgyWjRSelQ2T3JXdnFOTVBqb0RUMHQ0S0VZLThDWXFpX29vY1NRbUQwenJlWUNwcFB1VERWdWU?oc=5",
-      "source": "Báo Thanh Hóa",
-      "date": "2026-12-16 23:06",
-      "logo": "baothanhhoa.vn"
-     },
-     {
-      "title": "Tổng đài AI nâng cao chăm sóc khách hàng doanh nghiệp",
-      "summary": "Tổng đài AI Bizfly Cloud tự động hóa chăm sóc khách hàng bằng tiếng Việt, từ tiếp nhận cuộc gọi, đặt lịch đến tra cứu và xử lý khiếu nại 24/7.",
-      "url": "https://genk.vn/tong-dai-ai-nang-cao-cham-soc-khach-hang-doanh-nghiep-165261216143139201.chn",
-      "source": "GenK",
-      "date": "2026-12-16 22:23",
-      "img": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/16/photo1797395418696-17973954190312058541848-17974063014191153187825.png"
-     },
-     {
-      "title": "Doanh nghiệp Việt phát triển giải pháp Tổng đài AI",
-      "summary": "Tổng đài AI Bizfly Cloud do VCCorp phát triển, ứng dụng LLM local tối ưu tiếng Việt, hiểu giọng ba miền và xử lý dữ liệu tại Việt Nam.",
-      "url": "https://genk.vn/doanh-nghiep-viet-phat-trien-giai-phap-tong-dai-ai-165261216142932234.chn",
-      "source": "GenK",
-      "date": "2026-12-16 22:23",
-      "img": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/16/photo1797405842450-17974058428681030100934-1797406174414835006877.jpeg"
-     },
-     {
-      "title": "Bộ não đứng sau siêu phẩm Skydive mới của OpenAI: Quái kiệt từng 2 lần bán startup cho Apple và chính OpenAI",
-      "summary": "Tính năng Skydive mới của OpenAI đã làm giới công nghệ trầm trồ khi điều khiển máy tính bằng giọng nói theo thời gian thực nhanh gấp 26 lần công nghệ cũ.",
-      "url": "https://genk.vn/bo-nao-dung-sau-sieu-pham-skydive-moi-cua-openai-quai-kiet-tung-2-lan-ban-startup-cho-apple-va-chinh-openai-165261216142210538.chn",
-      "source": "GenK",
-      "date": "2026-12-16 22:16",
-      "img": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/16/1y6-gwddxztv6nnbbjucbag-1797405055174435181754-0-0-1280-2048-crop-17974056896472100515280.jpg"
-     },
-     {
-      "title": "Bốn bang Mỹ kiện các tập đoàn AI, yêu cầu siết giám sát an toàn",
-      "summary": "Bốn bang của Mỹ vừa đệ đơn kiện hàng loạt tập đoàn trí tuệ nhân tạo (AI) lớn trong và ngoài nước, yêu cầu tạm dừng phát triển các mô hình tiên tiến mới cho đến khi doanh nghiệp chứng minh được mức độ an toàn. 4 bang Mỹ kiện các ông lớn AI, đòi siết giám sát an toàn",
-      "url": "https://baotintuc.vn/bon-bang-my-kien-cac-tap-doan-ai-yeu-cau-siet-giam-sat-an-toan-post1411604.html",
-      "source": "Báo Tin tức (TTXVN)",
-      "date": "2026-12-16 22:12",
-      "img": "https://media3.baotintuc.vn/images/lj0Z4O7ajQPXTaQeC2UwU_NVfVzHUdyOHnyfJzqAXJcH-IsoJUTmbF4OQuvNPJfC/bong1612.png.avif"
-     },
-     {
-      "title": "AI phát hiện số liệu sai lệch, nhà khoa học Nobel xin lỗi và đo đạc lại",
-      "summary": "Một công cụ phân tích dữ liệu có hỗ trợ AI đã phát hiện những con số bất thường trong một nghiên cứu đăng trên tạp chí khoa học Nature của David Baker, nhà khoa học đoạt giải Nobel Hóa học năm 2024. Sau khi nhận được cảnh báo, Baker công khai xin lỗi độc giả và tạp chí, đồng…",
-      "url": "https://vnreview.vn/threads/ai-phat-hien-so-lieu-sai-lech-nha-khoa-hoc-nobel-xin-loi-va-do-dac-lai.95524/",
-      "source": "VnReview",
-      "date": "2026-12-16 22:08",
-      "img": "https://cdn.vnreview.vn/116084-cb7ae981edb31abce5f0e00599f5cc67_vnr_1200x675_jpg?hash=ZpU1RAbIxn"
      }
     ]
    }
@@ -2770,7 +2766,7 @@
       "logo": "xedoisong.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Honda|HR-V": {
@@ -2800,7 +2796,7 @@
       "logo": "danviet.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Toyota|Wigo": {
@@ -2830,7 +2826,7 @@
       "logo": "24h.com.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Toyota|Veloz Cross": {
@@ -2860,7 +2856,7 @@
       "logo": "24h.com.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Toyota|Innova Cross": {
@@ -2890,7 +2886,7 @@
       "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/15/1797320860685_12-6600-jpg.webp"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Toyota|Corolla Cross": {
@@ -2920,7 +2916,7 @@
       "logo": "techz.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Toyota|Fortuner": {
@@ -2950,11 +2946,19 @@
       "logo": "soha.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Hyundai|Grand i10": {
     "items": [
+     {
+      "title": "Giá KIA Sonet tháng 12/2026 xuống mức thấp ngỡ ngàng, rẻ như Hyundai Grand i10 bản cao",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbVBsVlZoTGNzRlAwX3dBZ29vX1pOMmlTdFQ2TGJaWHZsdDBjeGNlSkRESERZZ0QwSHU0WXBlb0dLSThXRTRhNk9SZVhOV09QdzJtdm5GeHoyUzUtSE55YldxODVkZ3NHQ25MSGNrS2VmZUVBOUxkVmZ0UXk5dmt1MGwxaVFhakowbVJ4ZldhZWJ3dS13OThVR0FGNUZuWjBZQnczYW54aDNNX1FrNUJBLWI1bjVMSU40RVE?oc=5",
+      "source": "Báo Dân Việt",
+      "date": "2026-12-17 06:07",
+      "logo": "danviet.vn"
+     },
      {
       "title": "Ô tô nhập khẩu Mazda 2 ưu đãi “sập sàn”, giá dưới 400 triệu đồng ngang Hyundai Grand i10",
       "summary": "",
@@ -2970,17 +2974,9 @@
       "source": "Gia đình & Xã hội",
       "date": "2026-12-14 14:59",
       "logo": "giadinh.suckhoedoisong.vn"
-     },
-     {
-      "title": "Vì sao Hyundai Grand i10 ưu đãi “sập sàn” tháng 12/2026?",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2haMUtQWkQ0RU5PbU1vNkxlbXhDcDMzU3NoN3RXNEx1ajNZSmZjZzBYODFOcE9PbWl1a1A1SDQ4S1VEbTRuWlItZ2tJeDM0RElRTFBjcElpcjZiQnhqcU1PbXZmYjdkaXVDYU90SXJCRDUxTi1uak1NQlVCck5YSjlGbjJXd0tLYW50dXVwQQ?oc=5",
-      "source": "Báo Dân Việt",
-      "date": "2026-12-11 06:08",
-      "logo": "danviet.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Hyundai|Accent": {
@@ -3010,7 +3006,7 @@
       "img": "https://cdn.24h.com.vn/upload/4-2026/images/2026-12-11/1796988569-162-thumbnail-width1200height628-watermark.png"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Hyundai|Venue": {
@@ -3040,7 +3036,7 @@
       "logo": "techz.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Hyundai|Creta": {
@@ -3070,7 +3066,37 @@
       "logo": "autopro.com.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
+    "so_ngay": 90
+   },
+   "Hyundai|Tucson": {
+    "items": [
+     {
+      "title": "Hyundai Tucson và Ford Territory bám đuổi sát nút doanh số trong tháng 11",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWVQaUh5MDRLeWNBUmRMSTZBSGlYOEFJR3ZXSFduSkJWS09ydVNGYTVza0VEV1gzZGV6cF92aFVQZUNqZFBiVkx2NVNLVTFMWGY0RHlNTjByVnBPNFJzNEFUQ0ZTUnBZQ2phRkpJNjYtZjMzZkg2NXF1bkJKeG5uVHNZZ1dOcE5wWlB3b2VEbnNPNWdYTzV0SW5R?oc=5",
+      "source": "Xedoisong.vn",
+      "date": "2026-12-17 05:00",
+      "logo": "xedoisong.vn"
+     },
+     {
+      "title": "Hyundai bán 3.837 xe tháng 11/2026, Tucson vẫn dẫn đầu doanh số",
+      "summary": "Theo số liệu TC Group công bố, Hyundai bán ra 3.837 xe tại thị trường Việt Nam trong tháng 11/2026, tăng 12,1% so với tháng 10, lũy kế 11 tháng đạt 42.671 xe.",
+      "url": "https://kienthuc.net.vn/hyundai-ban-3837-xe-thang-112026-tucson-van-dan-dau-doanh-so-post1652251.html",
+      "source": "Báo Tri thức và Cuộc sống",
+      "date": "2026-12-13 06:47",
+      "img": "https://cdn.kienthuc.net.vn/images/Q7VCE_QXpzTfer-7B4OtOk9rHGH-lF1eg6SgJfPXvITAcy2uQnzvQphBKI7hJGvInm4oLU284VgH6O0jYNA4Fw/1-7173.jpg.webp"
+     },
+     {
+      "title": "Mitsubishi Outlander cạnh tranh Honda CR-V, Hyundai Tucson ở phân khúc SUV cỡ C",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1VReGFjYmc3YlRQZ2xFOURSdFVUTHZseDhwWWpyWkZoQ3VXRlZOc25xVFpkVi1fWFA2alROa3FIUWowbXRUbm5CM1JtWlVpSnd2S2NDbmFNVi1ycnF6OHlsVndGNHdzeFJKUTRwdnNvanY5ZzdPcW15V2lsdUdwM1JXNmVlekJ2dnpfZzNFdkgyM3JEemY3ZEttMzVqN1NfTVhtSGozX3RROEJqRFB4ckh3?oc=5",
+      "source": "Lao Động",
+      "date": "2026-12-12 07:00",
+      "logo": "laodong.vn"
+     }
+    ],
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Hyundai|Custin": {
@@ -3100,7 +3126,7 @@
       "logo": "24h.com.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Hyundai|IONIQ 5": {
@@ -3130,7 +3156,7 @@
       "img": "https://img1.oto.com.vn/2024/01/19/ioniq-4484-a166_wm.webp"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Kia|Carens Clavis": {
@@ -3160,7 +3186,7 @@
       "logo": "xedoisong.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Kia|Carens": {
@@ -3190,7 +3216,7 @@
       "logo": "24h.com.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Kia|K3": {
@@ -3220,7 +3246,7 @@
       "img": "https://cdn.24h.com.vn/upload/4-2026/images/2026-12-07/ava7-1796654099-661-width740height495-auto-crop-watermark.jpg"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Kia|Sportage": {
@@ -3250,7 +3276,7 @@
       "logo": "24h.com.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Kia|K5": {
@@ -3280,12 +3306,12 @@
       "logo": "kienthuc.net.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Suzuki|EECO": {
     "items": [],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Suzuki|Carry Pro": {
@@ -3299,7 +3325,7 @@
       "logo": "xedoisong.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "Suzuki|Jimny": {
@@ -3329,7 +3355,7 @@
       "logo": "24h.com.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "VinFast|Minio Green": {
@@ -3359,7 +3385,7 @@
       "logo": "oto.com.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "VinFast|EC Van": {
@@ -3389,7 +3415,7 @@
       "logo": "baohatinh.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "VinFast|Herio Green": {
@@ -3411,7 +3437,7 @@
       "logo": "oto.com.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "VinFast|Nerio Green": {
@@ -3441,7 +3467,7 @@
       "logo": "oto.com.vn"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "VinFast|Limo Green": {
@@ -3471,7 +3497,7 @@
       "logo": "vnexpress.net"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    },
    "VinFast|VF MPV 7": {
@@ -3501,7 +3527,7 @@
       "img": "https://giadinh.mediacdn.vn/zoom/1200_630/296230595582509056/2026/11/23/toyota-rush-4-1795441050650-179544105112831832456-57-0-469-660-crop-17954412052222142984343.png"
      }
     ],
-    "cap_nhat": "2026-12-17 06:04",
+    "cap_nhat": "2026-12-17 07:49",
     "so_ngay": 90
    }
   },
@@ -3769,8 +3795,10 @@
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Toyota_Yaris_Cross_Hybrid_%28XP210%29_1X7A1846.jpg/960px-Toyota_Yaris_Cross_Hybrid_%28XP210%29_1X7A1846.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "img_nguon": "Wikipedia",
     "img_link": "https://en.wikipedia.org/wiki/Toyota_Yaris_Cross",
-    "tom_tat": "Chưa có bài viết riêng về Toyota Yaris Cross trong 90 ngày qua.",
-    "tom_tat_nguon": ""
+    "tom_tat": "Bài mới nhất: Vì sao Yaris Cross HEV 2026 đáng cân nhắc trong tầm giá hơn 700 triệu đồng?",
+    "tom_tat_nguon": "Tin tức 24h",
+    "tom_tat_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTzVqOXFDellOazdwS0xFQzFfQ1V3QTkwYlhWRV9CYVh2ejF6U294b1BrdmhZOE1tLUZWNngxS0YyUVN6ZWxZZ3I2UW1mZ2NkX2ZvRHRNTUZoeVc3aVJvZ09MUVplQ1dOaE9qQ0g4RC1zb2hONUVjVk4tNTBRd1M3VHMxa1ZZaXhKNEY2b2RESUVXRmpJbjlwYlo0Q0x0NUw3cWlWazd3OVdGZ00xa1VNZVdfYVYwODFzSEplRA?oc=5",
+    "tom_tat_ngay": "2026-12-16 06:00"
    },
    "Toyota|Innova Cross": {
     "wiki_kiem": "2026-12-14",
@@ -4041,10 +4069,10 @@
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hyundai_Santa_Fe_2.5T_Calligraphy_MX5_Abyss_Black_Pearl_%285%29.jpg/960px-Hyundai_Santa_Fe_2.5T_Calligraphy_MX5_Abyss_Black_Pearl_%285%29.jpg?utm_source=vi.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "img_nguon": "Wikipedia",
     "img_link": "https://vi.wikipedia.org/wiki/Hyundai_Santa_Fe",
-    "tom_tat": "Hyundai Santa Fe 2027 không chỉ thay đổi diện mạo mà còn được nâng cấp đáng kể về hệ truyền động, công nghệ giải trí và các tính năng hỗ trợ người lái.",
-    "tom_tat_nguon": "Autopro",
-    "tom_tat_link": "https://autopro.com.vn/hyundai-santa-fe-2027-chinh-thuc-ra-mat-doi-thiet-ke-gay-tranh-cai-may-hybrid-manh-hon-co-cong-nghe-lan-dau-xuat-hien-tren-the-gioi-177261216185116705.chn",
-    "tom_tat_ngay": "2026-12-17 01:44"
+    "tom_tat": "Theo truyền thông Hàn Quốc, Hyundai vừa nâng cấp mẫu SUV chủ lực Santa Fe, lên mức gần như một mẫu xe hoàn toàn mới sau hơn 3 năm.",
+    "tom_tat_nguon": "Báo Tiền Phong",
+    "tom_tat_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdXRZMGZUWnQyaXRRRklBUDJnY3g0X0pKY0R0SG1zUHVfY21aTHpDak5LSFFLb2VQVV96RnZxQVVaaTZ4dFo1b2s5cktSbllETzQwS0ZqVVdOd0U0Y2E4TGkzbC1EVkJENTkyOENldVR6MEpHQ2xrMjJ0b0VhcUhiWG02WkFBZUloN2dvZEd3?oc=5",
+    "tom_tat_ngay": "2026-12-17 06:08"
    },
    "Hyundai|Palisade": {
     "wiki_kiem": "2026-12-14",
@@ -4659,6 +4687,14 @@
     "name": "Kinh tế – thương mại – lãi suất",
     "items": [
      {
+      "title": "EU bổ nhiệm ba nhân sự cấp cao mới trong bộ máy điều hành ECB",
+      "summary": "Nhà kinh tế Tây Ban Nha Pablo Hernández de Cos được bổ nhiệm làm Chủ tịch ECB, trong khi đại diện Pháp và Đức lần lượt đảm nhiệm các vị trí phụ trách hoạt động thị trường và kinh tế trưởng. ECB công bố mẫu thiết kế tiền giấy euro mới với chủ đề sông và chim Cựu lãnh đạo Ngân…",
+      "url": "https://www.vietnamplus.vn/eu-bo-nhiem-ba-nhan-su-cap-cao-moi-trong-bo-may-dieu-hanh-ecb-post1155061.vnp",
+      "source": "Vietnam+",
+      "date": "2026-12-17 07:31",
+      "img": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY1y3ynkcNuhKxjf_YYw53VSl7RzDtQqVSdjJeesKkrtuxAigv5sHj3zKedkDkA9U9FTpbXKTgJSzSvDbIe96MkqMEZvL7oKSpeZxlOxxrz3b_/vna-potal-eu-phe-chuan-chu-tich-moi-cua-ecb-pablo-hernandez-de-cosa.jpg.avif"
+     },
+     {
       "title": "Sàn thương mại điện tử AliExpress cam kết ngăn hàng hóa trái phép tràn lan thị trường",
       "summary": "Ngày 16/12, Liên minh châu Âu (EU) cho biết nhà bán lẻ trực tuyến AliExpress (thuộc sở hữu của Trung Quốc) cam kết tăng cường kiểm soát hoạt động kinh doanh các sản phẩm bất hợp pháp trên nền tảng của mình. Tuyên bố này được đưa ra sau khi công ty phải chịu mức phạt 550 triệu…",
       "url": "https://baotintuc.vn/san-thuong-mai-dien-tu-aliexpress-cam-ket-ngan-hang-hoa-trai-phep-tran-lan-thi-truong-post1411600.html",
@@ -4708,11 +4744,19 @@
      },
      {
       "title": "Việt - Mỹ kết thúc đàm phán thương mại: Cơ hội cho nhóm điện tử, công nghiệp",
-      "summary": "",
+      "summary": "Hiệp định ART giúp giảm bất định về thuế quan, tạo cơ hội duy trì đơn hàng và thu hút đầu tư, nhưng lợi ích giữa các ngành sẽ không đồng đều.",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0d3WU9XdUZQODBCYzI3NU1UMGdCbk1lZzU4Ulh1SU5WT0dlLU00RzBIeUJSWWRwVkEwZVpQcEw1cl93UDZGcmlmc1NGZV9NQ0VDMjE1N3NrcWhYN1o0Tnoxd0x2Vm9GaWFDR094dGthWWdVNlVuamtHeTJfbmJTc0Z4SWt6V3BWM1czam93aURldEtEelhiWk9Sem9mQ1k3cUtvZjQzeXhCUQ?oc=5",
       "source": "Znews",
       "date": "2026-12-16 14:52",
       "logo": "znews.vn"
+     },
+     {
+      "title": "Giá vàng năm 2027 khó đoán định khi Fed phát tín hiệu tăng lãi suất",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUgtcnIydEJnbFJubVN2eUZWT05GR2hDRlBUYS1aaWJ5T1BuX1kxbzhWVTR3S0FxRVRCMm12YURkVTVnbEllWWQ2dGVTSnE2UkpiN3YzY3JZYWlERzBMY0JtMVJUeV9TMDhPTHRWZmk2NUUzNzBxT2UwODc2X1BIdkliSm1kS2ljVTQ5VnFPWE5DdVhLdzJFQWR2MWh1elN2aTJjSnAzd2FaNVBpSU5SNGFDdw?oc=5",
+      "source": "Lao Động",
+      "date": "2026-12-16 14:45",
+      "logo": "laodong.vn"
      },
      {
       "title": "Fed để ngỏ khả năng tiếp tục tăng lãi suất do sức ép lạm phát từ AI",
@@ -4761,22 +4805,6 @@
       "source": "Báo Đối ngoại",
       "date": "2026-12-16 10:35",
       "img": "https://cdn.baoquocte.vn/stores/news_dataimages/2025/022025/22/09/in_social/soc-nang-sau-tuyen-bo-cua-tong-thong-donald-trump-eu-tim-den-dong-minh-tin-cay-so-1-20250222090547.jpg?v=2.620261119083541"
-     },
-     {
-      "title": "Hiệp định thương mại Ấn Độ - EU: Thử thách thực sự từ các rào cản phi thuế quan",
-      "summary": "Hiệp định thương mại tự do Ấn Độ - EU mở ra cơ hội lớn cho doanh nghiệp hai bên. Tuy nhiên, với doanh nghiệp Ấn Độ, giảm thuế quan mới chỉ là bước đầu; tiêu chuẩn chất lượng, quy định môi trường và năng lực cạnh tranh mới là những thách thức thực sự…",
-      "url": "https://vneconomy.vn/hiep-dinh-thuong-mai-an-do-eu-thu-thach-thuc-su-tu-cac-rao-can-phi-thue-quan.htm",
-      "source": "VnEconomy",
-      "date": "2026-12-16 10:18",
-      "img": "https://premedia.vneconomy.vn/files/uploads/2026/12/16/90b8ad309c704f209c69400f180a515b-144114.jpg?w=1200&h=630&mode=crop"
-     },
-     {
-      "title": "Tỷ giá USD hôm nay 16/12: DXY áp sát 106 điểm, giá dầu xuống đáy 4 tháng làm dịu kỳ vọng Fed tăng lãi suất",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWk1nVUV2S1BIZkJISHJQTmtEZ2NjNTlxUE5USEJaYzBoeFllOEdOU0huQjdkNWhRQUtXQ2lqSnlzWm96TEgzVnJIUXZMVkdZSWZZV2RsQnlLMG9VUFlWbDE2dGg0a3JaMmNydFBBYk1YZ2lscjVsUFdHYk9VaFFDMHY1R2g3aDFSaTlXcndhWFRvNVNZa3BMdUpHVVNWc2xyTV9ack4wSWllYkh2TkJjajdfQnNFbzVzVjFZVXN0SHIwTHpVUnNBNk5LQU1vc3lkNlYyOWVZQ2twbHhUY0lUX1dKZGk?oc=5",
-      "source": "Thời báo Tài chính Việt Nam",
-      "date": "2026-12-16 09:11",
-      "logo": "thoibaotaichinhvietnam.vn"
      }
     ]
    },
@@ -4784,6 +4812,110 @@
     "key": "chinh_tri",
     "name": "Chính trị – địa chính trị – quan hệ quốc tế",
     "items": [
+     {
+      "title": "Thứ trưởng Ngoại giao Nga tiết lộ triển vọng vòng đàm phán tiếp theo về Ukraine",
+      "summary": "Thứ trưởng Ngoại giao Nga Mikhail Galuzin khẳng định Moskva sẵn sàng tham gia vòng đàm phán ba bên tiếp theo với Mỹ và Ukraine khi hội đủ các điều kiện cần thiết, đồng thời nhấn mạnh nội dung thực chất của các cuộc thương lượng quan trọng hơn hình thức tổ chức. Cựu Ngoại trưởng…",
+      "url": "https://baotintuc.vn/thu-truong-ngoai-giao-nga-tiet-lo-trien-vong-vong-dam-phan-tiep-theo-ve-ukraine-post1411638.html",
+      "source": "Báo Tin tức (TTXVN)",
+      "date": "2026-12-17 07:34",
+      "img": "https://media3.baotintuc.vn/images/pzanhpJz_UEZRZGvbQmjjiuuHeU1LsPUCym2KYclQczWBRp3Q4VSZekDnstUFw6e/17122026.jpg.avif"
+     },
+     {
+      "title": "Quyết định chưa từng có của Lầu Năm Góc giữa chiến tranh Iran",
+      "summary": "Một sĩ quan Không quân Mỹ đã trở thành quân nhân đầu tiên được giải ngũ danh dự theo diện phản đối chiến tranh vì lý do lương tâm, liên quan đến cuộc chiến do Mỹ và Israel tiến hành nhằm vào Iran. Iran chọn nước cờ nào để phá phong tỏa hải quân Mỹ? Tướng Iran cảnh báo tấn công…",
+      "url": "https://baotintuc.vn/quyet-dinh-chua-tung-co-cua-lau-nam-goc-giua-chien-tranh-iran-post1411633.html",
+      "source": "Báo Tin tức (TTXVN)",
+      "date": "2026-12-17 07:29",
+      "img": "https://media3.baotintuc.vn/images/9LuXP2Xdzx2PAuWYBnhUJ7afoFPPUWS3JDEloVlUXLJWZzWCrZRgRzZ72lsK7cso/image0-1.jpg.avif"
+     },
+     {
+      "title": "WHO: Thế giới có một số tiến bộ trong lĩnh vực y tế",
+      "summary": "Ngày 16/12, Tổ chức Y tế Thế giới (WHO) cho biết, trong năm 2026, thế giới đã đạt được những tiến bộ đáng kể về tuổi thọ, tiêm chủng và loại trừ dịch bệnh, mặc dù các cuộc xung đột và áp lực về nguồn lực tài chính vẫn tiếp tục đe dọa các hệ thống y tế. WHO kêu gọi ngừng bắn 6…",
+      "url": "https://baotintuc.vn/who-the-gioi-co-mot-so-tien-bo-trong-linh-vuc-y-te-post1411634.html",
+      "source": "Báo Tin tức (TTXVN)",
+      "date": "2026-12-17 07:21",
+      "img": "https://media3.baotintuc.vn/images/PYO99g8JJVXP4YD9lcPsmroeqsqFKUj6od-I_hcTu99lN7SBQ4A4HJBRbM1nAUs9/ttxvn_bl_tiem-chung.jpg.avif"
+     },
+     {
+      "title": "Điện Kremlin đề xuất Tổng thống Ukraine tới Moscow đàm phán trực tiếp",
+      "summary": "(Dân trí) - Điện Kremlin nhắc lại đề xuất của Nga về việc Tổng thống Ukraine có thể đến Moscow đàm phán trực tiếp.",
+      "url": "https://dantri.com.vn/the-gioi/dien-kremlin-de-xuat-tong-thong-ukraine-toi-moscow-dam-phan-truc-tiep-20261217070708010.htm",
+      "source": "Dân trí",
+      "date": "2026-12-17 07:20",
+      "img": "https://cdnphoto.dantri.com.vn/UdMJludA-n5JeAFC-Y6TeBcZ86M=/2026/12/09/tong-thong-ukraine-san-sang-gap-tong-thong-putin-dam-phan-cham-dut-xung-dot-cropped-1796776762310.jpg"
+     },
+     {
+      "title": "Tổng thống Zelensky sẵn sàng từ chức, tương lai xung đột Nga - Ukraine ra sao?",
+      "summary": "Tổng thống Ukraine Volodymyr Zelensky ngày 15/12 tuyên bố ông sẵn sàng từ chức nếu điều đó có thể giúp chấm dứt xung đột với Nga. Tuyên bố này được đưa ra chỉ vài giờ trước khi Tổng thống Mỹ Donald Trump nhận định nhà lãnh đạo Ukraine không thực sự muốn kết thúc cuộc chiến. Tổng…",
+      "url": "https://baotintuc.vn/tong-thong-zelensky-san-sang-tu-chuc-tuong-lai-xung-dot-nga-ukraine-ra-sao-post1411614.html",
+      "source": "Báo Tin tức (TTXVN)",
+      "date": "2026-12-17 07:18",
+      "img": "https://media3.baotintuc.vn/images/9ob4ZYYaL7higG_fi_vXXpJvU1v3Up9OcuhWGDmjbWqYjRm4VLNKsMdSpUp4NleCcFlqbcOadP9C2V3OMSr16qPuBhgISVVht9JSJe9JfjE/potal-ukraine-muon-dam-phan-truc-tiep-voi-nga-stand.jpg.avif"
+     },
+     {
+      "title": "Tin tức quốc tế ngày 17.12: Phán quyết Phó tổng thống Philippines, LHQ khó tìm lãnh đạo",
+      "summary": "Thượng viện Philippines hôm nay sẽ đưa ra phán quyết trong phiên tòa kéo dài 23 tuần nhằm luận tội Phó tổng thống Sara Duterte, Liên Hiệp Quốc đối diện nguy cơ không có lãnh đạo trong hai tuần tới, Houthi tấn công nhà máy điện Ả Rập Xê Út... là những tin tức quốc tế nổi bật…",
+      "url": "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1712-phan-quyet-pho-tong-thong-philippines-lhq-kho-tim-lanh-dao-185261217063543125.htm",
+      "source": "Thanh Niên",
+      "date": "2026-12-17 07:04",
+      "img": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/16/2026-12-04t095140z717808901rc2x0pacjm8nrtrmadp3philippines-politics-1797463970025740827542-63-0-1663-2560-crop-1797464055182237616768.jpg"
+     },
+     {
+      "title": "Bức thư đặc biệt Thủ tướng Italy gửi đến hai lãnh đạo G20",
+      "summary": "(Dân trí) - Thủ tướng Italy Giorgia Meloni đã gửi lá thư đặc biệt đến Tổng thống Hàn Quốc Lee Jae-myungvà Thủ tướng Nhật Bản Sanae Takaichi bên lề hội nghị thượng đỉnh G20 ở Miami.",
+      "url": "https://dantri.com.vn/the-gioi/buc-thu-dac-biet-thu-tuong-italy-gui-den-hai-lanh-dao-g20-20261217063833394.htm",
+      "source": "Dân trí",
+      "date": "2026-12-17 06:54",
+      "img": "https://cdnphoto.dantri.com.vn/ApxcpCURIdguE9Dna-PlQO4X5dI=/2026/12/17/han-quoc-11zon-edited-1797464232370.jpg"
+     },
+     {
+      "title": "Cuba nhấn mạnh thiện chí đối thoại và giải quyết bất đồng với Mỹ",
+      "summary": "Thứ trưởng Ngoại giao Cuba Carlos Fernández de Cossío khẳng định La Habana duy trì các kênh liên lạc với Washington, sẵn sàng thảo luận trên nguyên tắc tôn trọng độc lập và quyền tự quyết của mỗi nước. Cuba đặt mục tiêu phục hồi kinh tế trong năm 2027 Cuba lấy ý kiến người dân…",
+      "url": "https://www.vietnamplus.vn/cuba-nhan-manh-thien-chi-doi-thoai-va-giai-quyet-bat-dong-voi-my-post1155055.vnp",
+      "source": "Vietnam+",
+      "date": "2026-12-17 06:31",
+      "img": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY18AKr6xSsLPRkVkY3A5ZckF51VtiubffQzWqF3B11cdPdibn1AAJWuba_fYUck7BK90RmudeOZdsuC7cYfMo5N5bo8vMevqj5d0o4IwuHb8F/ttxvn-thu-truong-ngoai-giao-cuba-carlos-fernandez-de-cossio.jpg.avif"
+     },
+     {
+      "title": "Tổng thống Ukraine đề nghị nơi đàm phán với Tổng thống Nga",
+      "summary": "(Dân trí) - Tổng thống Ukraine Volodymyr Zelensky nói, Tổng thống Mỹ Donald Trump có thể sẽ mời các nhà lãnh đạo Ukraine và Nga tới Alaska để xác định xem thực sự bên nào không muốn chấm dứt cuộc chiến.",
+      "url": "https://dantri.com.vn/the-gioi/tong-thong-ukraine-de-nghi-noi-dam-phan-voi-tong-thong-nga-20261217061003407.htm",
+      "source": "Dân trí",
+      "date": "2026-12-17 06:11",
+      "img": "https://cdnphoto.dantri.com.vn/erB-8P6W6kSIp7xY-80zXKkTcQw=/2026/11/05/zelensky-afp11zon-cropped-1793842809115.jpg"
+     },
+     {
+      "title": "Lý do Hàn Quốc chuyển sang dùng robot, AI canh gác biên giới với Triều Tiên",
+      "summary": "Hàng nghìn binh sĩ Hàn Quốc đang làm nhiệm vụ canh gác biên giới với Triều Tiên có thể dần được thay thế bằng robot, máy bay không người lái (UAV) và trí tuệ nhân tạo (AI), do nước này đối mặt với tình trạng thiếu tân binh.",
+      "url": "https://vietnamnet.vn/ly-do-han-quoc-dung-robot-ai-canh-gac-bien-gioi-voi-trieu-tien-2585853.html",
+      "source": "VietNamNet",
+      "date": "2026-12-17 06:08",
+      "img": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/16/ly-do-han-quoc-chuyen-sang-dung-robot-ai-canh-gac-bien-gioi-voi-trieu-tien-3381.jpg?width=0&s=Kqo_JtTVm55JlG3JfErEog"
+     },
+     {
+      "title": "Pháo binh Israel bắn nhầm chốt LHQ tại Syria, 3 binh sĩ Nepal thiệt mạng",
+      "summary": "Theo phóng viên TTXVN đưa tin từ Trung Đông, 1 quả đạn pháo của Lực lượng Phòng vệ Israel (IDF) bắn nhầm vào chốt của Lực lượng Quan sát viên Liên hợp quốc về Giám sát tiến trình Rút quân (UNDOF) tại miền Nam Syria đã khiến 3 binh sĩ gìn giữ hòa bình Nepal thiệt mạng. Giao tranh…",
+      "url": "https://baotintuc.vn/phao-binh-israel-ban-nham-chot-lhq-tai-syria-3-binh-si-nepal-thiet-mang-post1411621.html",
+      "source": "Báo Tin tức (TTXVN)",
+      "date": "2026-12-17 06:07",
+      "img": "https://media3.baotintuc.vn/images/PYO99g8JJVXP4YD9lcPsmroeqsqFKUj6od-I_hcTu98_1Te_MWRlW62P7RT81VJh/ttxvn_bl_syria-7330.jpg.avif"
+     },
+     {
+      "title": "Chính quyền Mỹ coi việc xây khải hoàn môn là vấn đề sống còn",
+      "summary": "Chính quyền Tổng thống Mỹ Donald Trump cho rằng việc xây dựng khải hoàn môn tại thủ đô Washington là vấn đề sống còn, đồng thời đề nghị tòa phúc thẩm liên bang cho phép triển khai dự án. Gia tộc quyền lực Kennedy kiện Tổng thống Trump vì dự án khải hoàn môn Tổng thống Mỹ muốn…",
+      "url": "https://tienphong.vn/chinh-quyen-my-coi-viec-xay-khai-hoan-mon-la-van-de-song-con-post1903593.tpo",
+      "source": "Tiền Phong",
+      "date": "2026-12-17 06:00",
+      "img": "https://cdn.tienphong.vn/images/SuIl7bespi4ylLV-ivKf1HeE53UXTG81HlpuGxiOtP2jLdFpysLa1jBV4SHkouth/khai-hoan-mon.png.avif"
+     },
+     {
+      "title": "Mỹ nêu khả năng chấm dứt cuộc chiến Nga - Ukraine trong năm 2027",
+      "summary": "(Dân trí) - Đặc phái viên Mỹ Jared Kushner nhấn mạnh vai trò của Mỹ trong nỗ lực chấm dứt xung đột Ukraine.",
+      "url": "https://dantri.com.vn/the-gioi/my-neu-kha-nang-cham-dut-cuoc-chien-nga-ukraine-trong-nam-2027-20261217001339431.htm",
+      "source": "Dân trí",
+      "date": "2026-12-17 05:55",
+      "img": "https://cdnphoto.dantri.com.vn/Wa1m3h9440cGAnyYhlBh3gfygYI=/2026/12/17/putin-cropped-1788651424916-1797441084965.jpg"
+     },
      {
       "title": "Tổng thống Pháp phản bác phát biểu của Tổng thống Trump về Ukraine",
       "summary": "Tổng thống Pháp Emmanuel Macron vừa lên tiếng phản bác nhận định của Tổng thống Donald Trump, sau khi nhà lãnh đạo Mỹ cho rằng Ukraine không sẵn sàng đàm phán để chấm dứt cuộc xung đột kéo dài gần 5 năm với Nga. Ngoại trưởng Lavrov nói Nga và Mỹ đã tìm được điểm chung về Ukraine…",
@@ -4799,110 +4931,6 @@
       "source": "Báo Tin tức (TTXVN)",
       "date": "2026-12-17 05:35",
       "img": "https://media3.baotintuc.vn/images/7nrOn6rziKNXu0xaZEPtKRRA8rao07fhQhfLHIefVFbfVRWWo_l4tuqxRJwJ1IHNhhV8O1lfcsEOMMfbHWxk6g/4c3889c5f6445c0a0c31deb2384b3cca.jpg.avif"
-     },
-     {
-      "title": "Quốc gia NATO thay súng máy Mỹ bằng vũ khí mới của châu Âu",
-      "summary": "Sau hơn một thập kỷ sử dụng súng máy M60 do Mỹ sản xuất, quốc gia này đang chuyển sang một dòng vũ khí mới của Bỉ. Trung Quốc trình làng robot sói chiến đấu theo bầy Lệnh cấm súng kiểu AR-15 đứng trước phép thử của Tòa án Tối cao Mỹ Tàu hạt nhân mới nhất của Nga mang tên lửa…",
-      "url": "https://baotintuc.vn/quoc-gia-nato-thay-sung-may-my-bang-vu-khi-moi-cua-chau-au-post1411596.html",
-      "source": "Báo Tin tức (TTXVN)",
-      "date": "2026-12-17 05:35",
-      "img": "https://media3.baotintuc.vn/images/7nrOn6rziKNXu0xaZEPtKffuzRlTAW2JYcKKYevz3iDzVQ1sBwR72cmNzkcNIw7a/sung.png.avif"
-     },
-     {
-      "title": "Đợt trao đổi tù binh lớn nhất giữa Nga và Ukraine",
-      "summary": "Sáng qua (16.12, giờ VN), Nga và Ukraine lần lượt thông báo đã trao đổi 500 tù binh mỗi bên, đánh dấu giai đoạn đầu tiên của đợt trao đổi tù binh lớn nhất sau gần 5 năm xung đột.",
-      "url": "https://thanhnien.vn/dot-trao-doi-tu-binh-lon-nhat-giua-nga-va-ukraine-18526121622411134.htm",
-      "source": "Thanh Niên",
-      "date": "2026-12-17 05:30",
-      "img": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/16/24b-17974354739361440212256-83-0-1333-2000-crop-1797435576947996471761.jpg"
-     },
-     {
-      "title": "Hé lộ nội dung thảo luận ba bên Mỹ - Nga - Ukraine tại Belarus",
-      "summary": "Cuộc gặp kín giữa đại diện Mỹ, Nga và Ukraine tại khu vực biên giới Belarus đã kết thúc sau những trao đổi được đánh giá là tích cực. Hai đặc phái viên Mỹ đến Belarus giữa cuộc trao đổi tù binh lịch sử Mỹ và các nước tiếp tục tìm kiếm giải pháp cho xung đột Ukraine Tổng thống Mỹ…",
-      "url": "https://baotintuc.vn/he-lo-noi-dung-thao-luan-ba-ben-my-nga-ukraine-tai-belarus-post1411603.html",
-      "source": "Báo Tin tức (TTXVN)",
-      "date": "2026-12-17 05:19",
-      "img": "https://media3.baotintuc.vn/images/7nrOn6rziKNXu0xaZEPtKR6bjdUpaLsXIdv7KxdlEwqqLDQswieN1d-zz4BMhefz/images-7477.jpg.avif"
-     },
-     {
-      "title": "Hai nhà đàm phán hàng đầu của Tổng thống Trump đối mặt nguy cơ bị điều tra",
-      "summary": "Thượng nghị sĩ Mỹ Mark Warner, người dự kiến lãnh đạo Ủy ban Tình báo Thượng viện từ tháng 1/2027, cam kết xem xét các giao dịch kinh doanh ở nước ngoài của hai nhà đàm phán Jared Kushner và Steve Witkoff nhằm làm rõ nguy cơ xung đột lợi ích và rủi ro phản gián. Tổng thống Mỹ…",
-      "url": "https://baotintuc.vn/hai-nha-dam-phan-hang-dau-cua-tong-thong-trump-doi-mat-nguy-co-bi-dieu-tra-post1411618.html",
-      "source": "Báo Tin tức (TTXVN)",
-      "date": "2026-12-17 05:17",
-      "img": "https://media3.baotintuc.vn/images/9ob4ZYYaL7higG_fi_vXXgTXvOOXmWkcv7T5UtUzRYcM99yVXFLTmX7iOyz3WxdSOmUMHILD9MihlOaqOx3n5N91GXECI9efQ4wVxTSR454UkF7EPO5INTK3bDnWoU3Inm9ynVVCZqyY5MT1XmPcXNYFGndDhVJl6QOey1QXDp4/potal-dac-phai-vien-my-thao-luan-ke-hoach-hoa-binh-voi-lanh-dao-ukraine-va-chau-au-stand.jpg.avif"
-     },
-     {
-      "title": "Tổng thống Mỹ Donald Trump tuyên bố Greenland sẽ thuộc về Mỹ ‘mãi mãi’",
-      "summary": "Tổng thống Mỹ Donald Trump tuyên bố Washington đã có Greenland và sẽ sở hữu hòn đảo chiến lược ở Bắc Cực này “mãi mãi”, mặc dù thỏa thuận mở rộng hiện diện quân sự của Mỹ vẫn tái khẳng định chủ quyền của Đan Mạch và quyền tự quyết của người dân Greenland. Tổng thống Trump công…",
-      "url": "https://baotintuc.vn/tong-thong-my-donald-trump-tuyen-bo-greenland-se-thuoc-ve-my-mai-mai-post1411617.html",
-      "source": "Báo Tin tức (TTXVN)",
-      "date": "2026-12-17 05:08",
-      "img": "https://media3.baotintuc.vn/images/Q6Ai_awX7DPmMQHFUGReqsUKjKz0zEHIBZ8BtBzHxP4aughTQ9YcRYbgEHwH1gkmMqD3akSEvZ-LjKr8GiUFgtYFGndDhVJl6QOey1QXDp4/2001-trump.jpg.avif"
-     },
-     {
-      "title": "Nóng thế giới hôm nay 17/12: Tổng thống Ukraine sẵn sàng từ chức để chấm dứt xung đột",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOemR3Mkw1UVRxUnhFQU5ET2Z1NXRBR1N1TUxldEVyOEpkRmJ6dDY3dFhoNl96MGgxQVdWYkN2c3plRFRWUlZ3czkzRnN0LVBMVWJwN2Vlb3ZhTkVuc0NLRTNqSEtJTld6T196eXBDMXhoM0djWG9hQWNub28xdGRuaUJRaEpLZTlQa3JaR3JXUGVKaWdfamh4SkxiZUt2UjdIakg2dnkydjJtMWhVdnhzUjliYlpEUTllejlWbkZ2WTg?oc=5",
-      "source": "VOV",
-      "date": "2026-12-17 05:00",
-      "logo": "vov.vn"
-     },
-     {
-      "title": "Lý do Brazil không tán thành tuyên bố G20",
-      "summary": "Bất đồng về mục tiêu khí hậu và việc đại diện Nam Phi vắng mặt ở hội nghị khiến Brazil không ủng hộ tuyên bố G20 do Mỹ công bố.",
-      "url": "https://vnexpress.net/ly-do-brazil-khong-tan-thanh-tuyen-bo-g20-5156814.html",
-      "source": "VnExpress",
-      "date": "2026-12-17 05:00",
-      "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/afp-v1-highres-theushoststheg2-8214-8129-1797414494.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ew5G4vxFfU-2qutRpaXoEA"
-     },
-     {
-      "title": "Đặc phái viên Mỹ chứng kiến Nga - Ukraine trao đổi tù binh",
-      "summary": "Nga và Ukraine đang tiếp tục đợt trao đổi tù binh có quy mô lớn nhất từ đầu xung đột tại Belarus dưới sự chứng kiến của các đặc phái viên Mỹ.",
-      "url": "https://thanhnien.vn/dac-phai-vien-my-chung-kien-nga-ukraine-trao-doi-tu-binh-185261216211451663.htm",
-      "source": "Thanh Niên",
-      "date": "2026-12-16 23:34",
-      "img": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/16/2026-12-16t134608z963899108rc219pabs19brtrmadp3ukraine-crisis-prisoners-exchange-17974299813221652863367-0-0-1600-2560-crop-1797430183012559408801.jpg"
-     },
-     {
-      "title": "Nga và Ukraine trao đổi hơn 1.000 tù binh mỗi bên",
-      "summary": "Hoạt động trao đổi tù binh diễn ra tại khu vực biên giới Ukraine-Belarus dưới sự bảo trợ của Tổng thống Alexander Lukashenko. Nga và Ukraine tiến hành đợt trao đổi tù binh quy mô lớn tại Belarus Nga và Ukraine tiến hành đợt trao đổi tù binh lớn nhất từ đầu xung đột Sẽ có cuộc…",
-      "url": "https://www.vietnamplus.vn/nga-va-ukraine-trao-doi-hon-1000-tu-binh-moi-ben-post1155046.vnp",
-      "source": "Vietnam+",
-      "date": "2026-12-16 22:40",
-      "img": "https://media.vietnamplus.vn/images/kpYwUNVIdmktOA6PhcDOMTojxng70hefZpzzLg_zeNJCyGMvOd6tPKpTypK8w9OjEvag_HX6qPakf5v8GtQjy103pm9Aj9Oonk_v6FLmskJf6lmM8AKk7ctfxHXkbJRBobON7JEZMLqpeXvzuFCDlc21f-uQGuqGjlbopAI1anM/ttxvn_vna-potal-nga-mong-muon-hoa-binh-lau-dai-trong-cuoc-xung-dot-tai-ukraine-8698004.jpg.avif"
-     },
-     {
-      "title": "Ba Lan thận trọng trước nguy cơ xáo trộn khi dùng đồng euro",
-      "summary": "Dù tăng trưởng GDP bình quân đầu người dẫn đầu EU giai đoạn 2026–2028, Ba Lan thận trọng trước việc dùng đồng euro, ưu tiên cải cách cơ cấu và nâng cao năng suất. Ba Lan ngăn Ukraine mở đàm phán gia nhập EU Quốc gia NATO đưa Patriot đến Ba Lan bảo vệ tuyến hậu cần Ukraine Ba Lan…",
-      "url": "https://baotintuc.vn/ba-lan-than-trong-truoc-nguy-co-xao-tron-khi-dung-dong-euro-post1411601.html",
-      "source": "Báo Tin tức (TTXVN)",
-      "date": "2026-12-16 21:48",
-      "img": "https://media3.baotintuc.vn/images/H7V8Y3zIFXY4Sh61qPDVuJyN8MEfle8oSeenNPGAWzOw6V5WhDbbCkdh2NRIwK6r/dong-tien-chung.png.avif"
-     },
-     {
-      "title": "Đại tá Nga đánh giá khả năng sử dụng tên lửa Sarmat trong cuộc xung đột Ukraine",
-      "summary": "Nga đã chính thức đưa tên lửa đạn đạo liên lục địa RS-28 Sarmat vào trực chiến, vậy vũ khí này có được sử dụng để chống lại Ukraine.",
-      "url": "https://cafef.vn/dai-ta-nga-danh-gia-kha-nang-su-dung-ten-lua-sarmat-trong-cuoc-xung-dot-ukraine-188261216205615949.chn",
-      "source": "CafeF",
-      "date": "2026-12-16 21:31",
-      "img": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/16/img8754-17974293250131094660186-0-0-429-686-crop-17974293279051544154834.jpeg"
-     },
-     {
-      "title": "Tin nóng quốc tế tối 16/12: Nga tập trận tên lửa đạn đạo liên lục địa ở Siberia",
-      "summary": "Bộ Quốc phòng Nga hôm 16/12 cho biết các bệ phóng tên lửa đạn đạo liên lục địa (ICBM) Yars đã được triển khai đến các tuyến tuần tra chiến đấu ở Siberia như một phần của cuộc tập trận theo kế hoạch. Chủ tịch Trung Quốc Tập Cận Bình gây chú ý với chiếc bình giữ nhiệt tại G20 Tin…",
-      "url": "https://tienphong.vn/tin-nong-quoc-te-toi-1612-nga-tap-tran-ten-lua-dan-dao-lien-luc-dia-o-siberia-post1903684.tpo",
-      "source": "Tiền Phong",
-      "date": "2026-12-16 20:44",
-      "img": "https://cdn.tienphong.vn/images/rwou7SrcwsmIbuxOVDE9uezgizDh38_bq_D14gTJE7nM4Mh4B-54HhA9nMMEK0Bo/tl.gif"
-     },
-     {
-      "title": "Tướng Iran cảnh báo tấn công phủ đầu tàu chiến Mỹ nếu lệnh phong tỏa tiếp diễn",
-      "summary": "Một quan chức quân sự cấp cao Iran cảnh báo Tehran có thể tiến hành các cuộc tấn công phủ đầu nhằm vào tàu chiến Mỹ nếu Washington tiếp tục duy trì lệnh phong tỏa hải quân, làm gia tăng nguy cơ leo thang căng thẳng trong bối cảnh bất đồng về eo biển Hormuz chưa được giải quyết.…",
-      "url": "https://baotintuc.vn/tuong-iran-canh-bao-tan-cong-phu-dau-tau-chien-my-neu-lenh-phong-toa-tiep-dien-post1411584.html",
-      "source": "Báo Tin tức (TTXVN)",
-      "date": "2026-12-16 20:16",
-      "img": "https://media3.baotintuc.vn/images/pzanhpJz_UEZRZGvbQmjjsH134rd9RjNlXI7fJ-PdAgnB9O_YFpjwbS4RNyu0Me8/16122026minhhoa.png.avif"
      }
     ]
    },
@@ -4910,6 +4938,14 @@
     "key": "nang_luong_vang",
     "name": "Tài chính – năng lượng – vàng – hàng hóa",
     "items": [
+     {
+      "title": "Cường quốc quân sự mạnh nhất châu Á chế tạo tàu sân bay 120.000 tấn, dài hơn 3 sân bóng đá, có thể chạy bằng năng lượng hạt nhân",
+      "summary": "Những hình ảnh vệ tinh mới hé lộ quy mô và tiến độ chế tạo tàu sân bay thứ tư của Trung Quốc, đồng thời củng cố nhận định rằng đây có thể là tàu sân bay chạy bằng năng lượng hạt nhân đầu tiên của nước này.",
+      "url": "https://nguoiquansat.vn/cuong-quoc-quan-su-manh-nhat-chau-a-che-tao-tau-san-bay-120-000-tan-dai-hon-3-san-bong-da-co-the-chay-bang-nang-luong-hat-nhan-333749.html",
+      "source": "Người Quan Sát",
+      "date": "2026-12-17 00:17",
+      "img": "https://nqs.1cdn.vn/2026/12/16/ktck.1cdn.vn-2026-12-16-_screenshot-2026-12-16-164621.png"
+     },
      {
       "title": "Các hãng hàng không Mỹ đề nghị tăng trợ cấp khi chi phí nhiên liệu tăng cao",
       "summary": "Theo Cơ quan Thông tin Năng lượng Mỹ, giá nhiên liệu đã tăng khoảng 58% trong năm nay, theo đó, ít nhất hai hãng hàng không Mỹ đang đề nghị tăng trợ cấp của liên bang. Hàng không Mỹ chật vật khôi phục sau sự cố kiểm soát không lưu Mỹ đối mặt nguy cơ lạm phát gia tăng do giá năng…",
@@ -4967,28 +5003,12 @@
       "img": "https://premedia.vneconomy.vn/files/uploads/2026/12/16/f97e42fcea0b44dea96ce1cbd5fd1a0c-144155.png?w=1200&h=630&mode=crop"
      },
      {
-      "title": "Sói già Phố Wall từng muốn nghe lén FBI",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50N3lMSUxjangwbWhrb056WmRXUHZXOFdKajNPMkkwajdCUHNOM2RpbWRDZTJFNUdHcDJoM0d5eEpIQ0dDTjVzX0haNThTaTkxY3pER0pqWlpWVGJYT0JtQnp0UzFvR0k2Y20ydm5BR19XSGhSbXNoRS1MOTBTUQ?oc=5",
-      "source": "Znews",
-      "date": "2026-12-16 12:00",
-      "logo": "znews.vn"
-     },
-     {
       "title": "Giá dầu thế giới chạm đáy 4 tháng, thị trường đối mặt nguy cơ dư cung 2,5 triệu thùng/ngày",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZW4ydGl2eTduaUROOUMyaEdKRHFfSEtzVGpIeWExUVo5bWJHNVd4TXh1UFFXbVUwZkFtQmNac3ZscklDU21oQklFR1J5TXd3ZDl5QmhkNHpvQkptNW16cWVhamFlR1Izejg3S182ZUNSOFhoVmIwUkluV0lac251TU5ZUm9jS0dyZkNQcjdzZFlydHpXdGw1UDBRWDhnVkhUeDd0MzQwOW1NV2hncFRQNVdiVjhXcGhQMHYwVmc2SmhxaEI3dE1fdQ?oc=5",
       "source": "Lao Động",
       "date": "2026-12-16 11:53",
       "logo": "laodong.vn"
-     },
-     {
-      "title": "Giá vàng trong nước đắt hơn thế giới gần 20 triệu đồng/lượng",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaV9HejUyNkM0YVRkeUd6ODNuZUJJSUNpRXFIWmJpdjAzWkRCRjlla1UycGo5YjhlNFpFS0EzZDZhS0t6bmgyR0lIUjZIZnNYc3diRWdzdWhRa1FWenNEVHlvZFZ0V2NmRnZGaFdUWk51MWI1ci1kUHJ6U2JQYVpRbUNJcW5VeFZSRzNwS0NoYk9CMDJxRUdoaA?oc=5",
-      "source": "Znews",
-      "date": "2026-12-16 09:35",
-      "logo": "znews.vn"
      },
      {
       "title": "Chứng khoán Mỹ sụt mạnh vì cổ phiếu Nvidia tiếp tục bị xả, giá dầu thô thấp nhất 4 tháng",
@@ -5023,12 +5043,20 @@
       "img": "https://premedia.vneconomy.vn/files/uploads/2026/12/15/41888688d9ad401e8753830a77c382a0-143994.png?w=1200&h=630&mode=crop"
      },
      {
-      "title": "Giá vàng thế giới tăng trở lại, vàng miếng SJC đứng yên",
+      "title": "Giá vàng hôm nay 16-12: Vàng thế giới tăng trở lại; Vàng nhẫn SJC và PNJ chênh 4,3 triệu đồng",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbldaSUZrMmVNaGVMM2RhaVZhMGZDV3VBekdxdk5sUjluNVV0Qm5oRFBYV01DNEQ4MkZ6SGpyUXBnSWk2VThPVkJaU2FmYV9aZEFoQXBrNHpHeDducEJyWWl6X3BfRFdtbXhwaS0wX2QzWHVhWS1CZHpMZGpEelpvM1RjaU1xd0xDaHRCNWE3WlhaSXQ3dlhyd1k3dEFlM3AtbWtVM0hPc0MzM2RvR3c?oc=5",
-      "source": "Báo Dân trí",
-      "date": "2026-12-16 06:28",
-      "logo": "dantri.com.vn"
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM3FETHlXSlJFVFRYaFA3cno2NDg4SjFUSFZfSVd1R3NWMmgtUlBMUHNPZGVJelUwUW4zb0RUT096QWR5eThZNFRadkFPSjhkV1Z3dElSXzBSeTJsa3RsZEtxT3NDRjJzOEFKOHFjMUQ3cDhGM0VhdjdmeWZoWThCYm03b1FUcVl2ZmV6ejc1aXplclNkOFVOWHVKdngtZ0ZFTHh2UlpjTkJ6SU1MOUpyN1JDNlN4OXlkQnpyTC0xZTl4TnRPdHMxZzhwNVQ?oc=5",
+      "source": "Báo Tuổi Trẻ",
+      "date": "2026-12-16 07:14",
+      "logo": "tuoitre.vn"
+     },
+     {
+      "title": "Giá vàng thế giới thoát sắc đỏ, nhà đầu tư hướng về dữ liệu Mỹ",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVJoeGk2d1h2dEFTYkp1eGdSUlMxNkpkcktUMXpsY0JhSUJhcVlId1NvNmhKQk90NHBmUkJXWFBNUTdUYUVkTUhRNWVMOG9XdXIyZndtTExHb3NmUnBaNV82a2h5bnMweGZlWjloSDFjeGpfcVBLbEthTkh2YTBiRnJXSU5xTl85SnRFZ3BfbnRfeEV2UW81V3NQQ0M1OUp0VHpWb09wMjlvcms?oc=5",
+      "source": "Lao Động",
+      "date": "2026-12-15 17:35",
+      "logo": "laodong.vn"
      }
     ]
    },
@@ -5037,12 +5065,60 @@
     "name": "Tác động tới Việt Nam",
     "items": [
      {
+      "title": "Nhiệm vụ của ông Kim Sang-sik trong hợp đồng mới: Sẽ không chỉ là 'vua' Đông Nam Á",
+      "summary": "Bản hợp đồng dự kiến có thời hạn mới 2 năm sẽ đặt ra những nhiệm vụ mới nặng nề hơn với HLV Kim Sang-sik, hướng đội tuyển Việt Nam đến những mục tiêu ra ngoài khu vực Đông Nam Á. HLV Kim Sang-sik: Con đường phía trước liệu có êm ả? VFF ký hợp đồng mới với HLV Kim Sang-sik, giao…",
+      "url": "https://tienphong.vn/nhiem-vu-cua-ong-kim-sang-sik-trong-hop-dong-moi-se-khong-chi-la-vua-dong-nam-a-post1903738.tpo",
+      "source": "Tiền Phong",
+      "date": "2026-12-17 07:40",
+      "img": "https://cdn.tienphong.vn/images/m7iDO-r_SA2h4AIHpjt-6BWGqlHQBBfkGRKVsIf-KHQ5cp5IQ7VU1TblycSxNX9NmMKPlKaN98pB18lwc_rTH9VF4EReTR_JTEZeei6mBi8/anh-chup-man-hinh-2026-09-12-luc-171716.png.avif"
+     },
+     {
+      "title": "Việt Nam và Nga thúc đẩy hợp tác phát triển du lịch MICE",
+      "summary": "Tại Diễn đàn Meet Global MICE 2026 ở Moskva, Việt Nam chia sẻ kinh nghiệm phát triển du lịch sự kiện, đồng thời mở rộng kết nối với các đối tác Nga trong phân khúc khách công vụ và hội nghị quốc tế. Thêm cơ hội cho du lịch MICE Việt Nam mở rộng thị trường quốc tế Du lịch MICE…",
+      "url": "https://www.vietnamplus.vn/viet-nam-va-nga-thuc-day-hop-tac-phat-trien-du-lich-mice-post1155059.vnp",
+      "source": "Vietnam+",
+      "date": "2026-12-17 07:14",
+      "img": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY15G351pROo0byKb-W7aZzbxL07WmRbwgBC3i-mSSVM9kGRdl3vvVYed5cxzgc7U5p5hqOW9urDVEq63hUqMFcQsiTbXaiQ2YAXWzlVdfe6Lq/ttxvn-viet-nam-va-nga-thuc-day-hop-tac-phat-trien-du-lich-mice2.jpg.avif"
+     },
+     {
+      "title": "Phó Chủ tịch nước Võ Thị Ánh Xuân dự Lễ hỏa táng cố Hoàng Thái hậu Thái Lan Sirikit",
+      "summary": "Sự tham dự của Phó Chủ tịch nước Võ Thị Ánh Xuân tại buổi lễ thể hiện tình cảm, sự kính trọng và chia sẻ sâu sắc của Nhà nước và Nhân dân Việt Nam đối với Hoàng gia và Nhân dân Thái Lan trước sự ra đi của cố Hoàng Thái hậu Sirikit. Thắt chặt tình hữu nghị, tăng cường gắn kết…",
+      "url": "https://www.vietnamplus.vn/pho-chu-tich-nuoc-vo-thi-anh-xuan-du-le-hoa-tang-co-hoang-thai-hau-thai-lan-sirikit-post1155058.vnp",
+      "source": "Vietnam+",
+      "date": "2026-12-17 07:08",
+      "img": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY12JoMzB0_momTzkwNxBFhIrmM9fR8pYY95SQQon87UMA7rqeXjVObf3NA6HKBTITjtKPFXuogmDDS5u0Glj6Jo-NgboP_oRC2pbGgtFy7hd_HemW8dxwgqW-YNYl_hQZyhjJy18g8liC2N6bOohGcLk/ttxvn-pho-chu-tich-nuoc-vo-thi-anh-xuan-du-le-hoa-tang-co-hoang-thai-hau-thai-lan-sirikit.jpg.avif"
+     },
+     {
       "title": "Hội thảo quốc tế hướng tới 55 năm quan hệ Việt Nam-Ấn Độ",
       "summary": "Hướng tới 55 năm quan hệ ngoại giao, hai nước đặt trọng tâm vào mở rộng hợp tác thực chất trên các lĩnh vực kinh tế, công nghệ, quốc phòng và giao lưu nhân dân trên nền tảng tin cậy chính trị lâu dài. Kim ngạch thương mại song phương Việt Nam-Ấn Độ lập kỷ lục mới Mở cánh cửa…",
-      "url": "https://www.vietnamplus.vn/hoi-thao-quoc-te-huong-toi-55-nam-quan-he-viet-nam-an-do-post1155052.vnp",
-      "source": "Vietnam+",
-      "date": "2026-12-17 05:53",
-      "img": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY1xS93r1crXeKh1US51GQ_2r9wfjpdzK2wsv2bJZmNZuxp09rG_5wsyA3cseXkCDO-g/vnp-co-viet-nam-an-do.png.avif"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSS1oU1pLNmFhbmpSVkxULUtmUHN4YTBhNmJPOGFZZVBiR05zT01odnRGaVdNRUVwRjFuTEIyZHhrN0ktVmZuODhEVnVYVFBVOGtJc3hNdUZvQktZTU9QN1RXSmlWTFpUUWpZVmxBUE5zVzhDaTUtME4zUzE0TXc0dW40dEM2QjE4aFB0cXFkNmtBcE5WdnpKU1F6Rl9BelZrUTQtVllxMThQWTFYbmRv?oc=5",
+      "source": "dangcongsan.vn",
+      "date": "2026-12-17 06:57",
+      "logo": "dangcongsan.vn"
+     },
+     {
+      "title": "TS. Đào Lê Trang Anh: Cú nâng hạng Moody’s có giúp Việt Nam tăng trưởng 2 con số?",
+      "summary": "Moody’s nâng xếp hạng tín nhiệm Việt Nam lên Ba1 được kỳ vọng mở thêm cơ hội đón vốn quốc tế. TS. Đào Lê Trang Anh phân tích điều kiện để biến lợi thế này thành động lực tăng trưởng 2 con số.",
+      "url": "https://nguoiquansat.vn/ts-dao-le-trang-anh-cu-nang-hang-moody-s-co-giup-viet-nam-tang-truong-2-con-so-333786.html",
+      "source": "Người Quan Sát",
+      "date": "2026-12-17 06:15",
+      "img": "https://nqs.1cdn.vn/2026/12/16/4DA4_thumb.jpg"
+     },
+     {
+      "title": "Nữ phó giáo sư Việt Nam được Mỹ cấp bằng sáng chế, tuyên bố tham vọng phát triển loại chip AI, hiện đang dạy tại đại học top 850 hàng đầu thế giới",
+      "summary": "Nữ phó giáo sư Việt Nam được Mỹ cấp bằng sáng chế chính là Phó giáo sư Tiến sĩ Phạm Kim Ngọc.",
+      "url": "https://nguoiquansat.vn/nu-pho-giao-su-viet-nam-duoc-my-cap-bang-sang-che-tuyen-bo-tham-vong-phat-trien-loai-chip-ai-hien-dang-day-tai-dai-hoc-top-850-hang-dau-the-gioi-333804.html",
+      "source": "Người Quan Sát",
+      "date": "2026-12-17 05:20",
+      "img": "https://nqs.1cdn.vn/2026/12/16/25E0_kim-ngoc-1_1797417578.jpg"
+     },
+     {
+      "title": "Hiệp định thương mại Việt - Mỹ: 'Sân chơi đã mở, còn chơi thế nào do doanh nghiệp'",
+      "summary": "Việt Nam và Mỹ kết thúc đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng (ART) được kỳ vọng tạo thêm động lực cho hoạt động xuất khẩu và thu hút đầu tư. Tuy nhiên, để biến cơ hội thành lợi ...",
+      "url": "https://vietstock.vn/2026/12/hiep-dinh-thuong-mai-viet-my-san-choi-da-mo-con-choi-the-nao-do-doanh-nghiep-768-1524575.htm",
+      "source": "Vietstock",
+      "date": "2026-12-16 23:48",
+      "img": "https://image.vietstock.vn/2026/12/17/vietstock_s_hiep-dinh-thuong-mai-viet-my-san-choi-da-mo-con-choi-the-nao-do-doanh-nghiep_20261217065348.png"
      },
      {
       "title": "Phó Chủ tịch nước Võ Thị Ánh Xuân thăm Đại sứ quán Việt Nam, gặp gỡ cộng đồng người Việt Nam tại Thái Lan",
@@ -5061,6 +5137,14 @@
       "img": "https://cdn-images.vtv.vn/zoom/600_315/66349b6076cb4dee98746cf1/2026/12/16/screenshot-2026-12-16-101115-31005908980545487404408-56915015840753302499577.png"
      },
      {
+      "title": "Vượt qua Mỹ, Canada, Australia, Việt Nam có điểm đến 7 năm liên tiếp được vinh danh hàng đầu thế giới",
+      "summary": "Sun World Fansipan Legend tiếp tục được vinh danh là điểm du lịch có thắng cảnh thiên nhiên hàng đầu thế giới năm 2026.",
+      "url": "https://nguoiquansat.vn/vuot-qua-my-canada-australia-viet-nam-co-diem-den-7-nam-lien-tiep-duoc-vinh-danh-hang-dau-the-gioi-333766.html",
+      "source": "Người Quan Sát",
+      "date": "2026-12-16 21:00",
+      "img": "https://nqs.1cdn.vn/2026/12/16/6C75_bui-van-hai_1797390575.jpeg"
+     },
+     {
       "title": "Báo chí hướng mạnh về cơ sở, gần dân, sát dân",
       "summary": "Phó Chủ tịch Ủy ban Trung ương MTTQ Việt Nam Trần Thắng nhấn mạnh, người đứng đầu cơ quan báo chí phải chịu trách nhiệm về nội dung thông tin, chất lượng sản phẩm báo chí và việc chấp hành quy định pháp luật; chủ động phòng ngừa sai sót, không để xảy ra tình trạng thông tin…",
       "url": "https://tienphong.vn/bao-chi-huong-manh-ve-co-so-gan-dan-sat-dan-post1903677.tpo",
@@ -5077,28 +5161,12 @@
       "img": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFY923GtS0sKxr1fiSLQpkkRbTAOO_31kOKr2wOyx9VcZ0EKKo7cr7LOv88-g2H2oI7iaVB3ZTgBtW06C-VgV0PZSpyHzgjG1zSUDE5F1l1GrH3YOwipPVSQSn5sfGJiY5sapMT2vPSc4EYkbKUAgVT0Qyb4EaVky8aPBkobBjxra/ttxvn_chu-tich-quoc-hoi-tiep-chu-nhiem-uy-ban-khi-hau-nang-luong-moi-truong-va-lao-dong-quoc-hoi-han-quoc-1.jpg.avif"
      },
      {
-      "title": "Hiệp định thương mại Việt - Mỹ: 'Sân chơi đã mở, còn chơi thế nào do doanh nghiệp'",
-      "summary": "Việt Nam và Mỹ kết thúc đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng (ART) được kỳ vọng tạo thêm động lực cho hoạt động xuất khẩu và thu hút đầu tư. Tuy nhiên, để biến cơ hội thành lợi thế thực chất, doanh nghiệp Việt phải không ngừng nâng cấp, đổi mới... Mỹ áp…",
-      "url": "https://tienphong.vn/hiep-dinh-thuong-mai-viet-my-san-choi-da-mo-con-choi-the-nao-do-doanh-nghiep-post1903627.tpo",
-      "source": "Tiền Phong",
-      "date": "2026-12-16 19:22",
-      "img": "https://cdn.tienphong.vn/images/KCTeIbVb0PG0gWP1KDt6KWkRQynnZYhVFCghTemdldGOX8qaCBJiIH9dkkioN4ei/g-1-97d2d.png.avif"
-     },
-     {
       "title": "Việt Nam vừa báo một tin vui kỷ lục hơn 1 tỷ USD cho Mỹ",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSFdraU9xaE9MR3J5WWhFTmdKdHNOblpHSXNTa1N5X3JISVhxVnA2Q2M5RVZsdjlTRUhXeV9JVjNVRC1LaGxXQUtIUXRxeFdVRk9ILVlOazY5T0pzNWxhRnN5MUJEQ2RXM2hKb2daVi1iTlR6ODE3WlpwSEp6MmdtR2lnWFJ0QTRuQWZidWMwX0ZnU3VSeDU1bWI5OA?oc=5",
       "source": "CafeF",
       "date": "2026-12-16 19:01",
       "logo": "cafef.vn"
-     },
-     {
-      "title": "Xây dựng tổ chức Hội hiện đại, phát huy vai trò sinh viên trong kỷ nguyên số",
-      "summary": "Tại Đại hội đại biểu Hội Sinh viên Việt Nam tỉnh Ninh Bình lần thứ I, nhiệm kỳ 2026 – 2028, anh Nguyễn Minh Triết – Bí thư thường trực T.Ư Đoàn, Chủ tịch T.Ư Hội Sinh viên Việt Nam đề nghị Hội SVVN tỉnh tập trung xây dựng tổ chức Hội mở, linh hoạt, hiện đại; khơi nguồn sáng tạo,…",
-      "url": "https://tienphong.vn/xay-dung-to-chuc-hoi-hien-dai-phat-huy-vai-tro-sinh-vien-trong-ky-nguyen-so-post1903622.tpo",
-      "source": "Tiền Phong",
-      "date": "2026-12-16 17:40",
-      "img": "https://cdn.tienphong.vn/images/uhUObcHYHV-EOyRqbZ8tiHVCNZG68Q0UbTaKBaoCJy2sG0GTrsOORi9-DAoGsbmX8Mp-qVYE8YAbWQhCfn8A_g/tp_daihoininhbinh1.jpg.avif"
      },
      {
       "title": "Việt Nam khẳng định chủ trương chủ động, tích cực hội nhập quốc tế toàn diện, sâu rộng",
@@ -5115,46 +5183,6 @@
       "source": "Báo Nhân Dân",
       "date": "2026-12-16 17:33",
       "img": "https://cdn.nhandan.vn/images/a8KGa6AMv4FUti_j560P20Ehd0LHiu6l9QZHZAtyd5uqa3Q5EXjX0dlrJNMux3kLCFVAcycz32KGHpyS5Rd8fQ/6131818779101567147-7183.jpg.avif"
-     },
-     {
-      "title": "Vì sao Nike có thể là doanh nghiệp được lợi nhất từ thỏa thuận thương mại Mỹ - Việt Nam?",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWjVYVUNDTUlWNEtnNnppYS13ZTNQYVhWVGlZUmQ5dU5vcThZOEdHMjJuUVp4ZXZGUnNmSzZjOGM0YjFwUDRTMVEyenhrRG82V01RMGg5bGtNN0F6Wkt3QjV1dl9fbjVGS1IyWE9RQS1HMzFGUVVKNFBkaDJfOXdqSFA5M1NLNWM0bUR0YmtiWVpoY3psWFZ3bkN2bXhId195S1M0RVFGOWpMVkxrNzd6clFiWGxQamJld3JIMjlZc2ZaMWVWR1pEU1FyZlJRNzg?oc=5",
-      "source": "Thế giới tiếp thị",
-      "date": "2026-12-16 16:57",
-      "logo": "thegioitiepthi.danviet.vn"
-     },
-     {
-      "title": "Nhà đầu tư Mỹ dè dặt khi dự án khai khoáng ở Pakistan bị đình chỉ",
-      "summary": "Vụ tấn công đẫm máu tại mỏ Reko Diq khiến dự án khai khoáng chiến lược ở Pakistan phải đình chỉ hoạt động, đe dọa khoản đầu tư 1,25 tỷ USD của Mỹ trong nỗ lực giảm phụ thuộc vào nguồn cung khoáng sản Trung Quốc. Trung Quốc: Tiếp tục miễn một số biện pháp kiểm soát xuất khẩu đất…",
-      "url": "https://baotintuc.vn/nha-dau-tu-my-de-dat-khi-du-an-khai-khoang-o-pakistan-bi-dinh-chi-post1411516.html",
-      "source": "Báo Tin tức (TTXVN)",
-      "date": "2026-12-16 16:44",
-      "img": "https://media3.baotintuc.vn/images/g3ZeV-hAPwMOoZe7jBMa0DX9FhTMYNz4JSMrxV731ejWBRp3Q4VSZekDnstUFw6e/reko-diq.jpg.avif"
-     },
-     {
-      "title": "Go Global và dấu ấn doanh nghiệp Việt trên thị trường quốc tế",
-      "summary": "Doanh nghiệp trong nước đang mở rộng sản xuất, kinh doanh tại thị trường nước ngoài thông qua thành lập công ty, liên doanh và đầu tư trực tiếp. Chương trình Go Global cùng hệ thống thương vụ đang đồng hành, tiếp sức cho hành trình đó.",
-      "url": "https://congthuong.vn/go-global-va-dau-an-doanh-nghiep-viet-tren-thi-truong-quoc-te-485417.html",
-      "source": "Báo Công Thương",
-      "date": "2026-12-16 15:46",
-      "img": "https://cdn-i2.congthuong.vn/resize/gn/upload/2026/12/16/nha-may-vinfast-16-1-1-15082886.jpg"
-     },
-     {
-      "title": "Nhà hàng Việt Nam duy nhất vào top 100 'huyền thoại thế giới'",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSmNGdEhQS1E5bTNrbEZsVDF4VWpyamRlRndpMno0U0ZrbUh4ZlJqYlBtQ3YtMTYyTFl3WEJtXzhUNDNheE5Fb01reDJNNm8zcHpUUnB4NkRPLUJON0gtOTRJMzl3MUlNWEJEZW5rcVJocmROUUNiTjAwMy1peVBhZjNYdnphWnJoOEhOX20xckhFZXJhNm9CXw?oc=5",
-      "source": "Znews",
-      "date": "2026-12-16 14:52",
-      "logo": "znews.vn"
-     },
-     {
-      "title": "Hiệp định ART: Mở rộng “đường băng” cho thương mại Việt Nam – Hoa Kỳ",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNnFLSHhLMll0UkFQRHRJcE9FamJ2WkFKcU5CY09tSjFoMzVYWWdabU13RVRfYU8zaVNwZ3hlMTZaeVpfYVBWRjR3d3hjWWh0Y0tBTkVVN3dJMl9WOGEtQjdQcE5JM1hXWjVjaWF3cVdfRWEtLTkyUUNRUUhCbFNkZGVjUWpMQUcxQ1BUci05bXpCYThLbUtaSk1acFVCdw?oc=5",
-      "source": "Thông tấn xã Việt Nam (TTXVN)",
-      "date": "2026-12-16 14:42",
-      "logo": "happyvietnam.vnanet.vn"
      }
     ]
    }
@@ -5170,12 +5198,12 @@
     "name": "Nhân sự – bầu cử – bổ nhiệm",
     "items": [
      {
-      "title": "Bổ nhiệm Chánh Văn phòng Tòa án nhân dân tối cao",
-      "summary": "Sáng 16/12, tại Hà Nội, Tòa án nhân dân tối cao tổ chức Lễ công bố quyết định về công tác cán bộ đối với Văn phòng Tòa án nhân dân tối cao . Đồng chí Nguyễn Văn Quảng, Bí thư Trung ương Đảng, Chánh án Tòa án nhân dân tối cao dự và chỉ đạo buổi lễ. Tăng cường hợp tác giữa Tòa án…",
-      "url": "https://nhandan.vn/bo-nhiem-chanh-van-phong-toa-an-nhan-dan-toi-cao-post1010693.html",
-      "source": "Báo Nhân Dân",
-      "date": "2026-12-16 13:20",
-      "img": "https://cdn.nhandan.vn/images/Kon_EmJ8Mh-N-Rc4HFOhFIwYa_AvxM6cieuCqsaSKCTY--vAnOV9VNZoT__h3DP7YUGFrPxh0hl9PZiE-IG9iCmmV5vFDfynonjit3E72Hf9HaMf0GcqX93EM7rAWJMoj7wsRmZtGbCiWKwKyQMBXxGIizRtYNfaa-ZlgaeNB31c-s1e6JjRgQKQEJSNmEag/1797396901140-4463666862477640013-4463666862477640013-cf1795cfdc8cfc97c4a725b2eda138a6-186.jpg.avif"
+      "title": "Tiếp nhận, điều động, bổ nhiệm nhân sự ở Thanh tra Chính phủ, Tòa án nhân dân tối cao",
+      "summary": "Thanh tra Chính phủ và Tòa án nhân dân tối cao vừa triển khai các quyết định tiếp nhận, điều động, bổ nhiệm nhân sự. Thanh tra Chính phủ tiếp nhận 5 sĩ quan Công an biệt phái",
+      "url": "https://tienphong.vn/tiep-nhan-dieu-dong-bo-nhiem-nhan-su-o-thanh-tra-chinh-phu-toa-an-nhan-dan-toi-cao-post1903722.tpo",
+      "source": "Tiền Phong",
+      "date": "2026-12-17 06:01",
+      "img": "https://cdn.tienphong.vn/images/XYPHPamtHrVWsZhhSs1ah9uXp9UiL5ejJw9vf8Wrx-K1T2GKWpDn-jWBIer59IQc/ttcp-2231.jpg.avif"
      },
      {
       "title": "Đồng chí Võ Khắc Thái giữ chức Phó Chủ tịch Ủy ban MTTQ Việt Nam TPHCM",
@@ -5186,12 +5214,20 @@
       "img": "https://image.sggp.org.vn/w800/Uploaded/2026/glyxtysvtpe/2026_12_16/dvd-3994-2-956-216.jpg.webp"
      },
      {
-      "title": "Thay đổi quyền bổ nhiệm phó giám đốc đại học quốc gia",
-      "summary": "Các phó giám đốc của đại học quốc gia do Bộ trưởng Giáo dục và Đào tạo bổ nhiệm, thay vì là Thủ tướng như hiện nay.",
-      "url": "https://vnexpress.net/thay-doi-quyen-bo-nhiem-pho-giam-doc-dai-hoc-quoc-gia-5156664.html",
-      "source": "VnExpress",
-      "date": "2026-12-16 10:39",
-      "img": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/vnuhmc-1797390395-4637-1797390420.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=Bxv6752R0fE72g5vZV5z2A"
+      "title": "Đồng chí Mai Hoàng Khởi giữ chức Trưởng Ban Tuyên giáo Tỉnh ủy An Giang",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZGpEZ0FXelBweFJ3NHp5YzdtMUFUbDZLd1dObjMzYXUwY2lLUWNwWGN2ZzlxVFZ0MGlwY0VWVmZvRHQ2dHRmeTdIMzRZb3hQcUZKb1R6a0NEbnBadGZBU0p5TVV1ZXZpWEpkdzdsbG9MTkpyME5GcU1lWjU3UkFCUU9CWndReWE2cDE3bFVlVjNyejRVRURRRU9qemp5Zw?oc=5",
+      "source": "Cổng thông tin điện tử tỉnh An Giang",
+      "date": "2026-12-16 08:15",
+      "logo": "angiang.gov.vn"
+     },
+     {
+      "title": "Đồng chí Nguyễn Xuân Trường được chỉ định tham gia Ban Thường vụ Đảng ủy các cơ quan Đảng Trung ương nhiệm kỳ 2025-2030",
+      "summary": "Sáng 15/12/2026, tại Hà Nội, Hội nghị tổng kết năm 2026, triển khai nhiệm vụ năm 2027 của Đảng ủy các cơ quan Đảng Trung ương đã công bố các quyết định của Bộ Chính trị, Ban Bí thư về công tác cán bộ.",
+      "url": "https://dangcongsan.org.vn/bannoichinh/xay-dung-dang/dong-chi-nguyen-xuan-truong-duoc-chi-dinh-tham-gia-ban-thuong-vu-dang-uy-cac-co-quan-dang-trung-uong-nhiem-ky-2025-2030.html",
+      "source": "dangcongsan",
+      "date": "2026-12-16 07:53",
+      "logo": "dangcongsan.org.vn"
      },
      {
       "title": "Bộ Chính trị, Ban Bí thư chỉ định hai nhân sự",
@@ -5280,14 +5316,6 @@
       "source": "Báo Tuổi Trẻ",
       "date": "2026-12-04 15:00",
       "logo": "tuoitre.vn"
-     },
-     {
-      "title": "Ba nhóm sĩ quan công an nghỉ hưu trước tuổi được trợ cấp 5 tháng lương/năm",
-      "summary": "Chính phủ quy định ba nhóm sĩ quan, hạ sĩ quan công an khi nghỉ hưu trước hạn tuổi phục vụ cao nhất theo cấp bậc hàm được trợ cấp một lần bằng 5 tháng tiền lương cho mỗi năm nghỉ hưu trước tuổi, đồng thời không bị trừ tỷ lệ lương hưu.",
-      "url": "https://thanhnien.vn/ba-nhom-si-quan-cong-an-nghi-huu-truoc-tuoi-duoc-tro-cap-5-thang-luong-nam-185261130113545751.htm",
-      "source": "Thanh Niên",
-      "date": "2026-11-30 12:11",
-      "img": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/30/edit-tong-hop-luyen-a80-80-nam-quoc-khanh-viet-nam-05082025-81-1796013039387657255861-81-0-1681-2560-crop-17960130759461429435471.jpeg"
      }
     ]
    },
@@ -5295,6 +5323,14 @@
     "key": "ct_ky_luat",
     "name": "Kỷ luật – kiểm tra – vi phạm",
     "items": [
+     {
+      "title": "Truy tố cựu Chủ tịch Đồng Nai cùng 13 bị can khác",
+      "summary": "VTV.vn - Viện Kiểm sát nhân dân tối cao quyết định truy tố 14 bị can ra trước Tòa án nhân dân Thành phố Hồ Chí Minh để xét xử.",
+      "url": "https://vtv.vn/truy-to-cuu-chu-tich-dong-nai-cung-13-bi-can-khac-100261216222256511.htm",
+      "source": "VTV",
+      "date": "2026-12-17 05:55",
+      "img": "https://cdn-images.vtv.vn/zoom/600_315/66349b6076cb4dee98746cf1/2026/12/16/truy-to-cuu-chu-tich-dong-nai-39501328242251988368866-96912117723552159682862.jpg"
+     },
      {
       "title": "Truy tố ông Đinh Quốc Thái và các cựu Phó Chủ tịch Đồng Nai",
       "summary": "Ông Đinh Quốc Thái (nguyên Chủ tịch UBND tỉnh Đồng Nai) và các cựu Phó Chủ tịch vừa bị truy tố về tội Vi phạm quy định về quản lý, sử dụng tài sản Nhà nước gây thất thoát, lãng phí.",
@@ -5342,22 +5378,6 @@
       "source": "Sài Gòn Giải Phóng",
       "date": "2026-12-16 18:03",
       "img": "https://image.sggp.org.vn/w800/Uploaded/2026/crnwcqjwp/2026_12_16/ht-7667-9962.jpg.webp"
-     },
-     {
-      "title": "Từng bị lừa 171 tỷ đồng, nữ cựu Chủ tịch huyện bị truy tố trong vụ Free Land",
-      "summary": "Khi còn làm Chủ tịch UBND huyện Nhơn Trạch (Đồng Nai), bà Nguyễn Thị Giang Hương từng bị nhóm lừa đảo công nghệ cao chiếm đoạt hơn 171 tỷ đồng. Sau khi bị khởi tố trong vụ án xảy ra tại Công ty Free Land, bà Hương bị truy tố về tội \"Vi phạm quy định về quản lý, sử dụng tài sản…",
-      "url": "https://tienphong.vn/tung-bi-lua-171-ty-dong-nu-cuu-chu-tich-huyen-bi-truy-to-trong-vu-free-land-post1903601.tpo",
-      "source": "Tiền Phong",
-      "date": "2026-12-16 17:37",
-      "img": "https://cdn.tienphong.vn/images/C-D8wFs4rwq3lx10jnQoyWsiurTV9VJhYVGAuNa6JXJu14sp58GwL5z2oVXDOkQaJyiPlBQCf41v62mH3oS4Y5HDlaqpST5c2vNJytPUoV4/screen-shot-2026-12-16-at-145622.png.avif"
-     },
-     {
-      "title": "Truy tố cựu Chủ tịch Đồng Nai cùng 13 bị can khác",
-      "summary": "Viện Kiểm sát nhân dân tối cao đã hoàn tất cáo trạng truy tố 14 bị can trong vụ án \"Đưa hối lộ; Nhận hối lộ, Vi phạm quy định về quản lý, sử dụng tài sản Nhà nước gây thất thoát, lãng phí và Trốn thuế\" xảy ra tại Đồng Nai, Công ty Free Land và các đơn vị liên quan. Truy tố đối…",
-      "url": "https://baotintuc.vn/truy-to-cuu-chu-tich-dong-nai-cung-13-bi-can-khac-post1411511.html",
-      "source": "Báo Tin tức (TTXVN)",
-      "date": "2026-12-16 16:26",
-      "img": "https://media3.baotintuc.vn/images/MChNTqXfNBIedCERnaqtlhfpOPhGBTSjmjkA-WBRboXgUi8oAftehy4Xrs1jObqD1gUad0OFUmXpA57LVBcOng/congly.jpg.avif"
      },
      {
       "title": "Lâm Đồng: Khai trừ ra khỏi Đảng Phó Giám đốc Trung tâm phục vụ hành chính công xã Phan Rí Cửa",
@@ -5414,6 +5434,14 @@
       "source": "Vietnam+",
       "date": "2026-12-11 20:04",
       "img": "https://media.vietnamplus.vn/images/IQdJ9t68n_Fc4c6ldNrZ7Tiye-wqQBFHoLBz7uZjnXgzw6LTBrZ19xIcsTo2FGozzbV_65Aa6oaOVuikAjVqcw/ttxvn_dong-nai-7844.jpg.avif"
+     },
+     {
+      "title": "Các mối quan hệ biện chứng trong Quy định số 212-QĐ/TW, ngày 17/8/2026 của Bộ Chính trị về kỷ luật ...",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQmdkX2lFeDNGeUFOTXJ0dDFIc2drYWZaVDlOdVVWZF9HT0l3M1p4UHZqVkVPd0VNRW80WGE4cG1jWW1USzE1MTZNOTY0c3JFTFhmanRSQUhmMDByTWlrNElDY2YyVWtNQjVQQVBnY1pGZ1ZrNnFVWkZtZTU4RGhrdGFhZGtIcGFjRi1veWxISWl5azd4bmItcW85N0tpdTNHSXFGbkVqU25KTWVMa3REb01BMG9jT1NKU3d1STNXNEtYRVhJMWlCQ0dZYWEteGVUbDRDeGIybHdZR0x1TVlXRTljb3RlclpOOTRNOGJQVVhkTlVjbXg0dVNiM2d6dHNmNkhodVp3?oc=5",
+      "source": "dangcongsan.vn",
+      "date": "2026-12-11 09:26",
+      "logo": "dangcongsan.vn"
      }
     ]
    },
@@ -5421,6 +5449,14 @@
     "key": "ct_quoc_hoi",
     "name": "Quốc hội – Chính phủ – Đảng",
     "items": [
+     {
+      "title": "Thủ tướng giao ngành nông nghiệp tăng trưởng từ 4%, xuất khẩu 78-80 tỷ USD trong năm 2027",
+      "summary": "(Dân trí) - Thủ tướng Lê Minh Hưng đề nghị năm 2027 ngành nông nghiệp và môi trường phấn đấu tăng trưởng từ 4% trở lên; kim ngạch xuất khẩu nông, lâm, thủy sản đạt 78-80 tỷ USD.",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMkYyOXVzUVNRbmdWVWVUdVpqcEEzblhNRUdOOGN2QUFiOXBiRVhyeVBMMW9BU2JDeGQ4Uk1SUHgzNWgyeC1neW5ZOXhiQUxyNThXSDVSMkJsT0Y4alN6MTVidFpuWk5CdnJFWktEMENDaG1fZGstZGdCTHFucVR0V3AtWXRFMEhrb2xUZXA3c3Z1Znk3M19EeXNrUkVJbmJDTFNmU3RFYkRDWjB2MzVlZUIxaXBYWlIzOFdZU0UxZlh0QkFfcXo5ZmltWFVjM0k1Rk05bGlER1c?oc=5",
+      "source": "dangcongsan.vn",
+      "date": "2026-12-17 06:07",
+      "logo": "dangcongsan.vn"
+     },
      {
       "title": "Chủ tịch Quốc hội Trần Thanh Mẫn tiếp Đại sứ Pháp tại Việt Nam",
       "summary": "VTV.vn - Chiều 16/12, tại Nhà Quốc hội, Chủ tịch Quốc hội Trần Thanh Mẫn tiếp Đại sứ Pháp Didier Le Bret nhân dịp bắt đầu nhiệm kỳ công tác tại Việt Nam.",
@@ -5454,14 +5490,6 @@
       "logo": "vietnam.vn"
      },
      {
-      "title": "Thủ tướng Lê Minh Hưng dự Tổng kết ngành Nông nghiệp và Môi trường",
-      "summary": "Thủ tướng Lê Minh Hưng khẳng định, ngành Nông nghiệp và Môi trường không chỉ là trụ đỡ của nền kinh tế mà còn đóng vai trò quan trọng trong bảo đảm tăng trưởng nhanh và bền vững, ổn định xã hội. Thủ tướng Lê Minh Hưng: Ngành Nông nghiệp và Môi trường đóng vai trò quan trọng đối…",
-      "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-du-tong-ket-nganh-nong-nghiep-va-moi-truong-post1155042.vnp",
-      "source": "Vietnam+",
-      "date": "2026-12-16 21:40",
-      "img": "https://media.vietnamplus.vn/images/O5HOz7kQdXhh7X2Iy0psPjOOedIrDgHxz0r2G0Xe29HpSpZwi0htr7dunRWDkRIS/360.jpg.avif"
-     },
-     {
       "title": "Thủ tướng yêu cầu hoàn thành cơ sở dữ liệu quốc gia về đất đai trong năm 2027",
       "summary": "Thủ tướng Lê Minh Hưng chiều nay dự và chỉ đạo Hội nghị tổng kết công tác năm 2026, triển khai nhiệm vụ năm 2027 của Bộ Nông nghiệp và Môi trường.",
       "url": "https://vietnamnet.vn/thu-tuong-yeu-cau-hoan-thanh-co-so-du-lieu-quoc-gia-ve-dat-dai-trong-nam-2027-2585807.html",
@@ -5470,12 +5498,12 @@
       "img": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/16/thu-tuong-yeu-cau-hoan-thanh-co-so-du-lieu-quoc-gia-ve-dat-dai-trong-nam-2027-2934.webp?width=0&s=6IerittLRUCVOTtKzECQKg"
      },
      {
-      "title": "Thủ tướng giao ngành nông nghiệp năm 2027 xuất khẩu đạt 78-80 tỷ USD",
-      "summary": "(Dân trí) - Thủ tướng Lê Minh Hưng đề nghị năm 2027 ngành nông nghiệp và môi trường phấn đấu tăng trưởng từ 4% trở lên; kim ngạch xuất khẩu nông, lâm, thủy sản đạt 78-80 tỷ USD.",
-      "url": "https://dantri.com.vn/thoi-su/thu-tuong-giao-nganh-nong-nghiep-nam-2027-xuat-khau-dat-78-80-ty-usd-20261216201239920.htm",
-      "source": "Dân trí",
-      "date": "2026-12-16 20:24",
-      "img": "https://cdnphoto.dantri.com.vn/16hpKk7S99TBfppvbxjN1DeJzG0=/2026/12/16/thu-tuong-le-minh-hung-1797423733561.jpg"
+      "title": "Thủ tướng đặt mục tiêu xuất khẩu nông, lâm, thủy sản đạt 80 tỷ USD năm 2027",
+      "summary": "Thủ tướng Chính phủ Lê Minh Hưng giao ngành Nông nghiệp và Môi trường năm 2027 phấn đấu tăng trưởng 4%, xuất khẩu nông, lâm, thủy sản đạt 80 tỷ USD.",
+      "url": "https://congthuong.vn/thu-tuong-dat-muc-tieu-xuat-khau-nong-lam-thuy-san-dat-80-ty-usd-nam-2027-485449.html",
+      "source": "Báo Công Thương",
+      "date": "2026-12-16 19:43",
+      "img": "https://cdn-i2.congthuong.vn/resize/gn/upload/2026/12/16/thu-tuong-cp-17481754.jpg"
      },
      {
       "title": "Thượng tướng Nguyễn Doãn Anh, Phó Chủ tịch Quốc hội dâng hương tri ân Chủ tịch Hồ Chí Minh và các Anh hùng liệt sĩ tại Điện Biên",
@@ -5510,14 +5538,6 @@
       "img": "https://image.sggp.org.vn/w800/Uploaded/2026/chuwobj/2026_12_16/1k9uuf37k-4p28cc-864-8516.jpeg.webp"
      },
      {
-      "title": "Phó Thủ tướng Nguyễn Văn Thắng nhận thêm nhiệm vụ mới",
-      "summary": "Thủ tướng Chính phủ Lê Minh Hưng ký Quyết định số 2456/QĐ-TTg ngày 15/12/2026 về việc thành lập Hội đồng điều phối vùng Thủ đô. Phó Thủ tướng Chính phủ Nguyễn Văn Thắng làm Chủ tịch và Chủ tịch UBND thành phố Hà Nội làm Phó Chủ tịch Thường trực Hội đồng điều phối vùng. ‘Chốt’…",
-      "url": "https://tienphong.vn/pho-thu-tuong-nguyen-van-thang-nhan-them-nhiem-vu-moi-post1903664.tpo",
-      "source": "Tiền Phong",
-      "date": "2026-12-16 18:10",
-      "img": "https://cdn.tienphong.vn/images/nZ3o7Y15rMpR1n6z3GhJVTPB_7akVYdoeGAL18_M3-HkhrGhTYVNPa7Ecpxp_MljIL5ybjzNxVucNwgE73I8snL15Cm1mjHF2zC6bw0x5zCXZ4HmJKsfA4iI7KdzpHU2cu6RcF3OglrbWxM90tWBP7PHf4s4t0eK3bZKVuzulKjSQTEw09bB6HAQji72HQ6O/202611181759276958-1794999713010-260319990806707077-g3587189976484290001-d5132661df5af2b581159408ad7a1dd1-6729.jpg.avif"
-     },
-     {
       "title": "Phó Chủ tịch Thường trực Quốc hội Đỗ Văn Chiến: Mọi đầu việc phải được theo dõi đến sản phẩm cuối cùng",
       "summary": "Chiều 16-12, tại Nhà Quốc hội, Văn phòng Quốc hội tổ chức Hội nghị tổng kết công tác Đảng và công tác chuyên môn năm 2026, triển khai nhiệm vụ năm 2027. Chủ tịch Quốc hội Trần Thanh Mẫn và Phó Chủ tịch Thường trực Quốc hội Đỗ Văn Chiến dự hội nghị. Cơ cấu tổ chức của Văn phòng…",
       "url": "https://www.sggp.org.vn/pho-chu-tich-thuong-truc-quoc-hoi-do-van-chien-moi-dau-viec-phai-duoc-theo-doi-den-san-pham-cuoi-cung-post887101.html",
@@ -5540,17 +5560,27 @@
       "source": "dangcongsan.vn",
       "date": "2026-12-16 15:31",
       "logo": "dangcongsan.vn"
+     },
+     {
+      "title": "Phó Thủ tướng Phạm Thị Thanh Trà: Chính sách ưu đãi người có công phải đồng bộ, công bằng",
+      "summary": "Sáng 16/12, Bí thư Trung ương Đảng, Phó Thủ tướng Chính phủ Phạm Thị Thanh Trà họp với các bộ, ngành về hoàn thiện chính sách ưu đãi người có công, hướng tới kỷ niệm 80 năm Ngày Thương binh - Liệt sĩ (27/7/1947 – 27/7/2027). Gắn hoạt động tri ân người có công với giáo dục truyền…",
+      "url": "https://baotintuc.vn/pho-thu-tuong-pham-thi-thanh-tra-chinh-sach-uu-dai-nguoi-co-cong-phai-dong-bo-cong-bang-post1411478.html",
+      "source": "Báo Tin tức (TTXVN)",
+      "date": "2026-12-16 15:26",
+      "img": "https://media3.baotintuc.vn/images/vjKLemGTQ4O9j8oRJqNpos3hxHJxKoKFv7xsJPbAsfLL1ciCMKHXKl3oL6OD2fdfeZPTeZLaOsWMNbtoRQzHZQkh4kuHht6ViJcO_ZP23BTeH4kK8jrumcnoWENqOPQJ4Xun8aqgX_YqF0CnVzPb3PN6QjdR0kd8kJYWfmul07RuYBnAyrXv6rNddkY6_9OIGjaaIYSHmdN0mFZXkJWUDj2Uh7T3C0ap7m-cpYscC5Q/potal-pho-thu-tuong-pham-thj-thanh-tra-hop-ra-soat-hoan-thien-dong-bo-cac-chinh-sach-uu-dai-doi-voi-nguoi-co-cong-voi-cach-mang-stand.jpg.avif"
      }
     ]
    }
   ],
-  "failed": {},
-  "n_failed": 0
+  "failed": {
+   "https://plo.vn/rss": "ParseError: not well-formed (invalid token): line 1, column 1"
+  },
+  "n_failed": 1
  },
  "weather": {
   "latitude": 12.196836,
   "longitude": 109.19892,
-  "generationtime_ms": 0.9230375289916992,
+  "generationtime_ms": 0.6872415542602539,
   "utc_offset_seconds": 25200,
   "timezone": "Asia/Ho_Chi_Minh",
   "timezone_abbreviation": "GMT+7",
@@ -5565,13 +5595,13 @@
    "wind_speed_10m": "km/h"
   },
   "current": {
-   "time": "2026-12-17T06:00",
+   "time": "2026-12-17T07:45",
    "interval": 900,
-   "temperature_2m": 24.1,
-   "relative_humidity_2m": 95,
-   "apparent_temperature": 28.8,
+   "temperature_2m": 26.0,
+   "relative_humidity_2m": 86,
+   "apparent_temperature": 30.7,
    "weather_code": 2,
-   "wind_speed_10m": 6.5
+   "wind_speed_10m": 7.4
   },
   "daily_units": {
    "time": "iso8601",
@@ -5636,12 +5666,12 @@
    "precipitation_probability_max": [
     100,
     100,
-    98,
-    96,
-    66,
-    42,
-    90,
-    95
+    100,
+    99,
+    73,
+    57,
+    73,
+    82
    ],
    "wind_speed_10m_max": [
     15.2,
