@@ -1,6 +1,6 @@
 name: Lay du lieu chi tiet xe
 # Lấy giá niêm yết, thông số, hình ảnh từng dòng xe từ trang chính hãng, tự tính giá lăn bánh.
-# Chạy tay (Actions > Lay du lieu chi tiet xe > Run workflow) hoặc tự chạy mỗi thứ Hai.
+# Chạy tay (Actions > Lay du lieu chi tiet xe > Run workflow) hoặc tự chạy 3 lần mỗi tuần (thứ Hai, Tư, Sáu).
 # Kết quả: data/xe_chi_tiet.json, data/xe_bao_cao.json, data/xe_anh/. Xem báo cáo để biết xe nào thiếu gì.
 on:
   workflow_dispatch:
@@ -14,7 +14,7 @@ on:
         required: false
         default: ""
   schedule:
-    - cron: "0 20 * * 0"   # 20:00 UTC Chủ nhật = 03:00 sáng thứ Hai giờ Việt Nam
+    - cron: "0 20 * * 0,2,4"   # 3 lần/tuần: 03:00 sáng thứ Hai, thứ Tư, thứ Sáu giờ Việt Nam
 permissions:
   contents: write
 concurrency:
