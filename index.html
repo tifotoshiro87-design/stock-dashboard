@@ -757,7 +757,7 @@ function renderCN(){
   $("#m3").innerHTML=lxShell(3,h)}
 
 // ===== Tab chính 5: Tin quốc tế =====
-const QT_ORDER=[["kinh_te_tg","Kinh tế – thương mại – lãi suất"],["chinh_tri","Chính trị – địa chính trị – quan hệ quốc tế"],["nang_luong_vang","Tài chính – năng lượng – vàng – hàng hóa"],["tac_dong_vn","Tác động tới Việt Nam"],["ct_vn","Chính trị Việt Nam"],["fidt","FIDT"],["dinh_cu","Định cư"]];
+const QT_ORDER=[["kinh_te_tg","Kinh tế – thương mại – lãi suất"],["chinh_tri","Chính trị – địa chính trị – quan hệ quốc tế"],["nang_luong_vang","Tài chính – năng lượng – vàng – hàng hóa"],["tac_dong_vn","Tác động tới Việt Nam"],["ct_vn","Chính trị Việt Nam"],["fidt","FIDT"],["nguoi_quan_sat","Người Quan Sát"],["dinh_cu","Định cư"]];
 // Mục "FIDT": 15 đầu mục của portal.fidt.vn (id lấy từ bản embed chính thức tintuc.fidt.vn/pages/embed); id rỗng = Tất cả
 const FIDT_SUB=[["","Tất cả"],["15","Bản tin tuần"],["13","Dự án BĐS"],["10","Thị trường BĐS"],["4","Báo cáo thị trường chứng khoán"],["1","Báo cáo chiến lược tháng"],["3","Báo cáo ngành & cổ phiếu"],["7","Flash Notes"],["2","Báo cáo chuyên đề"],["8","Workshop"],["16","Báo cáo Stock Portfolio - Danh mục đầu tư"],["17","Báo cáo Chu Kỳ Kinh Tế"],["18","Báo cáo tháng Bất động sản"],["19","Báo cáo Chứng Chỉ Quỹ"],["20","Báo cáo chiến lược FIDT"]];
 function fidtBox(id){const q=id?"?categoryId="+id:"",tt=(FIDT_SUB.find(d=>d[0]==id)||[])[1]||"Tất cả";

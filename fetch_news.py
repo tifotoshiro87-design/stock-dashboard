@@ -251,7 +251,9 @@ TAB["quoc_te"] = {
          "tim": ["thế giới tác động đến Việt Nam xuất khẩu", "thuế quan Mỹ hàng Việt Nam"],
          "tu_khoa": r"việt nam|doanh nghiệp việt|xuất khẩu|nhập khẩu|\bfdi\b|chuỗi cung ứng|tỷ giá|cptpp|rcep|evfta|hiệp định thương mại",
          "loai_tru": r""},
-        {"key": "dinh_cu", "ten": "Định cư",
+        {"key": "nguoi_quan_sat", "ten": "Người Quan Sát", "tim": [], "nguon_rieng": ["nguoiquansat.vn"],
+         "tu_khoa": r"zzz_khong_khop_zzz", "loai_tru": r""},
+        {"key": "dinh_cu", "ten": "Định cư", "nguon_rieng": ["dinhcucacnuoc.com"],
          "tim": ["định cư nước ngoài visa thẻ xanh", "di trú chương trình đầu tư lấy quốc tịch"],
          "tu_khoa": r"định cư|di trú|nhập cư|visa|thị thực|thẻ xanh|green card|\beb-?5\b|\bcbi\b|golden visa|quốc tịch|hộ chiếu|lao động nước ngoài",
          "loai_tru": r""},
@@ -987,7 +989,9 @@ def xu_ly_tab(ma_tab, cau_hinh, da_co_toan_cuc, kenh_tab):
             bi_loai[t["mien"] or t.get("source") or "?"] += 1
             continue
         la_dia_phuong = any(_khop_mien(t["mien"], d) for d in BAO_DIA_PHUONG)   # báo Khánh Hòa: mặc định là tin địa phương
-        if cau_hinh["bat_buoc"] and not la_dia_phuong \
+        la_rieng = any(_khop_mien(t["mien"], d) for m in cau_hinh["muc"] for d in m.get("nguon_rieng", []))
+        t["rieng"] = la_rieng   # báo có mục riêng: lấy hết bài của báo, không lọc theo chủ đề
+        if cau_hinh["bat_buoc"] and not la_dia_phuong and not la_rieng \
                 and not re.search(cau_hinh["bat_buoc"], t["title"] + " " + t["summary"], re.I):
             continue
         t["tu"] = tu_cua(t["title"])
@@ -1000,7 +1004,7 @@ def xu_ly_tab(ma_tab, cau_hinh, da_co_toan_cuc, kenh_tab):
     giu = []
     for t in loc:
         trung, muc_giong = None, 0
-        for g in giu + da_co_toan_cuc:
+        for g in (giu if t.get("rieng") else giu + da_co_toan_cuc):
             muc_giong = 1.0 if t["url"] == g["url"] else giong_nhau(t["tu"], g["tu"])
             if muc_giong >= NGUONG_TRUNG:
                 trung = g
@@ -1023,6 +1027,11 @@ def xu_ly_tab(ma_tab, cau_hinh, da_co_toan_cuc, kenh_tab):
                 tot, diem_tot = m["key"], d
         if tot:
             ket_qua[tot].append(t)
+    for m in cau_hinh["muc"]:
+        for t in giu:
+            if any(_khop_mien(t["mien"], d) for d in m.get("nguon_rieng", [])) \
+                    and not any(t is x for x in ket_qua[m["key"]]):
+                ket_qua[m["key"]].append(t)
 
     for k in ket_qua:
         ket_qua[k].sort(key=lambda t: t["dt"], reverse=True)
