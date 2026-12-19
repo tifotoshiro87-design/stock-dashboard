@@ -301,6 +301,10 @@ body.lux .sc small{color:var(--lx-mu)}
 @media(hover:hover){.lx-card:hover{transform:translateY(-3px);border-color:var(--lx-gold);box-shadow:0 12px 28px rgba(212,168,75,.22)}}
 .lx-card a:focus-visible,.lx-more:focus-visible,.lx-f button:focus-visible{outline:2px solid var(--lx-gold2);outline-offset:2px;border-radius:6px}
 @media(pointer:coarse){.lx-more,.lx-f a,.lx-f button{min-height:44px;display:inline-flex;align-items:center}.lx-more{display:flex;justify-content:center}}
+
+/* News trên điện thoại: đầu mục xếp 3 cột, xuống hàng, không phải kéo ngang; khung đầu mục luôn cố định (lx-stick) */
+@media(max-width:700px){.lx-pills.qt3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;overflow:visible;padding-bottom:0;margin-bottom:6px}
+.lx-pills.qt3 .lx-pill{white-space:normal;text-align:center;line-height:1.2;padding:5px 3px;min-height:34px;display:flex;align-items:center;justify-content:center}}
 </style></head><body>
 <div id="top">
  <h1>NEWDAY</h1>
@@ -771,51 +775,61 @@ const W=s=>new RegExp("(?:^|[^\\p{L}\\p{N}])(?:"+s+")(?![\\p{L}\\p{N}])","giu");
 const R={
 xe:W("ô tô|ôtô|xe hơi|xe điện|xe máy điện|vinfast|toyota|honda|hyundai|kia|mitsubishi|suzuki|mazda|ford|mercedes|mercedes-benz|bmw|audi|lexus|volkswagen|porsche|ferrari|lamborghini|bentley|rolls-royce|tesla|subaru|nissan|peugeot|isuzu|giá lăn bánh|xe suv|sedan|bán tải|vios|camry|civic|xpander|fortuner|ranger|santa fe|tucson|seltos|corolla|innova|hilux|grand i10|carnival|xe tải|xe số tự động"),
 xeTQ:W("byd|chery|geely|great wall|gwm|haval|wuling|omoda|jaecoo|changan|baic|gac|xpeng|nio|zeekr|lynk|hongqi|dongfeng|jetour|foton|jac|aion|leapmotor|mg|xe trung quốc|xe điện trung quốc"),
-bds:W("bất động sản|nhà đất|địa ốc|căn hộ|chung cư|đất nền|khu đô thị|nhà ở xã hội|nhà ở thương mại|giá nhà|thị trường nhà ở|sổ đỏ|sổ hồng|luật đất đai|bảng giá đất|đấu giá đất|đất đai|shophouse|biệt thự|nhà phố|condotel|quỹ đất|giải phóng mặt bằng|chủ đầu tư|dự án nhà ở|cho thuê văn phòng"),
+bds:W("mua nhà|người mua nhà|bán nhà|thuê nhà|thị trường địa ốc|bất động sản|nhà đất|địa ốc|căn hộ|chung cư|đất nền|khu đô thị|nhà ở xã hội|nhà ở thương mại|giá nhà|thị trường nhà ở|sổ đỏ|sổ hồng|luật đất đai|bảng giá đất|đấu giá đất|đất đai|shophouse|biệt thự|nhà phố|condotel|quỹ đất|giải phóng mặt bằng|chủ đầu tư|dự án nhà ở|cho thuê văn phòng"),
 vn:W("việt nam|hà nội|hồ chí minh|tp\\.? ?hcm|sài gòn|đà nẵng|hải phòng|cần thơ|khánh hòa|nha trang|vn-?index|hose|hnx|nhnn|ngân hàng nhà nước|bộ tài chính|bộ công thương|thủ tướng chính phủ|quốc hội|nghị quyết|nghị định|thông tư|vnd|tỉnh|ubnd|tổng bí thư|chủ tịch nước|bộ chính trị|trong nước|doanh nghiệp việt|tphcm|đồng nai|bình dương|bắc ninh|quảng ninh|lâm đồng|gia lai|lạng sơn|mwg|điện máy xanh|vingroup|vinhomes|vinfast|hòa phát|masan|fpt|viettel|petrovietnam|vietcombank|bidv|techcombank|vietinbank|agribank|sacombank|vpbank|mb bank|novaland|đồng việt"),
-fo:W("mỹ|hoa kỳ|trung quốc|nhật bản|hàn quốc|châu âu|liên minh châu âu|eu|nga|ukraine|ấn độ|nước anh|vương quốc anh|đức|nước pháp|israel|iran|gaza|palestine|syria|trump|biden|putin|tập cận bình|fed|ecb|boj|brics|wto|opec|g7|g20|imf|ngân hàng thế giới|liên hợp quốc|nato|đài loan|singapore|thái lan|indonesia|malaysia|philippines|australia|úc|canada|brazil|argentina|venezuela|thổ nhĩ kỳ|saudi|dubai|london|washington|wall street|nasdaq|dow jones|phố wall|bắc kinh|moscow|tokyo|seoul|thế giới|toàn cầu|quốc tế|cuba|campuchia|lào|myanmar|australia|new zealand"),
-pol:W("quốc hội|chính phủ|thủ tướng|chủ tịch nước|tổng bí thư|bộ chính trị|ban bí thư|ban chấp hành|đại hội|bầu cử|bổ nhiệm|miễn nhiệm|kỷ luật|bộ trưởng|đảng|đại biểu|tổng thống|ngoại giao|ngoại trưởng|thượng viện|hạ viện|nghị viện|trừng phạt|chiến tranh|xung đột|đàm phán|hòa bình|thượng đỉnh|nhà trắng|kremlin|lãnh đạo|chính trị|địa chính trị|quân sự|vũ khí|tên lửa|quân đội|liên hợp quốc|nato|hiệp ước|ngừng bắn|phó thủ tướng|phó chủ tịch|chánh văn phòng|thứ trưởng|bí thư"),
-eco:W("kinh tế|gdp|lạm phát|cpi|lãi suất|tỷ giá|ngân hàng|chứng khoán|cổ phiếu|thương mại|xuất khẩu|nhập khẩu|thuế|thuế quan|vàng|dầu|xăng|năng lượng|doanh nghiệp|thị trường|đầu tư|trái phiếu|tăng trưởng|ngân sách|usd|tín dụng|sản xuất|tiêu dùng|việc làm|thất nghiệp|doanh thu|lợi nhuận|tập đoàn|fdi|cổ tức|vốn|ipo|bitcoin|hàng hóa|giá cả"),
+fo:W("boe|snb|châu á|asean|thái bình dương|anh quốc|mỹ|hoa kỳ|trung quốc|nhật bản|hàn quốc|châu âu|liên minh châu âu|eu|nga|ukraine|ấn độ|nước anh|vương quốc anh|đức|nước pháp|israel|iran|gaza|palestine|syria|trump|biden|putin|tập cận bình|fed|ecb|boj|brics|wto|opec|g7|g20|imf|ngân hàng thế giới|liên hợp quốc|nato|đài loan|singapore|thái lan|indonesia|malaysia|philippines|australia|úc|canada|brazil|argentina|venezuela|thổ nhĩ kỳ|saudi|dubai|london|washington|wall street|nasdaq|dow jones|phố wall|bắc kinh|moscow|tokyo|seoul|thế giới|toàn cầu|quốc tế|cuba|campuchia|lào|myanmar|australia|new zealand"),
+pol:W("pháo binh|binh sĩ|tấn công|không kích|giao tranh|tiền tuyến|căng thẳng|biên giới|triều tiên|phòng thủ|lầu năm góc|ngũ giác đài|phó tổng thống|chủ tịch hạ viện|thượng nghị sĩ|chính quyền|quốc hội|chính phủ|thủ tướng|chủ tịch nước|tổng bí thư|bộ chính trị|ban bí thư|ban chấp hành|đại hội|bầu cử|bổ nhiệm|miễn nhiệm|kỷ luật|bộ trưởng|đảng|đại biểu|tổng thống|ngoại giao|ngoại trưởng|thượng viện|hạ viện|nghị viện|trừng phạt|chiến tranh|xung đột|đàm phán|hòa bình|thượng đỉnh|nhà trắng|kremlin|lãnh đạo|chính trị|địa chính trị|quân sự|vũ khí|tên lửa|quân đội|liên hợp quốc|nato|hiệp ước|ngừng bắn|phó thủ tướng|phó chủ tịch|chánh văn phòng|thứ trưởng|bí thư"),
+eco:W("ecb|ngân hàng trung ương|đồng euro|euro|nhân dân tệ|yen|kinh tế|gdp|lạm phát|cpi|lãi suất|tỷ giá|ngân hàng|chứng khoán|cổ phiếu|thương mại|xuất khẩu|nhập khẩu|thuế|thuế quan|vàng|dầu|xăng|năng lượng|doanh nghiệp|thị trường|đầu tư|trái phiếu|tăng trưởng|ngân sách|usd|tín dụng|sản xuất|tiêu dùng|việc làm|thất nghiệp|doanh thu|lợi nhuận|tập đoàn|fdi|cổ tức|vốn|ipo|bitcoin|hàng hóa|giá cả"),
 moto:W("xe máy|mô tô|moto|xe ga|xe số|scooter|honda dream|winner|sh mode|air blade|cb\\d{3}\\w*|transalp|rebel|vespa|piaggio|ducati|kawasaki|yamaha|harley|triumph|ktm|royal enfield|cbr\\d*|gold wing|africa twin|exciter|vario"),
 strongPol:W("đảng|quốc hội|thủ tướng|chính phủ|bộ trưởng|bí thư|chủ tịch nước|tỉnh ủy|bộ chính trị|tổng bí thư|tổng thống|ngoại giao"),
-bo:W("showbiz|ca sĩ|nhạc sĩ|diễn viên|hoa hậu|á hậu|á quân|người mẫu|ly hôn|ngoại tình|đám cưới|nghệ sĩ|cười xuyên việt|qua đời|bóng đá|ma túy|giết người|tai nạn giao thông|cung hoàng đạo|thời trang|làm đẹp")};
+bo:W("tai nạn|bị tông|đấu đầu|vượt ẩu|va chạm|cướp|trộm|đột nhập|thiết giáp|uav|bỏ việc|showbiz|ca sĩ|nhạc sĩ|diễn viên|hoa hậu|á hậu|á quân|người mẫu|ly hôn|ngoại tình|đám cưới|nghệ sĩ|cười xuyên việt|qua đời|bóng đá|ma túy|giết người|tai nạn giao thông|cung hoàng đạo|thời trang|làm đẹp")};
+const RX={vnT:W("việt nam|việt - \\p{L}+|\\p{L}+ - việt|việt-\\p{L}+|hà nội|tphcm|tp\\.? ?hồ chí minh|nha trang|khánh hòa"),
+ dc:W("visa|thị thực|di trú|nhập cư|định cư|quốc tịch|thẻ xanh|hộ chiếu|lao động nước ngoài|cbi|eb-5"),
+ hs:/^Công ty (cổ phần|TNHH).*\((HOSE|HNX|UPCOM)\)\s*$/,ldq:/^(Anh|Pháp|Đức|Nga|Mỹ|Úc|Nhật Bản|Nhật|Hàn Quốc|Trung Quốc|EU|Ấn Độ|Ukraine|Israel|Iran|Thái Lan)(?=[\s,:])/};
 function cnt(re,s){re.lastIndex=0;let n=0;while(re.exec(s))n++;return n}
 function sc(re,it){return cnt(re,it.title||"")*2+cnt(re,it.summary||"")}
 function phanLoai(it){
  const x=(it.title||"")+" "+(it.summary||"");
  if(cnt(R.bo,x))return null;
+ if(RX.hs.test((it.title||"").trim()))return null;
  const h=it._h||"",tin=cnt(R.xe,it.title||"")>0||sc(R.xe,it)>=2;
  if(tin){ if(cnt(R.moto,x)&&!cnt(W("ô tô|ôtô|xe hơi|suv|sedan|bán tải"),x))return null; if(cnt(R.xeTQ,x)||cnt(/(?:^|\s)trung quốc/giu,it.title||""))return null; return "xe"}
  let v=sc(R.vn,it),f=sc(R.fo,it);
- if(/^(chung_khoan|nha_trang|chinh_tri_vn)/.test(h))v+=2;
+ if(/^chinh_tri_vn/.test(h))return "ct_vn";
+ if(/^(chung_khoan|nha_trang)/.test(h))v+=1;
+ if(/dinh_cu$/.test(h))f+=2;
  if(/^(kinh_te_tg|chinh_tri|nang_luong_vang)$/.test(h.split("/")[1]||""))f+=1;
- const trongNuoc=v>=f;
+ const vt=cnt(RX.vnT,it.title||"")>0;
+ const trongNuoc=RX.ldq.test((it.title||"").trim())?false:(vt?true:v>=f);
  if(sc(R.bds,it)>=2) return trongNuoc?"bds":"kt_qt";
  let p=sc(R.pol,it),e=sc(R.eco,it);
- if(/chinh_tri/.test(h))p+=2;
+ if(/quoc_te\/chinh_tri$/.test(h))p+=1;
+ if(/dinh_cu$/.test(h))p+=sc(RX.dc,it);
  if(p==0&&e==0)return null;
  if(/^chung_khoan/.test(h)&&!cnt(R.strongPol,x))p=0;
- if(p==0&&e==0)return null;
+ if(Math.max(p,e)<2)return null;
  const ct=p>e;
  return ct?(trongNuoc?"ct_vn":"ct_qt"):(trongNuoc?"kt_vn":"kt_qt")}
 
 
-const QT_MENU=[["bds","Bất động sản (trong nước)"],["kt_vn","Kinh tế trong nước"],["kt_qt","Kinh tế quốc tế"],["ct_vn","Chính trị trong nước"],["ct_qt","Chính trị quốc tế"],["xe","Xe ô tô"],["dinh_cu","Định cư"],["fidt","FIDT"]];
+const QT_MENU=[["bds","Bất động sản (trong nước)"],["kt_vn","Kinh tế trong nước"],["kt_qt","Kinh tế quốc tế"],["ct_vn","Chính trị trong nước"],["ct_qt","Chính trị quốc tế"],["xe","Xe ô tô"],["fidt","FIDT"]];
 function qtPhan(){const kq={bds:[],kt_vn:[],kt_qt:[],ct_vn:[],ct_qt:[],xe:[]},da=new Set();
  for(const tab of Object.keys(T||{})){const v=T[tab];if(!v||!Array.isArray(v.sections))continue;
   for(const s of v.sections)for(const it of (s.items||[])){if(!it.url||da.has(it.url))continue;
    const c=phanLoai({...it,_h:tab+"/"+s.key});
    if(!c||(tab=="nha_trang"&&c!="bds"&&c!="kt_vn")||(tab=="cong_nghe"&&c!="xe"))continue;
    da.add(it.url);kq[c].push(it)}}
- for(const c in kq)kq[c]=kq[c].sort((a,b)=>String(b.date||"").localeCompare(String(a.date||""))).slice(0,45);
+ for(const c in kq){let g=0;kq[c]=kq[c].sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")))
+  .filter(i=>!/giá (vàng|bạc)|vàng (thế giới|hôm nay)/i.test(i.title||"")||++g<=3).slice(0,45)}   // bản tin giá vàng lặp hằng ngày: chỉ giữ 3 bài mới nhất
  return kq}
 function renderQT(){
- const P=qtPhan(),its=k=>k=="dinh_cu"?((secs("quoc_te").find(s=>s.key=="dinh_cu")||{}).items||[]):(P[k]||[]);
+ const P=qtPhan(),its=k=>P[k]||[];
  const ds=QT_MENU.map(([k,t])=>[k,t,k=="fidt"?0:its(k).length]),k=chon("qt",ds),tt=ds.find(d=>d[0]==k)[1];
+ const pills=lxPills("qt",ds,k).replace('class="lx-pills"','class="lx-pills qt3"');
  if(k=="fidt"){const kf=chon("fidt",FIDT_SUB.map(([a,b])=>[a,b,0]));
-  $("#m5").innerHTML=lxShell(5,lxStick(lxPills("qt",ds,k)+lxPills("fidt",FIDT_SUB,kf)+lxHead("FIDT – "+FIDT_SUB.find(d=>d[0]==kf)[1]))+fidtBox(kf));return}
+  $("#m5").innerHTML=lxShell(5,lxStick(pills+lxPills("fidt",FIDT_SUB,kf)+lxHead("FIDT – "+FIDT_SUB.find(d=>d[0]==kf)[1]))+fidtBox(kf));return}
  const items=its(k);
- $("#m5").innerHTML=lxShell(5,ghiChu(T)+lxStick(lxPills("qt",ds,k)+lxHead(tt,items.length))+lxList("qt-"+k,items))}
+ $("#m5").innerHTML=lxShell(5,ghiChu(T)+lxStick(pills+lxHead(tt,items.length))+lxList("qt-"+k,items))}
 
 // ===== Tab 3 (trong Chứng khoán): Tin tức theo 5 nhóm ngành =====
 const CK_ORDER=[["xay_dung","Xây dựng – Đầu tư công"],["ngan_hang","Ngân hàng"],["cntt","Công nghệ thông tin"],["thep","Thép"],["vang_bac","Vàng bạc trang sức"]];
