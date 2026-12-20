@@ -1,0 +1,34 @@
+name: Do trang xe
+# Chỉ dò và ghi lại cấu trúc các trang hãng/bảng giá vào data/debug_xe.json. KHÔNG sửa dữ liệu xe.
+# Chạy tay: Actions > Do trang xe > Run workflow. Xong tải zip repo gửi cho Claude.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: xe-chi-tiet
+  cancel-in-progress: false
+jobs:
+  do-trang:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Cai thu vien
+        run: |
+          pip install -r requirements-xe.txt
+          python -m playwright install --with-deps chromium
+      - name: Do trang
+        run: python probe_xe.py
+      - name: Luu ket qua
+        run: |
+          git config user.name "xe-bot"
+          git config user.email "xe-bot@users.noreply.github.com"
+          git add data/debug_xe.json
+          if git diff --cached --quiet; then echo "Khong co thay doi"; exit 0; fi
+          git commit -m "Do trang xe $(date -u +%F)"
+          git pull --rebase origin "${GITHUB_REF_NAME}" || true
+          git push
