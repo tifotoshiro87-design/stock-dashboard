@@ -44,11 +44,14 @@ jobs:
           if [ -n "$HANG" ]; then args+=(--hang "$HANG"); fi
           if [ -n "$DONG" ]; then args+=(--dong "$DONG"); fi
           python fetch_xe.py "${args[@]}"
+      - name: Bo sung gia va anh tu nhieu trang (dong xe con thieu)
+        continue-on-error: true
+        run: python xe_da_nguon.py
       - name: Luu ket qua
         run: |
           git config user.name "xe-bot"
           git config user.email "xe-bot@users.noreply.github.com"
-          git add data/xe_chi_tiet.json data/xe_bao_cao.json data/xe_anh 2>/dev/null || true
+          git add data/xe_chi_tiet.json data/xe_bao_cao.json data/xe_anh data/xe_da_nguon_bao_cao.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "Khong co thay doi"; exit 0; fi
           git commit -m "Cap nhat du lieu chi tiet xe $(date -u +%F)"
           git pull --rebase origin "${GITHUB_REF_NAME}" || true
