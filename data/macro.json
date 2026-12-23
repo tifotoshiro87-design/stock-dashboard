@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-23 00:03",
+  "fetched_at": "2026-12-23 15:24",
   "failed": {}
  },
  "criteria": {
@@ -30,15 +30,15 @@
    "reason": "Tỷ giá ổn định quanh 25.975 VND/USD; chỉ số giá USD trong nước tháng 9 giảm 0,69% so với tháng trước (Cục Thống kê), chưa có áp lực mất giá đáng kể.",
    "url": "https://doanhnhan.baophapluat.vn/cpi-thang-9-tang-cao-do-gia-xang-dau-va-hoc-phi-tang.html",
    "previous": {
-    "value": 26045.0,
+    "value": 26120.0,
     "unit": "VND/USD",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "source": "Yahoo Finance (USDVND=X)"
    },
    "current": {
     "value": 26100.0,
     "unit": "VND/USD",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "source": "Yahoo Finance (USDVND=X)"
    }
   },
@@ -149,9 +149,9 @@
     "source": "Yahoo Finance (DX-Y.NYB)"
    },
    "current": {
-    "value": 106.14,
+    "value": 106.35,
     "unit": "điểm",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "source": "Yahoo Finance (DX-Y.NYB)"
    }
   },
@@ -162,15 +162,15 @@
    "reason": "Brent quanh 100–104 USD/thùng: đàm phán Mỹ–Iran đình trệ, Trung Quốc tạm dừng xuất khẩu sản phẩm dầu, căng thẳng Saudi Arabia–Houthi; IEA và EU xả kho dự trữ (ưu tiên diesel) chỉ hạn chế được đà tăng.",
    "url": "https://www.vietnamplus.vn/gia-dau-the-gioi-di-xuong-khi-iea-day-nhanh-xa-kho-du-tru-post1140667.vnp",
    "previous": {
-    "value": 90.61,
+    "value": 93.9,
     "unit": "USD/thùng (Brent)",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "source": "Yahoo Finance (BZ=F)"
    },
    "current": {
-    "value": 90.95,
+    "value": 89.58,
     "unit": "USD/thùng (Brent)",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "source": "Yahoo Finance (BZ=F)"
    }
   },
@@ -181,15 +181,15 @@
    "reason": "S&P 500 và Nasdaq lập đỉnh kỷ lục ngày 6/10 (S&P 7.818,93) nhưng giảm 0,22% phiên 7/10 xuống 7.801,77 khi lợi suất 10 năm vọt lên 5,365% và Fed phát tín hiệu còn tăng lãi suất — tín hiệu lẫn lộn nên chấm trung tính.",
    "url": "https://dttc.sggp.org.vn/pho-wall-lai-mat-diem-vi-trai-phieu-post138192.html",
    "previous": {
-    "value": 7349.16,
+    "value": 7301.33,
     "unit": "điểm (S&P 500)",
-    "date": "2026-12-21",
+    "date": "2026-12-18",
     "source": "Yahoo Finance (^GSPC)"
    },
    "current": {
-    "value": 7294.85,
+    "value": 7349.16,
     "unit": "điểm (S&P 500)",
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "source": "Yahoo Finance (^GSPC)"
    }
   },
@@ -234,13 +234,13 @@
  "reference": {
   "^IXIC": {
    "name": "Nasdaq",
-   "value": 24636.43,
-   "date": "2026-12-22"
+   "value": 25017.28,
+   "date": "2026-12-21"
   },
   "CL=F": {
    "name": "Dầu WTI",
-   "value": 84.11,
-   "date": "2026-12-22"
+   "value": 82.82,
+   "date": "2026-12-23"
   }
  },
  "scored_at": "2026-10-08",
