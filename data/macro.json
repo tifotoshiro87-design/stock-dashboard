@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-31 16:00",
+  "fetched_at": "2027-01-01 00:25",
   "failed": {}
  },
  "criteria": {
@@ -36,7 +36,7 @@
     "source": "Yahoo Finance (USDVND=X)"
    },
    "current": {
-    "value": 25935.0,
+    "value": 26005.0,
     "unit": "VND/USD",
     "date": "2026-12-31",
     "source": "Yahoo Finance (USDVND=X)"
@@ -149,7 +149,7 @@
     "source": "Yahoo Finance (DX-Y.NYB)"
    },
    "current": {
-    "value": 107.14,
+    "value": 107.4,
     "unit": "điểm",
     "date": "2026-12-31",
     "source": "Yahoo Finance (DX-Y.NYB)"
@@ -168,7 +168,7 @@
     "source": "Yahoo Finance (BZ=F)"
    },
    "current": {
-    "value": 87.86,
+    "value": 89.99,
     "unit": "USD/thùng (Brent)",
     "date": "2026-12-31",
     "source": "Yahoo Finance (BZ=F)"
@@ -181,15 +181,15 @@
    "reason": "S&P 500 và Nasdaq lập đỉnh kỷ lục ngày 6/10 (S&P 7.818,93) nhưng giảm 0,22% phiên 7/10 xuống 7.801,77 khi lợi suất 10 năm vọt lên 5,365% và Fed phát tín hiệu còn tăng lãi suất — tín hiệu lẫn lộn nên chấm trung tính.",
    "url": "https://dttc.sggp.org.vn/pho-wall-lai-mat-diem-vi-trai-phieu-post138192.html",
    "previous": {
-    "value": 7393.4,
-    "unit": "điểm (S&P 500)",
-    "date": "2026-12-29",
-    "source": "Yahoo Finance (^GSPC)"
-   },
-   "current": {
     "value": 7331.44,
     "unit": "điểm (S&P 500)",
     "date": "2026-12-30",
+    "source": "Yahoo Finance (^GSPC)"
+   },
+   "current": {
+    "value": 7240.02,
+    "unit": "điểm (S&P 500)",
+    "date": "2026-12-31",
     "source": "Yahoo Finance (^GSPC)"
    }
   },
@@ -234,12 +234,12 @@
  "reference": {
   "^IXIC": {
    "name": "Nasdaq",
-   "value": 24729.82,
-   "date": "2026-12-30"
+   "value": 24373.46,
+   "date": "2026-12-31"
   },
   "CL=F": {
    "name": "Dầu WTI",
-   "value": 79.85,
+   "value": 80.94,
    "date": "2026-12-31"
   }
  },
