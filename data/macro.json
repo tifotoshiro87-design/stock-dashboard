@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2027-01-01 00:25",
+  "fetched_at": "2027-01-01 16:22",
   "failed": {}
  },
  "criteria": {
@@ -36,7 +36,7 @@
     "source": "Yahoo Finance (USDVND=X)"
    },
    "current": {
-    "value": 26005.0,
+    "value": 25935.0,
     "unit": "VND/USD",
     "date": "2026-12-31",
     "source": "Yahoo Finance (USDVND=X)"
@@ -149,7 +149,7 @@
     "source": "Yahoo Finance (DX-Y.NYB)"
    },
    "current": {
-    "value": 107.4,
+    "value": 107.44,
     "unit": "điểm",
     "date": "2026-12-31",
     "source": "Yahoo Finance (DX-Y.NYB)"
@@ -168,7 +168,7 @@
     "source": "Yahoo Finance (BZ=F)"
    },
    "current": {
-    "value": 89.99,
+    "value": 90.33,
     "unit": "USD/thùng (Brent)",
     "date": "2026-12-31",
     "source": "Yahoo Finance (BZ=F)"
@@ -187,7 +187,7 @@
     "source": "Yahoo Finance (^GSPC)"
    },
    "current": {
-    "value": 7240.02,
+    "value": 7265.61,
     "unit": "điểm (S&P 500)",
     "date": "2026-12-31",
     "source": "Yahoo Finance (^GSPC)"
@@ -234,12 +234,12 @@
  "reference": {
   "^IXIC": {
    "name": "Nasdaq",
-   "value": 24373.46,
+   "value": 24493.17,
    "date": "2026-12-31"
   },
   "CL=F": {
    "name": "Dầu WTI",
-   "value": 80.94,
+   "value": 80.87,
    "date": "2026-12-31"
   }
  },
